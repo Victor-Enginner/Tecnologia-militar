@@ -10,6 +10,10 @@
 
 [Plano de sprints](DOC/README.md) · [Como assumir uma tarefa](DOC/CONTINUIDADE.md) · [Ferramentas](DOC/FERRAMENTAS.md) · [Porto Alegre](DOC/PORTO-ALEGRE.md)
 
+## Hoje · atualização automática
+
+Na Terra 3D com FastAPI na porta 8789, abra a página para consultar o INPE do dia UTC e os sismos USGS das últimas 24 horas. A guia visível repete a consulta a cada 10 e 5 minutos, respectivamente. A publicação pode ter atraso. O calendário acompanha a virada UTC. Selecionar um recorte histórico pausa o INPE até clicar em Hoje. O comparador abre ontem e hoje em UTC, sem garantia de cobertura. A janela histórica de 2024 abaixo é um exercício opcional.
+
 ## Midgard 0.5 · Brasil em foco
 
 [Instalar FastAPI e PostGIS](docs/backend.md) · [Nomes e comparação de imagens](docs/visualizacao.md) · [Biblioteca de referências](docs/arquitetura/referencias.md)

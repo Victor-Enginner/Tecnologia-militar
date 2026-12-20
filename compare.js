@@ -1,11 +1,18 @@
 // Cada par usa os mesmos nove blocos Web Mercator de nível 9.
 const dialog=$('comparison')
-const dateMax=new Date().toISOString().slice(0,10)
-for(const id of ['before','after']){
-  $(id).max=dateMax
-  $(id).min='2000-02-24'
-  $(id).required=true
+function pairDates(){
+  const now=new Date()
+  for(const id of ['before','after']){
+    $(id).max=now.toISOString().slice(0,10)
+    $(id).min='2000-02-24'
+    $(id).required=true
+  }
+  if(!dialog.open){
+    $('after').value=$('after').max
+    $('before').value=new Date(now.getTime()-86400000).toISOString().slice(0,10)
+  }
 }
+pairDates()
 let serial=0
 function wipe(){
   $('first').style.clipPath='inset(0 '+(100-$('split').value)+'% 0 0)'
@@ -54,7 +61,7 @@ for(const id of ['before','after','region'])$(id).onchange=()=>{
   serial++;$('swipe').hidden=$('split').hidden=true
   $('comparisonStatus').textContent='Pressione Comparar para carregar o novo recorte.'
 }
-$('compare').onclick=()=>{closePanels();dialog.showModal();compare()}
+$('compare').onclick=()=>{closePanels();pairDates();dialog.showModal();compare()}
 $('loadPair').onclick=compare
 $('exit').onclick=()=>dialog.close()
 dialog.onclose=()=>serial++

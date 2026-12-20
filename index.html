@@ -15,7 +15,7 @@
 <label>Terreno 3D<input id="terrain" type="checkbox" checked></label>
 <label>Realçar relevo ×2<input id="exag" type="checkbox"></label>
 <p id="surface">Conectando ao terreno…</p>
-<details id="historyBox"><summary>Histórico · INPE</summary>
+<button id="today" style="width:100%;color:#ff7890;margin-top:8px">Hoje · Brasil</button><p role="status" id="fresh"></p><details id="historyBox"><summary>Calendário · INPE</summary>
  <p>Focos de calor · Brasil · UTC</p>
  <select id="days" aria-label="Histórico de importações"></select>
  <input id="day" type="date" aria-label="Dia de observação UTC" required>
@@ -31,12 +31,12 @@
 </main>
 <footer><span id="coords"></span><span id="hint">Arraste para girar · Roda para zoom · Ctrl + arraste para inclinar</span><span id="credits"></span></footer>
 <script src="domain/catalog.js"></script><script src="sources/examples.js"></script><script src="sources/usgs.js"></script><script src="events.js"></script><script src="sources/cities.js"></script><script src="labels.js"></script><dialog id="comparison"><div class="bar"><h2>Imagens de satélite</h2><button id="exit" aria-label="Fechar comparação">×</button></div>
- <div class="bar"><label>A<input type="date" id="before" value="2024-04-20"></label><label>B<input type="date" id="after" value="2024-05-06"></label>
+ <div class="bar"><label>A<input type="date" id="before" ></label><label>B<input type="date" id="after" ></label>
  <select id="region" aria-label="Recorte"><option value="here">Centro do mapa</option><option value="rs">Porto Alegre</option></select>
  <button id="loadPair">Comparar</button></div>
  <p id="comparisonStatus" role="status"></p>
  <div id="swipe"><div id="second"></div><div id="first"></div><div id="divider"></div></div>
  <input type="range" min="0" max="100" id="split" value="50" aria-label="Proporção da imagem A">
- <p>NASA GIBS · MODIS Terra · cor natural · mosaicos diários. Nuvens e ausência de cobertura podem ocultar o solo. <a href="https://worldview.earthdata.nasa.gov/" target="_blank" rel="noopener">NASA Worldview ↗</a></p>
+ <p>NASA GIBS · MODIS Terra · cor natural · mosaicos diários. Hoje pode estar incompleto. Nuvens e ausência de cobertura podem ocultar o solo. <a href="https://worldview.earthdata.nasa.gov/" target="_blank" rel="noopener">NASA Worldview ↗</a></p>
  </dialog><script src="earth.js"></script><script src="brazil.js"></script><script src="compare.js"></script></body></html>
 
