@@ -6,6 +6,10 @@
 
 [Executar](#executar) · [Primeiro experimento](#primeiro-experimento) · [Trilha e fontes](docs/laboratorio.md) · [Contribuir](CONTRIBUTING.md)
 
+## Continuidade do projeto
+
+[Plano de sprints](DOC/README.md) · [Como assumir uma tarefa](DOC/CONTINUIDADE.md) · [Ferramentas](DOC/FERRAMENTAS.md) · [Porto Alegre](DOC/PORTO-ALEGRE.md)
+
 ## Midgard 0.5 · Brasil em foco
 
 [Instalar FastAPI e PostGIS](docs/backend.md) · [Nomes e comparação de imagens](docs/visualizacao.md) · [Biblioteca de referências](docs/arquitetura/referencias.md)
