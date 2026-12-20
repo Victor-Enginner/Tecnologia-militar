@@ -6,6 +6,12 @@
 
 [Executar](#executar) · [Primeiro experimento](#primeiro-experimento) · [Trilha e fontes](docs/laboratorio.md) · [Contribuir](CONTRIBUTING.md)
 
+## Monitor global · v0.2
+
+Abra **index.html** e arraste o globo. Use a roda ou os botões de zoom. Selecione um ponto ou busque Manaus e clique no resultado para centralizar. O botão ⌖ retorna ao Brasil. No celular, abra Camadas ou Eventos no topo.
+
+O globo usa projeção ortográfica em Canvas, com [NASA Earth Observatory / Joshua Stevens, Black Marble 2016, VIIRS Suomi NPP](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/) e [Natural Earth Admin 0, 1:110m](https://www.naturalearthdata.com/). A imagem é histórica. As 17 ocorrências iniciais são fictícias. **Atualizar sismos USGS** exige internet e substitui os sismos simulados pela [consulta de magnitude 2,5 ou superior das últimas 24 h](https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson). A atualização é manual. As demais camadas continuam simuladas. Recarregue para restaurar a demonstração.
+
 ## Onde a água avançou?
 
 Um rio já continha água antes da cheia. Como separar o leito habitual da expansão? O laboratório compara duas imagens sintéticas, destaca mudanças e mostra cada erro contra uma referência conhecida.
@@ -25,11 +31,11 @@ node --test
 node server.js
 ```
 
-Abra [127.0.0.1:8787](http://127.0.0.1:8787) em duas abas. Compare o número da amostra nas duas telas. O servidor emite uma leitura a cada dois segundos. Encerre com Ctrl+C. Em arquivo local, cada aba simula seu próprio relógio.
+Abra [127.0.0.1:8787](http://127.0.0.1:8787) em duas abas e abra o Laboratório NDWI em ambas. Compare o número da amostra nas duas telas. O servidor emite uma leitura a cada dois segundos. Encerre com Ctrl+C. Em arquivo local, cada aba simula seu próprio relógio.
 
 ## Primeiro experimento
 
-1. Compare **Antes** e **Depois**. Anote onde você espera encontrar expansão.
+1. Abra **Laboratório NDWI** e compare **Antes** e **Depois**. Anote onde você espera encontrar expansão.
 2. Abra **Erros** com o limiar 0,10. Salve o CSV.
 3. Mova o controle até 0,00 e exporte outra vez. Qual custo aumentou ao recuperar mais pixels de água?
 
@@ -43,3 +49,4 @@ O limiar menor recupera 5.283 pixels antes perdidos e inclui 4.972 falsos positi
 **Limites** · A paisagem é fictícia, sem coordenadas reais. A telemetria é independente das imagens. O algoritmo usa uma regra espectral, sem modelo treinado ou conexão à Vantor. Uso educacional, sem validação para emergências.
 
 Veja o [caderno de prática](docs/laboratorio.md) para passar do exemplo sintético a um estudo do Rio Grande do Sul.
+
