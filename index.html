@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Midgard Brasil · Laboratório 01</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#081319;color:#edf6f7;font:16px system-ui;max-width:1320px;padding:0 4%}header,footer,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header,footer{padding:22px 0;border-bottom:1px solid #28404a}header strong{letter-spacing:3px}small,footer,.tag{font:12px monospace;letter-spacing:1px;color:#9fbdc4}.tag{color:#6bf5cb}h1{font-size:clamp(29px,4vw,52px);letter-spacing:-.045em;margin:10px 0 24px}main{margin-top:36px}section{display:grid;grid-template-columns:2.3fr 1fr;gap:24px}aside,article{background:#10232c;border:1px solid #27404a;border-radius:12px;padding:20px}button{background:#18333e;color:white;border:1px solid #34505e;border-radius:6px;padding:10px 13px;cursor:pointer;font-weight:600}button[aria-pressed=true],#save{color:#082222;background:#6bf5cb}button:hover{border-color:#6bf5cb}canvas{width:100%;display:block;margin:16px 0;image-rendering:pixelated}b{font-size:30px;display:block;margin:5px 0}input{width:100%;accent-color:#6bf5cb;margin:20px 0}p{color:#b3cad3;line-height:1.55;font-size:14px}hr{border:0;border-top:1px solid #2e454d;margin:19px 0}#save{width:100%}#level{color:#6bf5cb}a{color:#a0ebdc}footer{border:0;line-height:1.6}@media(max-width:840px){section{grid-template-columns:1fr}article,aside{padding:14px}nav{justify-content:start}}
+</style>
+<header><strong>◈ MIDGARD <span class="tag">BRASIL</span></strong><small>01 / DEFESA CIVIL · SIMULAÇÃO</small></header>
+<main><div class="tag">LABORATÓRIO DE SENSORIAMENTO REMOTO</div><h1>Onde a água avançou?</h1>
+<section><article>
+<nav aria-label="Camada"><button>Antes</button><button>Depois</button><button>Expansão</button><button>Erros</button></nav>
+<canvas width="480" height="300" aria-label="Mapa sintético de rio e planície"></canvas>
+<div class="line"><small>GRADE LOCAL · 4,8 × 3 KM</small><small>10 m / PIXEL</small></div>
+<p id="legend"></p>
+</article><aside>
+<div class="line"><label for="cut">Limiar NDWI</label><output id="val"></output></div>
+<input type="range" min="0" max="45" value="10" id="cut">
+<div class="line"><div><small>EXPANSÃO</small><b id="area"></b></div><div><small>IoU</small><b id="score"></b></div></div>
+<p id="errors"></p>
+<button id="save">Baixar resultado CSV ↓</button>
+<hr><small>ESTAÇÃO 01 · NÍVEL SIMULADO</small>
+<div class="line"><b id="level">—</b><small id="seq"></small></div>
+<p id="status"></p>
+<small>O sinal é independente das duas imagens.</small>
+</aside></section></main>
+<footer>VICTOR BORSARI · MIDGARD BRASIL v0.1 <a href="https://github.com/Victor-Enginner/Tecnologia-militar">Repositório ↗</a></footer>
+<script src="core.js"></script><script src="app.js"></script></html>
