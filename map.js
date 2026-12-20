@@ -93,12 +93,12 @@ function resize(){
   schedule()
 }
 function focusEvent(e){
-  chosen=e;lon=e.x;lat=e.y;closePanels();refresh()
+  lon=e.x;lat=e.y;selectEvent(e)
 }
 for(const id of ['lines','grid','lights'])$(id).onchange=schedule
 function scale(f){zoom=Math.min(6,Math.max(.65,zoom*f));schedule()}
 $('plus').onclick=()=>scale(1.25);$('minus').onclick=()=>scale(.8)
-$('home').onclick=()=>{lon=-54;lat=-11;zoom=1;chosen=events[0];reset()}
+$('home').onclick=()=>{lon=-54;lat=-11;zoom=1;schedule()}
 canvas.onwheel=e=>{e.preventDefault();scale(e.deltaY>0?.9:1.11)}
 canvas.onpointerdown=e=>{
   closePanels();canvas.setPointerCapture(e.pointerId)
@@ -112,7 +112,7 @@ canvas.onpointermove=e=>{
 canvas.onpointerup=e=>{
   if(drag&&Math.hypot(e.offsetX-drag.x,e.offsetY-drag.y)<6){
     const m=markers.slice().reverse().find(m=>Math.hypot(m.x-e.offsetX,m.y-e.offsetY)<14)
-    if(m){chosen=m.e;refresh();$('feed').querySelector('.on').scrollIntoView({block:'nearest'})}
+    if(m){selectEvent(m.e);$('feed').querySelector('.on').scrollIntoView({block:'nearest'})}
   }
   drag=null;schedule()
 }

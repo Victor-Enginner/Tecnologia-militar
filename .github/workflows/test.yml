@@ -11,3 +11,12 @@ jobs:
         with:
           node-version: 24
       - run: node --test
+      - name: Instalar ferramenta de teste de interface
+        run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - name: Verificar Canvas no Chrome com respostas controladas
+        run: |
+          node server.js &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          curl --retry 6 --retry-connrefused --fail http://127.0.0.1:8788/ -o /dev/null
+          node tests/interface.cjs --offline

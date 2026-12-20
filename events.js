@@ -1,92 +1,154 @@
 const $=id=>document.getElementById(id)
-const types=['Cheias','Incêndios','Sismos','Estações','Boias oceânicas']
-const colors=['#00eeff','#ff642b','#e268ff','#36ff91','#ffed33']
-const active=types.map(()=>true)
-let events=[
- [0,'Porto Alegre',-51.22,-30.03,'Guaíba · 4,2 m'],
- [1,'Pantanal',-56.6,-18.3,'Foco de calor'],
- [2,'Costa do Chile',-72,-33,'Magnitude 4,8'],
- [3,'Manaus',-60,-3.1,'Umidade · 87%'],
- [4,'Atlântico Sul',-30,-19,'Ondas · 2,1 m'],
- [0,'Rio Branco',-67.8,-9.98,'Rio Acre · 14,1 m'],
- [1,'Cerrado',-46,-10,'Foco de calor'],
- [3,'Recife',-34.9,-8,'Vento · 17 km/h'],
- [2,'Andes peruanos',-75,-13,'Magnitude 4,1'],
- [4,'Pacífico Sul',-94,-25,'Ondas · 1,8 m'],
- [3,'Belém',-48.49,-1.45,'Chuva · 8 mm'],
- [3,'Buenos Aires',-58.38,-34.6,'Pressão · 1012 hPa'],
- [4,'Atlântico Norte',-42,16,'Ondas · 1,4 m'],
- [3,'Lisboa',-9.14,38.72,'Umidade · 66%'],
- [2,'Japão',140,36,'Magnitude 4,5'],
- [3,'Cidade do Cabo',18.4,-34,'Vento · 20 km/h'],
- [1,'Austrália',135,-24,'Foco de calor']
-].map(([type,name,x,y,value])=>({type,name,x,y,value,source:'Simulado'}))
-let chosen=events[0],visible=[]
+const colors=['#00eeff','#ff733a','#ed89ff','#36ff91','#ffed33']
+let state=Catalog.create(examples),visible=[],chosen
 function node(tag,parent,text,cls){
-  const el=document.createElement(tag);parent.append(el);el.textContent=text||''
+  const el=document.createElement(tag)
+  el.textContent=text||''
   if(cls)el.className=cls
+  parent.append(el)
   return el
 }
-function dot(el,type){node('i',el).style.setProperty('--color',colors[type])}
-types.forEach((t,i)=>{
-  const l=node('label',$('layers'));dot(l,i);node('span',l,t)
-  const box=node('input',l);box.type='checkbox';box.checked=true
-  box.onchange=()=>{active[i]=box.checked;refresh()}
+function dispatch(action){state=Catalog.reduce(state,action)}
+function dot(parent,type){node('i',parent).style.setProperty('--color',colors[type])}
+const layerBoxes=Catalog.types.map((name,index)=>{
+  const row=node('label',$('layers'))
+  dot(row,index)
+  node('span',row,name)
+  node('small',row,'','n')
+  const box=node('input',row)
+  box.type='checkbox';box.checked=true;box.onchange=filter
+  return box
 })
-function refresh(){
-  const q=$('query').value.trim().toLowerCase()
-  visible=events.filter(e=>active[e.type]&&[e.name,e.value,types[e.type]].join(' ').toLowerCase().includes(q))
-  if(!visible.includes(chosen))chosen=visible[0]
-  $('count').textContent=active.filter(Boolean).length+' / 5'
-  $('total').textContent=visible.length+' NO FILTRO'
-  $('feed').replaceChildren()
-  for(const e of visible){
-    const item=node('button',$('feed'),' ',e===chosen?'on':'')
-    dot(item,e.type)
-    const content=node('span',item)
-    node('b',content,e.name);node('span',content,e.value+' · '+e.source,'meta')
-    item.onclick=()=>focusEvent(e)
-  }
-  const box=$('info');box.hidden=false;box.replaceChildren()
-  if(!chosen){
-    node('p',$('feed'),'Nenhum evento encontrado.')
-    node('button',box,'Limpar filtros').onclick=reset
-  }else{
-    const e=chosen;box.style.setProperty('--color',colors[e.type])
-    const data=node('div',box);node('small',data,types[e.type]+' / '+e.source)
-    node('b',data,e.name+' · '+e.value)
-    node('span',data,e.y.toFixed(3)+'°, '+e.x.toFixed(3)+'°'+(e.date?' · '+e.date:''),'meta')
-    node('button',box,'Localizar').onclick=()=>focusEvent(e)
-  }
-  schedule()
-}
-function reset(){
-  $('query').value='';active.fill(true)
-  document.querySelectorAll('#layers input').forEach(i=>i.checked=true)
+function filter(){
+  dispatch({kind:'filter',query:$('query').value,source:$('source').value,enabled:layerBoxes.map(b=>b.checked)})
   refresh()
 }
-function closePanels(){for(const id of ['left','right'])$(id).classList.remove('show')}
-for(const [tab,id] of [['tLayers','left'],['tFeed','right']])$(tab).onclick=()=>{
-  const open=$(id).classList.contains('show');closePanels();if(!open)$(id).classList.add('show')
+function reset(){
+  sortNear=false
+  $('query').value=$('source').value=''
+  layerBoxes.forEach(box=>box.checked=true)
+  filter()
 }
-$('query').oninput=refresh
+function selectEvent(e){
+  dispatch({kind:'select',id:e?.id??null})
+  closePanels()
+  refresh()
+}
+function showDetail(){
+  const box=$('info')
+  box.replaceChildren()
+  box.hidden=!chosen&&!state.notice
+  if(!chosen){
+    if(state.notice)node('span',box,state.notice)
+    else return
+  }else{
+    box.style.setProperty('--color',colors[chosen.type])
+    const d=node('div',box)
+    node('small',d,Catalog.types[chosen.type]+'  /  '+chosen.source)
+    node('b',d,chosen.name+' · '+chosen.value)
+    node('span',d,chosen.y.toFixed(3)+'°, '+chosen.x.toFixed(3)+'°'+
+      (chosen.observedAt?' · '+utc(chosen.observedAt):' · Sem data'),'meta')
+    const move=node('button',box,'Localizar')
+    move.disabled=typeof focusEvent!=='function'||(document.body.classList.contains('terra')&&!window.mapReady)
+    move.onclick=()=>focusEvent(chosen)
+  }
+  const close=node('button',box,'×','dismiss')
+  close.setAttribute('aria-label','Fechar detalhes')
+  close.onclick=()=>selectEvent(null)
+}
+let sortNear=false
+function refresh(){
+  visible=Catalog.visible(state)
+  chosen=visible.find(e=>e.id===state.selected)
+  $('count').textContent=state.enabled.filter(Boolean).length+' / 5'
+  $('total').textContent=visible.length+' / '+state.items.length
+  $('export').disabled=!visible.length
+  document.querySelectorAll('#layers .n').forEach((el,i)=>el.textContent=state.items.filter(e=>e.type===i).length)
+  const near=$('near')
+  near.replaceChildren()
+  if(chosen && visible.length>1){
+    const sort=node('button',near,sortNear?'Distância · '+chosen.name+' ×':'↕  Ordenar por distância')
+    sort.setAttribute('aria-pressed',String(sortNear))
+    sort.onclick=()=>{sortNear=!sortNear;refresh();$('feed').scrollTop=0;$('near').firstChild.focus()}
+    if(sortNear)visible.sort((a,b)=>Catalog.distance(chosen,a)-Catalog.distance(chosen,b))
+  }
+  const list=$('feed'),scroll=list.scrollTop,focused=document.activeElement?.dataset.event
+  list.replaceChildren()
+  for(const e of visible){
+    const row=node('button',list,'',e===chosen?'on':'')
+    row.dataset.event=e.id
+    row.setAttribute('aria-pressed',String(e===chosen))
+    dot(row,e.type)
+    const content=node('span',row)
+    node('b',content,e.name)
+    node('span',content,e.value+' · '+e.source,'meta')
+    if(sortNear&&chosen&&e!==chosen)node('span',content,'≈ '+Catalog.distance(chosen,e).toFixed(1)+' km','meta distance')
+    row.onclick=()=>selectEvent(e)
+    if(e.id===focused)row.focus({preventScroll:true})
+  }
+  if(!visible.length)node('p',list,'Nenhum resultado. Limpe os filtros ou atualize a fonte.')
+  list.scrollTop=scroll
+  showDetail()
+  showSource()
+  schedule()
+}
+const utc=s=>s.slice(0,16).replace('T',' ')+' UTC'
+function showSource(){
+  const received=state.items.filter(e=>e.source==='USGS').length
+  const filtered=visible.filter(e=>e.source==='USGS').length
+  const error=state.phase==='error'
+  $('usgs').disabled=state.phase==='loading'
+  $('usgs').textContent=error?'Tentar novamente':$('usgs').disabled?'Consultando…':'↻  Atualizar sismos'
+  $('status').textContent=(error?'Falha · dados preservados. ':'')+(state.received?
+    received+(received===1?' recebido · ':' recebidos · ')+filtered+' no filtro\n'+utc(state.received):'Sem consulta válida · simulação')
+  $('status').classList.toggle('error',error)
+  $('origin').textContent=error?'USGS indisponível':state.received?'USGS + simulação':'Simulação'
+}
 $('usgs').onclick=async()=>{
-  $('usgs').disabled=true;$('status').textContent='Consultando o USGS…'
+  dispatch({kind:'begin'})
+  const request=state.request
+  showSource()
   try{
-    const res=await fetch('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson',{signal:AbortSignal.timeout(12000)})
-    if(!res.ok)throw Error()
-    const records=(await res.json()).features.filter(f=>f.geometry?.type==='Point'&&Number.isFinite(f.properties.mag)).map(f=>({
-      type:2,x:f.geometry.coordinates[0],y:f.geometry.coordinates[1],name:f.properties.place||'Sismo',
-      value:'M '+f.properties.mag.toFixed(1),source:'USGS',date:new Date(f.properties.time).toISOString().slice(0,16).replace('T',' ')+' UTC'
-    }))
-    events=[...records,...events.filter(e=>e.type!==2)]
-    $('status').textContent=records.length+' sismos USGS · últimas 24 h · consulta '+new Date().toISOString().slice(11,16)+' UTC'
-    chosen=records[0];reset();$('feed').scrollTop=0
-    if(chosen)focusEvent(chosen)
-  }catch{$('status').textContent='USGS indisponível. Dados anteriores mantidos.'}
-  finally{$('usgs').disabled=false}
+    const records=await Usgs.load()
+    dispatch({kind:'receive',request,records,at:new Date().toISOString()})
+  }catch{dispatch({kind:'fail',request})}
+  refresh()
 }
+$('export').onclick=()=>{
+  const a=document.createElement('a')
+  a.download='midgard-eventos.geojson'
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(Catalog.exportView(state))],{type:'application/geo+json'}))
+  a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('query').oninput=filter
+$('source').onchange=filter
+$('clear').onclick=reset
+const panels=[['tLayers','left'],['tFeed','right']]
+const narrow=matchMedia('(max-width:1000px)')
+function panel(tab,id,open){
+  $(id).hidden=!open
+  $(tab).setAttribute('aria-expanded',String(open))
+}
+function closePanels(){if(narrow.matches)panels.forEach(p=>panel(...p,false))}
+function layout(){document.body.classList.remove('clean');panels.forEach(p=>panel(...p,!narrow.matches))}
+narrow.onchange=layout
+layout()
+for(const [tab,id] of panels)$(tab).onclick=()=>{
+  document.body.classList.remove('clean')
+  const open=$(id).hidden
+  closePanels();panel(tab,id,open)
+}
+$('hide').onclick=()=>{
+  const show=!narrow.matches&&panels.every(([,id])=>$(id).hidden)
+  panels.forEach(p=>panel(...p,show))
+  document.body.classList.toggle('clean',!show&&!narrow.matches)
+}
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closePanels();selectEvent(null)}
+  if(e.key==='/'&&!['INPUT','SELECT'].includes(e.target.tagName)){
+    e.preventDefault();closePanels();panel('tFeed','right',true);$('query').focus()
+  }
+})
 function tick(){$('clock').textContent=new Date().toISOString().slice(11,19)+' UTC'}
 tick();setInterval(tick,1000)
-
-

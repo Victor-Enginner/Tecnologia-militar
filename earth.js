@@ -15,6 +15,7 @@ const lib=document.createElement('script')
 lib.src=url+'Cesium.js'
 lib.onerror=()=>fail('CesiumJS indisponível. Verifique a internet.')
 lib.onload=()=>start().catch(err=>{console.error(err);fail('Falha ao iniciar o globo. Verifique WebGL 2 e a rede.')})
+refresh()
 if(location.protocol==='file:')fail('Para usar o 3D, execute Iniciar-Midgard.cmd ou node server.js.')
 else document.head.append(lib)
 function fail(message){
@@ -24,10 +25,20 @@ function fail(message){
 function schedule(){
   if(!viewer)return
   const C=Cesium
-  viewer.entities.removeAll()
+  const ids=new Set(visible.map(e=>e.id))
+  for(const entity of [...viewer.entities.values]){
+    if(entity.eventRecord&&!ids.has(entity.id))viewer.entities.remove(entity)
+  }
   for(const e of visible){
     const color=C.Color.fromCssColorString(colors[e.type])
-    const entity=viewer.entities.add({
+    const previous=viewer.entities.getById(e.id)
+    if(previous){
+      if(previous.eventRecord!==e)previous.position=C.Cartesian3.fromDegrees(e.x,e.y)
+      previous.eventRecord=e
+      previous.point.pixelSize=e===chosen?14:9
+      continue
+    }
+    const entity=viewer.entities.add({id:e.id,
       position:C.Cartesian3.fromDegrees(e.x,e.y),
       point:{pixelSize:e===chosen?14:9,color,outlineWidth:4,outlineColor:color.withAlpha(.38),
         heightReference:C.HeightReference.CLAMP_TO_GROUND,disableDepthTestDistance:50000}
@@ -43,11 +54,11 @@ function fly(x,y,range,tilted){
   $('tilt').textContent=tilted?'2D':'3D'
   const target=C.Cartesian3.fromDegrees(x,y)
   viewer.camera.flyToBoundingSphere(new C.BoundingSphere(target,1),{
-    offset:new C.HeadingPitchRange(0,C.Math.toRadians(tilted?-32:-90),range),duration:2.4
+    offset:new C.HeadingPitchRange(0,C.Math.toRadians(tilted?-32:-90),range),duration:matchMedia('(prefers-reduced-motion: reduce)').matches?0:2.4
   })
 }
 function focusEvent(e){
-  chosen=e;closePanels();refresh();fly(e.x,e.y,29000,true)
+  selectEvent(e);fly(e.x,e.y,29000,true)
 }
 function surface(){
   if(!viewer)return
@@ -74,9 +85,9 @@ async function start(){
   scene.screenSpaceCameraController.minimumZoomDistance=35
   scene.screenSpaceCameraController.maximumZoomDistance=32000000
   camera.setView({destination:C.Cartesian3.fromDegrees(-53,-12,17000000)})
-  $('fly').onclick=()=>{const [,x,y,r]=cities[$('city').selectedIndex];closePanels();$('info').hidden=true;fly(x,y,r,true)}
-  $('home').onclick=()=>{reset();fly(-53,-12,17000000,false)}
-  $('hide').onclick=()=>document.body.classList.toggle('clean')
+  $('fly').onclick=()=>{const [,x,y,r]=cities[$('city').selectedIndex];selectEvent(null);fly(x,y,r,true)}
+  $('home').onclick=()=>{fly(-53,-12,17000000,false)}
+
   $('terrain').onchange=$('exag').onchange=surface
   for(const id of ['plus','minus'])$(id).onclick=()=>{
     const distance=Math.max(20,camera.positionCartographic.height*.42)
@@ -94,19 +105,27 @@ async function start(){
   viewer.screenSpaceEventHandler.setInputAction(evt=>{
     closePanels()
     const e=scene.pick(evt.position)?.id?.eventRecord
-    if(e){chosen=e;refresh();$('feed').querySelector('.on')?.scrollIntoView({block:'nearest'})}
+    if(e){selectEvent(e);$('feed').querySelector('.on')?.scrollIntoView({block:'nearest'})}
   },C.ScreenSpaceEventType.LEFT_CLICK)
   scene.postRender.addEventListener(()=>{
     const p=camera.positionCartographic
     $('coords').textContent=C.Math.toDegrees(p.latitude).toFixed(3)+'°  '+C.Math.toDegrees(p.longitude).toFixed(3)+'°   ↑ '+(p.height>1000?(p.height/1000).toFixed(1)+' km':Math.round(p.height)+' m')
   })
+  window.mapReady=true
   refresh()
   C.ArcGISTiledElevationTerrainProvider.fromUrl('https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer')
     .then(p=>{provider=p;surface();p.errorEvent.addEventListener(()=>{$('surface').textContent='Relevo com falhas de rede'})})
     .catch(()=>{$('terrain').checked=false;surface();$('surface').textContent='Relevo indisponível · recarregue para tentar de novo'})
   const imagery=await C.ArcGisMapServerImageryProvider.fromUrl('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer')
   viewer.imageryLayers.addImageryProvider(imagery)
-  $('loading').hidden=true
+  $('loading').firstChild.nodeValue='Carregando imagens… '
+  const stop=scene.postRender.addEventListener(()=>{
+    if(scene.globe.tilesLoaded&&scene.globe.pick(camera.getPickRay(new C.Cartesian2(scene.canvas.clientWidth/2,scene.canvas.clientHeight/2)),scene)){
+      $('loading').hidden=true
+      stop()
+    }
+  })
+  scene.requestRender()
   imagery.errorEvent.addEventListener(()=>{$('hint').textContent='Algumas imagens não carregaram. Verifique a conexão.'})
 }
 

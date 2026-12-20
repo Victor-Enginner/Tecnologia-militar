@@ -4,3 +4,5 @@ data/
 *.tif
 *.tiff
 midgard-simulado*.csv
+
+*.geojson

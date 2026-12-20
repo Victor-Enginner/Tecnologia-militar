@@ -2,7 +2,7 @@ const http = require('node:http')
 const fs = require('node:fs')
 const {station} = require('./core')
 const started = Date.now()
-const files = {'/earth.js':'earth.js','/events.js':'events.js','/offline.html':'offline.html','/':'index.html','/index.html':'index.html','/lab.html':'lab.html','/atlas.js':'atlas.js','/map.css':'map.css','/map.js':'map.js','/core.js':'core.js','/app.js':'app.js'}
+const files = {'/domain/catalog.js':'domain/catalog.js','/sources/examples.js':'sources/examples.js','/sources/usgs.js':'sources/usgs.js','/earth.js':'earth.js','/events.js':'events.js','/offline.html':'offline.html','/':'index.html','/index.html':'index.html','/lab.html':'lab.html','/atlas.js':'atlas.js','/map.css':'map.css','/map.js':'map.js','/core.js':'core.js','/app.js':'app.js'}
 http.createServer((req,res) => {
   if (req.url === '/events') {
     res.writeHead(200, {'Content-Type':'text/event-stream','Cache-Control':'no-cache'})
@@ -17,10 +17,10 @@ http.createServer((req,res) => {
     res.setHeader('Content-Type', (req.url==='/map.css'?'text/css':req.url==='/'||req.url.endsWith('.html')?'text/html':'text/javascript')+'; charset=utf-8')
     res.end(fs.readFileSync(__dirname+'/'+files[req.url]))
   } else res.writeHead(404).end()
-}).listen(8787,'127.0.0.1',()=>{
-  console.log('http://127.0.0.1:8787')
+}).listen(8788,'127.0.0.1',()=>{
+  console.log('http://127.0.0.1:8788')
   if(process.argv.includes('--open') && process.platform==='win32')
-    require('node:child_process').execFile('explorer.exe',['http://127.0.0.1:8787'])
+    require('node:child_process').execFile('explorer.exe',['http://127.0.0.1:8788'])
 })
 
 

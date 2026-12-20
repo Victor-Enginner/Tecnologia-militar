@@ -6,9 +6,17 @@
 
 [Executar](#executar) · [Primeiro experimento](#primeiro-experimento) · [Trilha e fontes](docs/laboratorio.md) · [Contribuir](CONTRIBUTING.md)
 
-## Terra 3D · v0.3
+## Midgard 0.4 · análise de ocorrências
 
-No Windows, extraia a pasta e execute **Iniciar-Midgard.cmd**. Alternativamente, rode `node server.js` e abra [localhost](http://127.0.0.1:8787). Requer Node.js 24, internet e navegador com WebGL 2. Feche o servidor com Ctrl+C.
+[Arquitetura](docs/arquitetura/README.md) · [Referências e revisões](docs/arquitetura/referencias.md) · [Testes](docs/qualidade.md) · [Instruções para agentes](AGENTS.md)
+
+Busque **Manaus** com a tecla /, escolha o resultado e clique em **Localizar**. Oculte Incêndios e atualize os sismos. A seleção, os filtros e a câmera permanecem no lugar. Os contadores separam registros recebidos e sismos no filtro. Erros mantêm os dados anteriores e permitem repetir a consulta.
+
+Limpe os filtros e use **Ordenar por distância** para comparar as demais ocorrências com o ponto selecionado. O arquivo GeoJSON inclui apenas registros filtrados e identifica a origem de cada ponto. A lista inclui locais no outro hemisfério. A visibilidade da câmera não altera a exportação.
+
+## Terra 3D
+
+No Windows, extraia a pasta e execute **Iniciar-Midgard.cmd**. Alternativamente, rode `node server.js` e abra [localhost](http://127.0.0.1:8788). Requer Node.js 24, internet e navegador com WebGL 2. Feche o servidor com Ctrl+C.
 
 1. Escolha **Rio de Janeiro** e clique em **Explorar**. Aguarde a resolução se ajustar ao zoom.
 2. Arraste para navegar, use a roda para aproximar e Ctrl + arraste para inclinar. Compare **Terreno 3D** ligado e desligado. A opção ×2 exagera as alturas apenas para visualização.
@@ -18,7 +26,7 @@ No Windows, extraia a pasta e execute **Iniciar-Midgard.cmd**. Alternativamente,
 
 ## Monitor global offline
 
-Abra **offline.html** e arraste o globo. Use a roda ou os botões de zoom. Selecione um ponto ou busque Manaus e clique no resultado para centralizar. O botão ⌖ retorna ao Brasil. No celular, abra Camadas ou Eventos no topo.
+Abra **offline.html** e arraste o globo. Use a roda ou os botões de zoom. Selecione um ponto ou busque Manaus e selecione o resultado e pressione Localizar para centralizar. O botão ⌖ retorna ao Brasil. No celular, abra Camadas ou Eventos no topo.
 
 O globo usa projeção ortográfica em Canvas, com [NASA Earth Observatory / Joshua Stevens, Black Marble 2016, VIIRS Suomi NPP](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/) e [Natural Earth Admin 0, 1:110m](https://www.naturalearthdata.com/). A imagem é histórica. As 17 ocorrências iniciais são fictícias. **Atualizar sismos USGS** exige internet e substitui os sismos simulados pela [consulta de magnitude 2,5 ou superior das últimas 24 h](https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson). A atualização é manual. As demais camadas continuam simuladas. Recarregue para restaurar a demonstração.
 
@@ -41,7 +49,7 @@ node --test
 node server.js
 ```
 
-Abra [127.0.0.1:8787](http://127.0.0.1:8787) em duas abas e abra o Laboratório NDWI em ambas. Compare o número da amostra nas duas telas. O servidor emite uma leitura a cada dois segundos. Encerre com Ctrl+C. Em arquivo local, cada aba simula seu próprio relógio.
+Abra [127.0.0.1:8788](http://127.0.0.1:8788) em duas abas e abra o Laboratório NDWI em ambas. Compare o número da amostra nas duas telas. O servidor emite uma leitura a cada dois segundos. Encerre com Ctrl+C. Em arquivo local, cada aba simula seu próprio relógio.
 
 ## Primeiro experimento
 

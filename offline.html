@@ -1,24 +1,24 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Midgard Brasil | Monitor global</title><link rel="stylesheet" href="map.css">
+<link rel="icon" href="data:,"><title>Midgard Brasil | Monitor global</title><link rel="stylesheet" href="map.css">
 <body>
 <header><strong><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M3 28V10L18 2 33 10V28L18 34 3 28M9 25V12L18 22 27 12V25"/></svg>MIDGARD <em>BRASIL</em></strong>
-<nav><a href="index.html">Terra 3D</a><a href="lab.html">Laboratório NDWI ↗</a></nav>
-<time id="clock"></time></header>
+<nav><a href="index.html">Terra 3D</a><span>Offline</span><a href="lab.html">NDWI</a></nav>
+<div class="sys"><span id="origin">Simulação</span><time id="clock"></time></div></header>
 <main>
 <canvas id="sky"></canvas><canvas id="world" aria-label="Globo terrestre interativo. Arraste para girar e use a roda para aproximar."></canvas>
-<div id="tabs"><button id="tLayers">Camadas</button><button id="tFeed">Eventos</button></div>
-<aside id="left"><h2>Camadas <small id="count"></small></h2><div id="layers"></div>
+<div id="tabs"><button id="tLayers" aria-controls="left">Camadas</button><button id="tFeed" aria-controls="right">Eventos</button></div>
+<aside id="left"><h2>Temas ativos <small id="count"></small></h2><div id="layers"></div>
 <h3>Cartografia</h3>
 <label>Fronteiras<input id="lines" type="checkbox" checked></label>
 <label>Grade geográfica<input id="grid" type="checkbox" checked></label>
 <label>Luzes noturnas<input id="lights" type="checkbox" checked></label>
-<h3>Dados externos</h3>
-<button id="usgs">↻ &nbsp; Atualizar sismos USGS</button><p id="status">Cenário de demonstração</p>
+<h3>USGS · M ≥ 2,5 · 24 h</h3>
+<button id="usgs">↻ &nbsp; Atualizar sismos USGS</button><p id="status" role="status">Cenário de demonstração</p>
 </aside>
-<aside id="right"><h2>Eventos <small id="total"></small></h2><input id="query" type="search" placeholder="Buscar local ou evento…" aria-label="Buscar local ou evento"><div id="feed"></div></aside>
-<div id="tools"><button id="plus" title="Aproximar">+</button><button id="minus" title="Afastar">−</button><button id="home" title="Voltar ao Brasil">⌖</button></div>
-<div id="info"></div>
+<aside id="right"><h2>Ocorrências <small id="total"></small></h2><input id="query" type="search" placeholder="Buscar eventos   /" aria-label="Buscar local ou evento"><div class="actions"><select id="source" aria-label="Fonte"><option value="">Todas as fontes</option><option>USGS</option><option>Simulado</option></select><button id="clear">Limpar filtros</button></div><div id="near"></div><div id="feed"></div><button id="export">↓  Exportar filtro · GeoJSON</button></aside>
+<div id="tools"><button id="hide" title="Alternar painéis">⛶</button><button id="plus" title="Aproximar">+</button><button id="minus" title="Afastar">−</button><button id="home" title="Voltar ao Brasil">⌖</button></div>
+<div id="info" aria-live="polite" role="region" aria-label="Detalhes do evento" hidden></div>
 </main>
 <footer><span id="coords"></span><span id="hint">Arraste para girar &nbsp; / &nbsp; Role para aproximar</span><span><a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">NASA Black Marble 2016</a> · <a href="https://naturalearthdata.com/">Natural Earth</a></span></footer>
-<script src="atlas.js"></script><script src="events.js"></script><script src="map.js"></script></body></html>
+<script src="atlas.js"></script><script src="domain/catalog.js"></script><script src="sources/examples.js"></script><script src="sources/usgs.js"></script><script src="events.js"></script><script src="map.js"></script></body></html>
 
