@@ -6,9 +6,19 @@
 
 [Executar](#executar) · [Primeiro experimento](#primeiro-experimento) · [Trilha e fontes](docs/laboratorio.md) · [Contribuir](CONTRIBUTING.md)
 
-## Monitor global · v0.2
+## Terra 3D · v0.3
 
-Abra **index.html** e arraste o globo. Use a roda ou os botões de zoom. Selecione um ponto ou busque Manaus e clique no resultado para centralizar. O botão ⌖ retorna ao Brasil. No celular, abra Camadas ou Eventos no topo.
+No Windows, extraia a pasta e execute **Iniciar-Midgard.cmd**. Alternativamente, rode `node server.js` e abra [localhost](http://127.0.0.1:8787). Requer Node.js 24, internet e navegador com WebGL 2. Feche o servidor com Ctrl+C.
+
+1. Escolha **Rio de Janeiro** e clique em **Explorar**. Aguarde a resolução se ajustar ao zoom.
+2. Arraste para navegar, use a roda para aproximar e Ctrl + arraste para inclinar. Compare **Terreno 3D** ligado e desligado. A opção ×2 exagera as alturas apenas para visualização.
+3. Use ⛶ para recolher os painéis e ⌖ para voltar à visão do planeta. **Offline** abre o globo simplificado.
+
+[CesiumJS 1.132](https://cesium.com/learn/cesiumjs/) carrega via jsDelivr. As imagens de satélite e aéreas são do [Esri World Imagery](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer) e o relevo do [Esri Terrain3D](https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer). A cobertura, a resolução e a data variam por local. Não há vídeo ao vivo nem edifícios fotogramétricos. Os provedores recebem solicitações dos blocos vistos. Confira atribuições e condições dos serviços antes de implantar publicamente.
+
+## Monitor global offline
+
+Abra **offline.html** e arraste o globo. Use a roda ou os botões de zoom. Selecione um ponto ou busque Manaus e clique no resultado para centralizar. O botão ⌖ retorna ao Brasil. No celular, abra Camadas ou Eventos no topo.
 
 O globo usa projeção ortográfica em Canvas, com [NASA Earth Observatory / Joshua Stevens, Black Marble 2016, VIIRS Suomi NPP](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/) e [Natural Earth Admin 0, 1:110m](https://www.naturalearthdata.com/). A imagem é histórica. As 17 ocorrências iniciais são fictícias. **Atualizar sismos USGS** exige internet e substitui os sismos simulados pela [consulta de magnitude 2,5 ou superior das últimas 24 h](https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson). A atualização é manual. As demais camadas continuam simuladas. Recarregue para restaurar a demonstração.
 
@@ -24,7 +34,7 @@ Um rio já continha água antes da cheia. Como separar o leito habitual da expan
 
 ## Executar
 
-Baixe o ZIP da branch, extraia os arquivos e abra **index.html** no navegador. O painel funciona offline. Para experimentar a comunicação entre processos, execute na raiz com Node.js 24, sem instalar pacotes:
+Baixe o ZIP da branch, extraia os arquivos e abra **lab.html** no navegador. O painel funciona offline. Para experimentar a comunicação entre processos, execute na raiz com Node.js 24, sem instalar pacotes:
 
 ```sh
 node --test
@@ -49,4 +59,5 @@ O limiar menor recupera 5.283 pixels antes perdidos e inclui 4.972 falsos positi
 **Limites** · A paisagem é fictícia, sem coordenadas reais. A telemetria é independente das imagens. O algoritmo usa uma regra espectral, sem modelo treinado ou conexão à Vantor. Uso educacional, sem validação para emergências.
 
 Veja o [caderno de prática](docs/laboratorio.md) para passar do exemplo sintético a um estudo do Rio Grande do Sul.
+
 
