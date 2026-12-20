@@ -80,6 +80,7 @@ function draw(){
       ctx.fillStyle=color;ctx.fillRect(xx,y-13,2,26);ctx.fillStyle='#fff';ctx.fillText(title,xx+10,y+4)
     }
   }
+  PlaceLabels.draw(w,h,17000000/zoom**1.6,p=>point(p.x,p.y),{x:lon,y:lat})
   $('coords').textContent=lat.toFixed(2)+'° / '+lon.toFixed(2)+'°  ×'+zoom.toFixed(1)
 }
 function schedule(){if(!frame)frame=requestAnimationFrame(draw)}
@@ -95,7 +96,7 @@ function resize(){
 function focusEvent(e){
   lon=e.x;lat=e.y;selectEvent(e)
 }
-for(const id of ['lines','grid','lights'])$(id).onchange=schedule
+for(const id of ['lines','grid','lights','names'])$(id).onchange=schedule
 function scale(f){zoom=Math.min(6,Math.max(.65,zoom*f));schedule()}
 $('plus').onclick=()=>scale(1.25);$('minus').onclick=()=>scale(.8)
 $('home').onclick=()=>{lon=-54;lat=-11;zoom=1;schedule()}
@@ -117,7 +118,7 @@ canvas.onpointerup=e=>{
   drag=null;schedule()
 }
 canvas.onpointercancel=()=>{drag=null;schedule()}
-window.onresize=resize;resize();refresh()
+document.addEventListener('click',schedule);window.onresize=resize;resize();refresh()
 const img=new Image()
 img.onload=()=>{
   const t=document.createElement('canvas');t.width=3600;t.height=1800

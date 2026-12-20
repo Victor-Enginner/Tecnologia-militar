@@ -1,6 +1,8 @@
-# Arquitetura · Midgard Brasil 0.4
+# Arquitetura · Midgard Brasil 0.5
 
 [Decisões](decisoes.md) · [Referências examinadas](referencias.md) · [Verificação](../qualidade.md) · [Laboratório](../laboratorio.md)
+
+A versão 0.5 inclui [FastAPI e persistência espacial](../backend.md) e [projeção de nomes e comparação de cenas](../visualizacao.md). O servidor principal é backend/main.py em 8789. O servidor Node em 8788 é uma alternativa de compatibilidade.
 
 ## Como ler o projeto
 
@@ -38,4 +40,4 @@ A fonte externa cobre a janela de 24 horas no momento da consulta. O usuário ac
 
 ## Limites de operação
 
-Processamento local em memória. Recarregar ou trocar de página inicia uma sessão nova. Não há banco de dados, contas, colaboração remota ou implantação de produção. O modo offline dispensa internet para a visualização e requer rede para o USGS. A camada real depende de disponibilidade externa. Não use o protótipo como sistema oficial de alerta.
+O INPE tem persistência em PostGIS. Filtros, exemplos, seleção e USGS permanecem em memória. Recarregar inicia uma nova sessão de visualização. O modo offline dispensa internet para a visualização e requer rede para o USGS. A camada real depende de disponibilidade externa. Não use o protótipo como sistema oficial de alerta.

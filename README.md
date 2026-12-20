@@ -6,7 +6,17 @@
 
 [Executar](#executar) · [Primeiro experimento](#primeiro-experimento) · [Trilha e fontes](docs/laboratorio.md) · [Contribuir](CONTRIBUTING.md)
 
-## Midgard 0.4 · análise de ocorrências
+## Midgard 0.5 · Brasil em foco
+
+[Instalar FastAPI e PostGIS](docs/backend.md) · [Nomes e comparação de imagens](docs/visualizacao.md) · [Biblioteca de referências](docs/arquitetura/referencias.md)
+
+1. Execute a API e abra [Terra 3D](http://127.0.0.1:8789). Os rótulos municipais seguem o centro da câmera. Na camada Nomes de cidades, os textos periféricos têm menos contraste e nitidez.
+2. Em **Histórico · INPE**, escolha a data e o raio. Importe as detecções ou consulte um dia já gravado no PostgreSQL. O recorte retorna até 150 observações e informa o total.
+3. Em **Comparar imagens**, use Porto Alegre, 20/04/2024 e 06/05/2024. Deslize a divisória para comparar os mosaicos reais da NASA. Nuvens e resolução limitam a interpretação.
+
+Este é um projeto de defesa civil de Victor Borsari. Os clones externos ficam na biblioteca de estudos local. As revisões e decisões de arquitetura estão documentadas no Git. A aplicação não integra plataformas militares proprietárias.
+
+### Análise de ocorrências
 
 [Arquitetura](docs/arquitetura/README.md) · [Referências e revisões](docs/arquitetura/referencias.md) · [Testes](docs/qualidade.md) · [Instruções para agentes](AGENTS.md)
 
@@ -16,7 +26,7 @@ Limpe os filtros e use **Ordenar por distância** para comparar as demais ocorr�
 
 ## Terra 3D
 
-No Windows, extraia a pasta e execute **Iniciar-Midgard.cmd**. Alternativamente, rode `node server.js` e abra [localhost](http://127.0.0.1:8788). Requer Node.js 24, internet e navegador com WebGL 2. Feche o servidor com Ctrl+C.
+Na máquina preparada, execute **Iniciar-Midgard.cmd**. Para um clone novo, siga [a instalação](docs/backend.md). A visualização 3D requer internet e WebGL 2.
 
 1. Escolha **Rio de Janeiro** e clique em **Explorar**. Aguarde a resolução se ajustar ao zoom.
 2. Arraste para navegar, use a roda para aproximar e Ctrl + arraste para inclinar. Compare **Terreno 3D** ligado e desligado. A opção ×2 exagera as alturas apenas para visualização.
@@ -40,9 +50,9 @@ Um rio já continha água antes da cheia. Como separar o leito habitual da expan
 | 🟪 Sistemas distribuídos | Servidor HTTP, fluxo SSE e rejeição de duplicatas | Medir mensagens perdidas após uma desconexão |
 | 🟧 Visão computacional | Segmentação por NDWI e avaliação por IoU | Comparar com um modelo treinado em cenas distintas |
 
-## Executar
+## Executar o laboratório
 
-Baixe o ZIP da branch, extraia os arquivos e abra **lab.html** no navegador. O painel funciona offline. Para experimentar a comunicação entre processos, execute na raiz com Node.js 24, sem instalar pacotes:
+Baixe o ZIP da branch, extraia os arquivos e abra **lab.html** no navegador. O painel funciona offline. Com a API da v0.5 rodando, abra o NDWI em duas abas. Para uma alternativa sem banco, execute a versão Node.js 24 na porta 8788:
 
 ```sh
 node --test

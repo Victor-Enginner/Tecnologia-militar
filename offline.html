@@ -5,9 +5,10 @@
 <nav><a href="index.html">Terra 3D</a><span>Offline</span><a href="lab.html">NDWI</a></nav>
 <div class="sys"><span id="origin">Simulação</span><time id="clock"></time></div></header>
 <main>
+<div id="placeNames" aria-hidden="true"></div><div id="placeContext" hidden></div>
 <canvas id="sky"></canvas><canvas id="world" aria-label="Globo terrestre interativo. Arraste para girar e use a roda para aproximar."></canvas>
 <div id="tabs"><button id="tLayers" aria-controls="left">Camadas</button><button id="tFeed" aria-controls="right">Eventos</button></div>
-<aside id="left"><h2>Temas ativos <small id="count"></small></h2><div id="layers"></div>
+<aside id="left"><h2>Temas ativos <small id="count"></small></h2><div id="layers"></div><label title="Catálogo Municípios Brasileiros · Kelvin S. do Prado">Nomes de cidades<input type="checkbox" id="names" checked></label>
 <h3>Cartografia</h3>
 <label>Fronteiras<input id="lines" type="checkbox" checked></label>
 <label>Grade geográfica<input id="grid" type="checkbox" checked></label>
@@ -20,5 +21,5 @@
 <div id="info" aria-live="polite" role="region" aria-label="Detalhes do evento" hidden></div>
 </main>
 <footer><span id="coords"></span><span id="hint">Arraste para girar &nbsp; / &nbsp; Role para aproximar</span><span><a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">NASA Black Marble 2016</a> · <a href="https://naturalearthdata.com/">Natural Earth</a></span></footer>
-<script src="atlas.js"></script><script src="domain/catalog.js"></script><script src="sources/examples.js"></script><script src="sources/usgs.js"></script><script src="events.js"></script><script src="map.js"></script></body></html>
+<script src="atlas.js"></script><script src="domain/catalog.js"></script><script src="sources/examples.js"></script><script src="sources/usgs.js"></script><script src="events.js"></script><script src="sources/cities.js"></script><script src="labels.js"></script><script src="map.js"></script></body></html>
 

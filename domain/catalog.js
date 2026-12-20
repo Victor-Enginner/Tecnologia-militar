@@ -1,6 +1,6 @@
 // Estado independente de DOM, rede e posição da câmera.
 const Catalog = (() => {
-  const types = ['Cheias','Incêndios','Sismos','Estações','Boias oceânicas']
+  const types = ['Cheias','Incêndios','Sismos','Estações','Boias oceânicas','Focos INPE']
   const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()
   function create(items) {
     return {items, selected:items[0]?.id, query:'', source:'', enabled:types.map(()=>true),
@@ -15,6 +15,11 @@ const Catalog = (() => {
     switch(a.kind) {
       case 'filter': return {...s,query:a.query,enabled:a.enabled,source:a.source}
       case 'select': return {...s,selected:a.id,notice:''}
+      case 'inpe': {
+        const items=[...a.records,...s.items.filter(e=>e.source!=='INPE')]
+        const removed=s.selected&&!items.some(e=>e.id===s.selected)
+        return {...s,items,selected:removed?null:s.selected,notice:removed?'A seleção anterior saiu do recorte.':''}
+      }
       case 'begin': return {...s,phase:'loading',request:s.request+1}
       case 'fail': return a.request===s.request ? {...s,phase:'error'} : s
       case 'receive': {
@@ -37,7 +42,7 @@ const Catalog = (() => {
   function exportView(s) {
     return {type:'FeatureCollection',features:visible(s).map(({id,x,y,type,...props})=>({
       type:'Feature',id,geometry:{type:'Point',coordinates:[x,y]},
-      properties:{...props,category:types[type],receivedAt:props.source==='USGS'?s.received:null}
+      properties:{...props,category:types[type],receivedAt:props.source==='USGS'?s.received:props.receivedAt??null}
     }))}
   }
   return {distance,create,reduce,visible,types,exportView}

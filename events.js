@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id)
-const colors=['#00eeff','#ff733a','#ed89ff','#36ff91','#ffed33']
+const colors=['#00eeff','#ff733a','#ed89ff','#36ff91','#ffed33','#ff3d61']
 let state=Catalog.create(examples),visible=[],chosen
 function node(tag,parent,text,cls){
   const el=document.createElement(tag)
@@ -10,7 +10,7 @@ function node(tag,parent,text,cls){
 }
 function dispatch(action){state=Catalog.reduce(state,action)}
 function dot(parent,type){node('i',parent).style.setProperty('--color',colors[type])}
-const layerBoxes=Catalog.types.map((name,index)=>{
+const layerBoxes=Catalog.types.slice(0,$('history')?6:5).map((name,index)=>{
   const row=node('label',$('layers'))
   dot(row,index)
   node('span',row,name)
@@ -60,7 +60,7 @@ let sortNear=false
 function refresh(){
   visible=Catalog.visible(state)
   chosen=visible.find(e=>e.id===state.selected)
-  $('count').textContent=state.enabled.filter(Boolean).length+' / 5'
+  $('count').textContent=layerBoxes.filter(b=>b.checked).length+' / '+layerBoxes.length
   $('total').textContent=visible.length+' / '+state.items.length
   $('export').disabled=!visible.length
   document.querySelectorAll('#layers .n').forEach((el,i)=>el.textContent=state.items.filter(e=>e.type===i).length)
@@ -92,7 +92,7 @@ function refresh(){
   showSource()
   schedule()
 }
-const utc=s=>s.slice(0,16).replace('T',' ')+' UTC'
+const utc=s=>new Date(s).toISOString().slice(0,16).replace('T',' ')+' UTC'
 function showSource(){
   const received=state.items.filter(e=>e.source==='USGS').length
   const filtered=visible.filter(e=>e.source==='USGS').length
@@ -102,7 +102,7 @@ function showSource(){
   $('status').textContent=(error?'Falha · dados preservados. ':'')+(state.received?
     received+(received===1?' recebido · ':' recebidos · ')+filtered+' no filtro\n'+utc(state.received):'Sem consulta válida · simulação')
   $('status').classList.toggle('error',error)
-  $('origin').textContent=error?'USGS indisponível':state.received?'USGS + simulação':'Simulação'
+  $('origin').textContent=error?'USGS indisponível':[...new Set(state.items.map(e=>e.source))].join(' + ')
 }
 $('usgs').onclick=async()=>{
   dispatch({kind:'begin'})

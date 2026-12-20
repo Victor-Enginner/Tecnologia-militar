@@ -8,6 +8,14 @@ const cities=[
  ['Nova York',-74,40.72,8100],['Alpes · Chamonix',6.87,45.92,12500]
 ]
 for(const [i,city] of cities.entries())$('city').add(new Option(city[0],i))
+const brazilPlaces=PlaceLabels.places.filter(p=>!cities.some(c=>c[0]===p.name&&Math.abs(p.x-c[1])<.2))
+const group=document.createElement('optgroup')
+group.label='Municípios brasileiros'
+for(const p of brazilPlaces){
+  group.append(new Option(p.title,cities.length))
+  cities.push([p.name,p.x,p.y,20000])
+}
+$('city').append(group)
 let viewer,provider,inclined=false
 const url='https://cdn.jsdelivr.net/npm/cesium@1.132.0/Build/Cesium/'
 window.CESIUM_BASE_URL=url
@@ -111,6 +119,7 @@ async function start(){
     const p=camera.positionCartographic
     $('coords').textContent=C.Math.toDegrees(p.latitude).toFixed(3)+'°  '+C.Math.toDegrees(p.longitude).toFixed(3)+'°   ↑ '+(p.height>1000?(p.height/1000).toFixed(1)+' km':Math.round(p.height)+' m')
   })
+  PlaceLabels.attach(viewer)
   window.mapReady=true
   refresh()
   C.ArcGISTiledElevationTerrainProvider.fromUrl('https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer')

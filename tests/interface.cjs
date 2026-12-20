@@ -1,7 +1,7 @@
 // Rodar com node tests/interface.cjs após iniciar o servidor.
 const {chromium}=require('playwright')
 const assert=require('node:assert/strict')
-const base='http://127.0.0.1:8788/'
+const base=process.env.MIDGARD_URL||'http://127.0.0.1:8788/'
 const sample={type:'Feature',id:'abc',properties:{time:100,mag:3,place:'Teste Brasil'},geometry:{type:'Point',coordinates:[-50,-10]}}
 async function check(browser,mode,width){
  const mobile=width<1000, online=mode==='index.html'
@@ -15,6 +15,7 @@ async function check(browser,mode,width){
  if(online)await p.waitForFunction(()=>document.querySelector('#loading').hidden&&viewer?.scene.globe.tilesLoaded,null,{timeout:90000})
  await p.waitForSelector('#total',{state:'attached'})
  const shot=async key=>{if(process.env.SHOTS)await p.screenshot({path:process.env.SHOTS+'/'+key+width+'.png'})}
+ await p.waitForFunction(()=>document.querySelectorAll('#placeNames span:not([hidden])').length>0)
  await shot(online?'earth':'night')
  const panel=async id=>{if(!await p.isVisible('#'+id))await p.click(id==='left'?'#tLayers':'#tFeed')}
  const update=async()=>{
@@ -29,6 +30,9 @@ async function check(browser,mode,width){
  await p.fill('#query','Manaus')
  await p.click('#feed button')
  await panel('left')
+ await p.uncheck('#names')
+ await p.waitForFunction(()=>document.querySelectorAll('#placeNames span:not([hidden])').length===0)
+ await p.check('#names')
  await p.locator('#layers input').nth(1).uncheck()
  await p.locator('#layers input').nth(2).uncheck()
  const before=await p.innerText('#coords')

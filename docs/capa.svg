@@ -7,7 +7,7 @@
 <rect width="1200" height="324" fill="#000000"/><rect width="1200" height="324" fill="url(#g)"/>
 <g opacity=".55"><use href="#s" x="-192"/><use href="#s" x="-144"/><use href="#s" x="-96"/><use href="#s" x="-48"/><use href="#s" x="0"/><use href="#s" x="48"/><use href="#s" x="96"/><use href="#s" x="144"/><use href="#s" x="192"/><use href="#s" x="240"/><use href="#s" x="288"/></g>
 <use href="#r" fill="none" stroke="#66f3cf" stroke-width="24"/>
-<g font-family="monospace" fill="#ff294e" font-size="18" letter-spacing="3"><text x="52" y="67">04 / INTELIGÊNCIA GEOESPACIAL</text>
+<g font-family="monospace" fill="#ff294e" font-size="18" letter-spacing="3"><text x="52" y="67">05 / INTELIGÊNCIA GEOESPACIAL</text>
 <text x="48" y="178" font-family="Arial,sans-serif" font-weight="bold" font-size="84" letter-spacing="-3" fill="white">MIDGARD <tspan fill="#ff294e">BRASIL</tspan></text>
-<text x="54" y="252" fill="#c0d7da">VICTOR BORSARI  /  VERSÃO 0.4</text></g>
+<text x="54" y="252" fill="#c0d7da">VICTOR BORSARI  /  VERSÃO 0.5</text></g>
 <path d="M0 316H400" stroke="#ff294e" stroke-width="16"/><path d="M400 316H800" stroke="#ae94fe" stroke-width="16"/><path d="M800 316H1200" stroke="#ff9758" stroke-width="16"/></svg>

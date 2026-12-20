@@ -1,6 +1,6 @@
-# Verificação da versão 0.4
+# Verificação da versão 0.5
 
-Execute `node --test` com Node 24. Para os testes de interface, instale Playwright como ferramenta de desenvolvimento, por exemplo `npm install --no-save --package-lock=false playwright@1.56.1`. Com o Chrome instalado e `node server.js` em outro terminal, execute `node tests/interface.cjs`. Use `--offline` para testar apenas o Canvas.
+Para o banco, siga [a suíte de integração](backend.md). Execute `node --test` com Node 24. Para os testes de interface, instale Playwright como ferramenta de desenvolvimento, por exemplo `npm install --no-save --package-lock=false playwright@1.56.1`. Com o Chrome instalado e `node server.js` em outro terminal, execute `node tests/interface.cjs`. Use `--offline` para testar apenas o Canvas.
 
 O teste intercepta o USGS localmente e cria respostas controladas. A mensagem ERR_FAILED é esperada na etapa de desconexão induzida. As páginas 3D usam Cesium e provedores de terreno e imagem reais. A suíte percorre resoluções de 1440 × 900 e 390 × 844 em Chromium. Isso não equivale a testar hardware móvel real.
 

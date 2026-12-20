@@ -6,3 +6,7 @@ data/
 midgard-simulado*.csv
 
 *.geojson
+
+.venv/
+__pycache__/
+*.pyc
