@@ -97,9 +97,10 @@ function showSource(){
   const received=state.items.filter(e=>e.source==='USGS').length
   const filtered=visible.filter(e=>e.source==='USGS').length
   const error=state.phase==='error'
+  const delayed=state.received&&Date.now()-Date.parse(state.received)>900000
   $('usgs').disabled=state.phase==='loading'
   $('usgs').textContent=error?'Tentar novamente':$('usgs').disabled?'Consultando…':'↻  Atualizar sismos'
-  $('status').textContent=(error?'Falha · dados preservados. ':'')+(state.received?
+  $('status').textContent=(error?'Falha · dados preservados. ':delayed?'Coleta atrasada · ':'')+(state.received?
     received+(received===1?' recebido · ':' recebidos · ')+filtered+' no filtro\n'+utc(state.received):window.archiveApi?'Sem consulta válida':'Sem consulta válida · simulação')
   $('status').classList.toggle('error',error)
   $('origin').textContent=error?'USGS indisponível':[...new Set(state.items.map(e=>e.source))].join(' + ')
@@ -112,7 +113,7 @@ $('usgs').onclick=async()=>{
     const snapshot=window.midgardAutomatic?await api('quakes'):null
     const records=snapshot?Usgs.decode(snapshot):await Usgs.load()
     dispatch({kind:'receive',request,records,at:snapshot?.collected||new Date().toISOString()})
-    if(snapshot&&(snapshot.problem||Date.now()-Date.parse(snapshot.collected)>900000))dispatch({kind:'fail',request})
+    if(snapshot?.problem)dispatch({kind:'fail',request})
   }catch{dispatch({kind:'fail',request})}
   refresh()
 }

@@ -12,6 +12,16 @@ const data={
  ['usgs/'+yesterday+'.jsonl']:['01','23'].map(id=>JSON.stringify({...row,id,source:'USGS',reading:'3',utc:yesterday+'T'+id+':00:00Z'})).join('\n')
 }
 const api=client(distance,async key=>data[key.split('?')[0]])
+test('o histórico usa a mesma revisão do índice mesmo depois de uma nova coleta',async()=>{
+ const refs=[]
+ let current='primeira'
+ const archive=client(distance,async (key,ref)=>{refs.push(ref);return data[key]},async()=>current)
+ await archive('collector')
+ current='segunda'
+ await archive('history?x=-45&y=-20&km=5&day='+today)
+ await archive('quakes')
+ assert.deepEqual(refs,['primeira','primeira','segunda','segunda'])
+})
 test('calendário, recorte e dia vazio confirmado',async()=>{
  assert.equal((await api('days'))[0].day,today)
  const query='history?x=-45&y=-20&km=5&day='

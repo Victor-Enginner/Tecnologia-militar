@@ -1,9 +1,25 @@
 // Mesmo contrato de leitura da API. Nenhum segredo ou banco no navegador.
 const Archive = (() => {
-  const base='https://raw.githubusercontent.com/Victor-Enginner/Tecnologia-militar/dados-ambientais/'
+  const repo='Victor-Enginner/Tecnologia-militar'
+  const branch='dados-ambientais'
+  const base='https://raw.githubusercontent.com/'+repo+'/'
+  let pending
+  async function resolveRevision(){
+    try{
+      const res=await fetch('https://api.github.com/repos/'+repo+'/git/ref/heads/'+branch,
+        {cache:'no-store',signal:AbortSignal.timeout(5000)})
+      const sha=res.ok&&(await res.json()).object?.sha
+      if(typeof sha==='string'&&/^[a-f0-9]{40}$/.test(sha))return sha
+    }catch{/* A leitura direta continua disponível se a API estiver fora do ar. */}
+    return 'refs/heads/'+branch
+  }
+  function revision(){
+    if(!pending)pending=resolveRevision().finally(()=>{pending=null})
+    return pending
+  }
   const date=t=>new Date(t).toISOString().slice(0,10)
-  async function read(path){
-    const response=await fetch(base+path,{cache:'no-store',signal:AbortSignal.timeout(25000)})
+  async function read(path,ref){
+    const response=await fetch(base+ref+'/'+path,{cache:'no-store',signal:AbortSignal.timeout(25000)})
     if(!response.ok)throw Error('Arquivo indisponível')
     return response.text()
   }
@@ -19,14 +35,17 @@ const Archive = (() => {
       return r
     }).sort((a,b)=>Date.parse(b.utc)-Date.parse(a.utc))
   }
-  function client(distance,load=read){
+  function client(distance,load=read,resolve=load===read?revision:async()=>branch){
     let status
-    const metadata=async()=>JSON.parse(await load('status.json'))
+    async function metadata(){
+      const ref=await resolve()
+      return {...JSON.parse(await load('status.json',ref)),ref}
+    }
     async function daily(source,day,meta){
       const count=meta.files[source][day]
       if(count===0)return []
       if(!Number.isInteger(count)||count<1||date(day)!==day)throw Error('Dia indisponível')
-      const rows=parse(await load(source.toLowerCase()+'/'+day+'.jsonl?v='+encodeURIComponent(meta[source].success)),source,day)
+      const rows=parse(await load(source.toLowerCase()+'/'+day+'.jsonl',meta.ref),source,day)
       if(rows.length!==count)throw Error('Lote incompleto')
       return rows
     }
