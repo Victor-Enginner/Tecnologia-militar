@@ -41,3 +41,17 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v5
         id: deployment
+  verify:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - name: Validar o site publicado em desktop e celular
+        run: node tests/public.cjs

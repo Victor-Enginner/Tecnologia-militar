@@ -8,9 +8,9 @@
 
 ## v0.7 · Mapa público
 
-[Abrir o Midgard Brasil v0.7 pelo RawGitHack](https://rawcdn.githack.com/Victor-Enginner/Tecnologia-militar/18c8a2d16a0a81ba809000372d390a5ce7733e3c/index.html) · [Publicações do Pages](https://github.com/Victor-Enginner/Tecnologia-militar/actions/workflows/pages.yml)
+[Abrir o Midgard Brasil no GitHub Pages](https://victor-enginner.github.io/Tecnologia-militar/) · [Publicações e testes do site](https://github.com/Victor-Enginner/Tecnologia-militar/actions/workflows/pages.yml)
 
-Se aparecer o aviso de conteúdo externo do RawGitHack, confira o endereço e selecione **Open the page**. Essa prévia usa o código do commit `18c8a2d` e acompanha os dados novos. O endereço do [GitHub Pages](https://victor-enginner.github.io/Tecnologia-militar/) depende da ativação em Settings → Pages e da execução bem-sucedida do workflow Midgard Pages.
+O site é publicado a partir da branch `main`. Após a publicação, o GitHub Actions testa o globo 3D e a leitura dos dados em larguras de 1440 e 390 pixels. A coleta ambiental roda separadamente e pode sofrer atrasos. Confira a hora da coleta antes de interpretar os eventos.
 
 O mapa 3D consulta a branch de dados diretamente. No painel de camadas, confira a data UTC e a hora da coleta. Para consultar outra região, mova o globo, abra **Calendário · INPE**, escolha o dia e o raio e consulte o recorte. **Hoje · Brasil** retoma a atualização automática. O mapa mostra os 150 focos mais recentes do recorte e informa o total.
 
