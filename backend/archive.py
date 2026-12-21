@@ -30,6 +30,11 @@ def snapshot(root,now):
     root.mkdir(parents=True,exist_ok=True)
     meta=root/'status.json'
     states=json.loads(meta.read_text(encoding='utf8')) if meta.exists() else {}
+    if 'files' not in states:
+        states['files']={}
+        for code in ('INPE','USGS'):
+            states['files'][code]={p.stem:len(p.read_bytes().splitlines())
+                                   for p in (root/code.lower()).glob('*.jsonl')}
     today=now.date()
     failed=[]
     for name,source,day in [('INPE','INPE',today),('USGS','USGS',today),
@@ -44,7 +49,8 @@ def snapshot(root,now):
             for row in rows:
                 groups.setdefault(row[4].date(),[]).append(row)
             for d,group in groups.items():
-                save(root,source,d,group,now)
+                states['files'][source][str(d)]=save(root,source,d,group,now)
+            states['files'][source].setdefault(str(day),0)
             state.update(success=now.isoformat(),day=str(day),count=len(rows),error=None,
                          latest=max((r[4].isoformat() for r in rows),default=None),
                          url=QUAKES if source=='USGS' else url(day))

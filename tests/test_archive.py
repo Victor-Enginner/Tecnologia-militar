@@ -27,6 +27,8 @@ class ArchiveTests(unittest.TestCase):
             state=json.loads((root/'status.json').read_text())['INPE']
             self.assertEqual(state['success'],now.isoformat())
             self.assertEqual(state['error'],'TimeoutError')
+            files=json.loads((root/'status.json').read_text())['files']
+            self.assertEqual(files['INPE'],{'2026-12-20':1,'2026-12-21':1})
 
     def test_quake_validation(self):
         item={'id':'abc','properties':{'time':1000,'mag':3.2},
