@@ -1,0 +1,56 @@
+name: midgard
+x-runtime: &runtime
+  build: .
+  image: midgard-local:0.6
+  restart: unless-stopped
+  read_only: true
+  tmpfs:
+    - /tmp:size=32m
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  environment:
+    MIDGARD_WORKER: "1"
+    DATABASE_URL: "postgresql://midgard:${MIDGARD_PASSWORD:?Execute python -m backend.configure}@db:5432/midgard"
+  depends_on:
+    db:
+      condition: service_healthy
+  logging:
+    options:
+      max-size: "5m"
+      max-file: "3"
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: midgard
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Execute python -m backend.configure}"
+      MIDGARD_PASSWORD: "${MIDGARD_PASSWORD:?Execute python -m backend.configure}"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backend/db-init.sql:/docker-entrypoint-initdb.d/99-midgard.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -h 127.0.0.1 -U postgres -d midgard"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+  api:
+    <<: *runtime
+    ports:
+      - "127.0.0.1:${MIDGARD_PORT:-8789}:8789"
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8789/api/health',timeout=4)"]
+      interval: 15s
+      timeout: 6s
+      retries: 5
+  worker:
+    <<: *runtime
+    command: ["python","-m","backend.worker"]
+    healthcheck:
+      test: ["CMD","python","-c","import os,time; assert time.time()-os.stat('/tmp/midgard-heartbeat').st_mtime<240"]
+      interval: 30s
+      timeout: 5s
+      start_period: 180s
+      retries: 3
+volumes:
+  pgdata:

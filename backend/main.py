@@ -21,13 +21,17 @@ def db():
     conn.execute("SET TIME ZONE 'UTC'")
     return conn
 
+def init_schema():
+    with db() as conn:
+        conn.execute('SELECT pg_advisory_xact_lock(560060)')
+        conn.execute(Path(__file__).with_name('schema.sql').read_text(encoding='utf8'))
+
 @asynccontextmanager
 async def lifespan(app):
-    with db() as conn:
-        conn.execute(Path(__file__).with_name('schema.sql').read_text(encoding='utf8'))
+    init_schema()
     yield
 
-app=FastAPI(title='Midgard Brasil', version='0.5.0', lifespan=lifespan)
+app=FastAPI(title='Midgard Brasil', version='0.6.0', lifespan=lifespan)
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=['127.0.0.1','localhost','testserver'])
 
 @app.get('/api/health')
@@ -35,12 +39,40 @@ def health():
     with db() as conn:
         return {'postgis':conn.execute('SELECT postgis_version()').fetchone()[0]}
 
-def persist(rows):
-    with db() as conn, conn.cursor() as c:
+@app.get('/api/collector')
+def status():
+    with db() as conn:
+        states={r[0]:dict(attempt=r[1],success=r[2],amount=r[3],problem=r[4])
+            for r in conn.execute('SELECT name,attempt,success,amount,problem FROM feed_state')}
+    return dict(automatic=os.getenv('MIDGARD_WORKER')=='1',sources=states)
+
+@app.get('/api/quakes')
+def quakes():
+    with db() as conn:
+        stamp=conn.execute("SELECT success,problem FROM feed_state WHERE name='USGS'").fetchone()
+        if not stamp or not stamp[0]:
+            raise HTTPException(503,'Aguardando USGS')
+        rows=conn.execute("""SELECT external_id,place,reading,observed_at,ST_X(location),ST_Y(location)
+            FROM observations WHERE source='USGS' AND observed_at>=now()-interval '24 hours'
+            ORDER BY observed_at DESC""").fetchall()
+    return dict(type='FeatureCollection',collected=stamp[0],problem=stamp[1],features=[
+        dict(type='Feature',id=k,properties=dict(place=p,mag=float(m),time=int(t.timestamp()*1000)),
+             geometry=dict(type='Point',coordinates=[x,y])) for k,p,m,t,x,y in rows])
+
+def persist(rows, conn=None):
+    if conn is None:
+        with db() as connection:
+            return persist(rows,connection)
+    with conn.cursor() as c:
         c.executemany('''INSERT INTO observations
             (source,external_id,place,reading,observed_at,location)
             VALUES (%s,%s,%s,%s,%s,ST_SetSRID(ST_MakePoint(%s,%s),4326))
-            ON CONFLICT (source,external_id) DO NOTHING''',rows)
+            ON CONFLICT (source,external_id) DO UPDATE
+            SET reading=excluded.reading,place=excluded.place,location=excluded.location,
+                observed_at=excluded.observed_at, received_at=now()
+            WHERE excluded.source='USGS' AND
+              (observations.reading,observations.place,observations.observed_at,observations.location)
+              IS DISTINCT FROM (excluded.reading,excluded.place,excluded.observed_at,excluded.location)''',rows)
         return c.rowcount
 
 @app.post('/api/inpe/{day}')
@@ -59,14 +91,14 @@ def ingest(day:date):
 def days():
     with db() as conn:
         return [{'day':d,'count':n} for d,n in conn.execute(
-            'SELECT observed_at::date,count(*) FROM observations GROUP BY 1 ORDER BY 1 DESC')]
+            'SELECT observed_at::date,count(*) FROM observations WHERE source=%s GROUP BY 1 ORDER BY 1 DESC',('INPE',))]
 
 @app.get('/api/history')
 def history(day:date, x:float=Query(ge=-180,le=180), y:float=Query(ge=-90,le=90),
             km:int=Query(250,ge=1,le=6000), limit:int=Query(150,ge=1,le=500)):
     sql="""SELECT source, external_id, place, reading, observed_at, received_at,
             ST_X(location),ST_Y(location),count(*) OVER()
-          FROM observations WHERE observed_at >= %s::date AND observed_at < %s::date+1
+          FROM observations WHERE source='INPE' AND observed_at >= %s::date AND observed_at < %s::date+1
           AND ST_DWithin(location::geography,ST_SetSRID(ST_MakePoint(%s,%s),4326)::geography,%s)
           ORDER BY observed_at DESC,external_id LIMIT %s"""
     with db() as conn:

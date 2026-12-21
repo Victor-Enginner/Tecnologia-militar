@@ -65,14 +65,22 @@ async function latest(){
   $('sync').disabled=$('history').disabled=$('today').disabled=true
   try{
     let cached=false
-    try{await api('inpe/'+day,'POST')}catch{cached=true}
+    const health=await api('collector')
+    window.midgardAutomatic=health.automatic
+    if(!lastQuake){lastQuake=Date.now();$('usgs').click()}
+    const current=health.sources.INPE
+    if(health.automatic){
+      cached=!current?.success||!!current.problem||Date.now()-Date.parse(current.success)>1200000
+    }else{
+      try{await api('inpe/'+day,'POST')}catch{cached=true}
+    }
     const result=await api('history?day='+day+'&x=-53&y=-12&km=6000')
     if(id!==version)return
     dispatch({kind:'inpe',records:result.items})
     refresh()
     $('fresh').textContent=(cached?'Cache · falha na fonte':'INPE · '+result.total+' focos')+' · '+day+' UTC'+
       (result.items.length?'\nÚltimo foco '+utc(result.items[0].observedAt):' · sem dados hoje')+
-      '\nConsulta '+new Date().toISOString().slice(11,16)+' UTC · a cada 10 min'
+      (health.automatic?'\nColetor · '+(current?.success?utc(current.success):'aguardando'):'\nConsulta '+new Date().toISOString().slice(11,16)+' UTC')
     $('archive').textContent='Brasil · '+result.items.length+' de '+result.total+' exibidos'
     await dates()
   }catch{if(id===version)$('fresh').textContent='INPE indisponível · dados anteriores preservados'}
@@ -83,9 +91,9 @@ function poll(){
   calendar()
   if(document.hidden)return
   if(autoToday&&Date.now()-lastAttempt>=600000)latest()
-  if(Date.now()-lastQuake>=300000&&!$('usgs').disabled){lastQuake=Date.now();$('usgs').click()}
+  if(window.midgardAutomatic!==undefined&&Date.now()-lastQuake>=300000&&!$('usgs').disabled){lastQuake=Date.now();$('usgs').click()}
 }
-if(location.port==='8789'||location.protocol==='https:'){
+if(location.protocol==='https:'||(location.protocol==='http:'&&location.port!=='8788')){
   poll()
   setInterval(poll,15000)
   document.addEventListener('visibilitychange',poll)

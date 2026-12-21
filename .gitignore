@@ -10,3 +10,4 @@ midgard-simulado*.csv
 .venv/
 __pycache__/
 *.pyc
+*.dump

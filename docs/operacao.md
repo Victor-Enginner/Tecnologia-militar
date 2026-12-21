@@ -1,0 +1,46 @@
+# Midgard 0.6 · coleta sem navegador
+
+## Coleta pública com orçamento zero
+
+O workflow [Coleta ambiental](https://github.com/Victor-Enginner/Tecnologia-militar/actions/workflows/collect.yml) roda em ubuntu-latest no repositório público, sem runner pago, sem armazenamento de artefatos de Actions e sem serviço de hospedagem contratado. A frequência solicitada é nos minutos 07, 17, 27, 37, 47 e 57 de cada hora UTC. Também admite Run workflow na main. Um push na main que modifique os arquivos de coleta dispara a primeira execução.
+
+Consulte [status.json](https://github.com/Victor-Enginner/Tecnologia-militar/blob/dados-ambientais/status.json) e a [branch de dados](https://github.com/Victor-Enginner/Tecnologia-militar/tree/dados-ambientais). Os arquivos inpe/AAAA-MM-DD.jsonl e usgs/AAAA-MM-DD.jsonl têm uma linha por identificador. Cada linha contém origem, identificador, local, leitura, instante UTC, longitude e latitude. As fontes são o [INPE](https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/) e o [USGS](https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson). Focos de calor não são contagens de incêndios independentes.
+
+- attempt indica a tentativa. success é a última execução bem-sucedida. latest é a hora da última observação disponível. error identifica falha. O campo count indica o tamanho do lote retornado, não o total histórico.
+- A rotina lê o INPE do dia, reconcilia o dia anterior uma vez por dia após sucesso e lê as últimas 24 horas do USGS. Observações revisadas substituem o mesmo ID no arquivo daquele dia. Quedas prolongadas podem deixar lacunas. Os arquivos preservam registros que desapareçam do feed. Não os trate como catálogo final revisado.
+- O GitHub pode atrasar ou descartar execuções. Em repositórios públicos, 60 dias sem atividade podem desativar o agendamento. Confira a última execução e o crescimento da branch periodicamente. Para pausar, desative o workflow no GitHub. Se necessário, reative e execute manualmente. Não há garantia de disponibilidade contínua.
+- O agendamento usa permissão de escrita apenas no job de publicação. A branch de dados não dispara a CI da aplicação. A coleta não usa arquivos privados, cartão ou credenciais externas. As regras de gratuidade dependem de o repositório continuar público e usar runners padrão. [Agendamento](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) · [Cobrança](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
+- O arquivo remoto é independente do PostGIS da máquina. O GitHub não fornece uma API FastAPI permanente. Ao abrir o Midgard local, consulte a data desejada ou importe os dias pelo histórico do INPE. Para examinar os arquivos públicos sem banco, use um clone raso separado da branch dados-ambientais.
+
+## Docker Compose em uma máquina Linux com Docker
+
+Na raiz do projeto, com Python 3 e Compose v2, use os comandos abaixo. O primeiro gera duas senhas aleatórias em um arquivo local ignorado pelo Git. Execute-o apenas na primeira instalação. Guarde o .env com segurança junto do backup. O banco do Compose começa vazio, separado do banco portátil do Windows.
+
+```sh
+python3 -m backend.configure
+docker compose config --quiet
+docker compose up -d --build --wait
+docker compose ps
+curl -fsS http://127.0.0.1:8789/api/collector
+docker compose logs --tail=30 worker
+```
+
+O endereço é [127.0.0.1:8789](http://127.0.0.1:8789/). Para coexistir com outro servidor local, acrescente MIDGARD_PORT=8790 ao .env e use a porta 8790. O banco usa volume nomeado. A API escuta somente no loopback do host. Não abra a porta para a internet. Não há autenticação multiusuário.
+
+A API e o worker compartilham uma imagem sem privilégios de administrador. O banco cria a extensão PostGIS e um papel separado para a aplicação. O worker agenda INPE a cada 600 segundos após a conclusão e USGS a cada 300. Em falha, tenta de novo após aproximadamente um minuto. O heartbeat mede o processo. Confira também o campo problem em /api/collector. O Docker reinicia processos encerrados, mas marcar unhealthy sozinho não reinicia o contêiner.
+
+Para parar sem apagar dados, use docker compose down. Para reiniciar a coleta, use docker compose up -d. Evite down -v. Antes de trocar versões, faça backup e teste a restauração em outra base.
+
+```sh
+docker compose exec -T db pg_dump -U postgres -Fc midgard > midgard.dump
+```
+
+Não versionar cópias de segurança. Não altere senhas do .env sem alterar também os papéis já existentes no volume.
+
+## Escolha de hospedagem
+
+[Altare Workstations](https://docs.altare.gg/workstations) oferece Linux e Docker, porém o programa gratuito beta tem vagas limitadas e [desligamento por ociosidade](https://docs.altare.gg/workstations/auto-stop). O suporte do Postgres gerenciado à extensão PostGIS não foi confirmado. Não há dependência do Altare nesta versão. O Compose precisa de um host ligado para servir o mapa e a API. A coleta do GitHub é o caminho independente do PC.
+
+## Recuperação
+
+Se o coletor for interrompido, confira primeiro o histórico de Actions ou /api/collector conforme o ambiente. Corrija a fonte, repita a coleta e compare IDs com o dia anterior. Para reverter o código, use uma branch baseada no último commit validado preservando a branch de dados e o volume. Para executar apenas um ciclo contra uma DATABASE_URL já configurada, use python -m backend.worker --once.

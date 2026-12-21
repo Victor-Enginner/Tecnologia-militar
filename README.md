@@ -6,6 +6,14 @@
 
 [Executar](#executar) · [Primeiro experimento](#primeiro-experimento) · [Trilha e fontes](docs/laboratorio.md) · [Contribuir](CONTRIBUTING.md)
 
+## v0.6 · Coleta ambiental automática
+
+O GitHub Actions consulta focos de calor do INPE e sismos globais do USGS a cada dez minutos, sujeito a atrasos e falhas. A coleta independe do PC. Confira o horário da observação e a última consulta bem-sucedida antes de usar os dados.
+
+[Estado das fontes](https://github.com/Victor-Enginner/Tecnologia-militar/blob/dados-ambientais/status.json) · [Execuções](https://github.com/Victor-Enginner/Tecnologia-militar/actions/workflows/collect.yml) · [Instalação Docker e recuperação](docs/operacao.md)
+
+O Docker Compose executa mapa, API, PostGIS e coletor em um computador ligado. O arquivo público e o banco local são independentes.
+
 ## Continuidade do projeto
 
 [Plano de sprints](DOC/README.md) · [Como assumir uma tarefa](DOC/CONTINUIDADE.md) · [Ferramentas](DOC/FERRAMENTAS.md) · [Porto Alegre](DOC/PORTO-ALEGRE.md)

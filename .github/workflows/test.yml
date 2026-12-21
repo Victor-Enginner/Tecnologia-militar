@@ -1,5 +1,8 @@
 name: Testes
-on: [push, pull_request]
+on:
+  push:
+    branches-ignore: [dados-ambientais]
+  pull_request:
 permissions:
   contents: read
 jobs:
@@ -44,3 +47,23 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           TEST_DATABASE_URL: postgresql://postgres:ephemeral_ci@localhost:5432/midgard_test
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m backend.configure
+      - run: docker compose config --quiet && docker compose build api
+      - run: docker compose up -d --no-build --wait --wait-timeout 240
+      - name: Conferir API, execução do worker e persistência
+        run: |
+          set -eu
+          curl -fsS http://127.0.0.1:8789/api/health
+          curl -fsS http://127.0.0.1:8789/api/collector | python -c "import sys,json; d=json.load(sys.stdin); print(d); assert d['automatic'] and {'INPE','USGS'}<=set(d['sources'])"
+          docker compose restart api
+          curl --retry 8 --retry-all-errors -fsS http://127.0.0.1:8789/api/collector | python -c "import sys,json; assert 'USGS' in json.load(sys.stdin)['sources']"
+      - if: failure()
+        run: docker compose logs --tail 50
+      - if: always()
+        run: docker compose down

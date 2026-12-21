@@ -109,8 +109,10 @@ $('usgs').onclick=async()=>{
   const request=state.request
   showSource()
   try{
-    const records=await Usgs.load()
-    dispatch({kind:'receive',request,records,at:new Date().toISOString()})
+    const snapshot=window.midgardAutomatic?await api('quakes'):null
+    const records=snapshot?Usgs.decode(snapshot):await Usgs.load()
+    dispatch({kind:'receive',request,records,at:snapshot?.collected||new Date().toISOString()})
+    if(snapshot&&(snapshot.problem||Date.now()-Date.parse(snapshot.collected)>900000))dispatch({kind:'fail',request})
   }catch{dispatch({kind:'fail',request})}
   refresh()
 }

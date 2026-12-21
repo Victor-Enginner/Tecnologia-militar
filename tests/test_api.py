@@ -3,7 +3,10 @@ import unittest
 from unittest.mock import patch
 from datetime import date
 from fastapi.testclient import TestClient
-from backend import inpe, main
+from backend import inpe, main, worker
+import uuid
+import psycopg
+from psycopg import sql
 
 DAY='2024-05-06'
 HEADER='id,lat,lon,data_hora_gmt,satelite,municipio,estado\n'
@@ -21,9 +24,25 @@ class DatabaseTests(unittest.TestCase):
         env=patch.dict(os.environ,DATABASE_URL=os.environ['TEST_DATABASE_URL'])
         env.start()
         self.addCleanup(env.stop)
+        schema='test_'+uuid.uuid4().hex
+        connect=main.db
+        with connect() as conn:
+            conn.execute(sql.SQL('CREATE SCHEMA {}').format(sql.Identifier(schema)))
+        def cleanup():
+            with connect() as conn:
+                conn.execute(sql.SQL('DROP SCHEMA {} CASCADE').format(sql.Identifier(schema)))
+        self.addCleanup(cleanup)
+        def isolated():
+            conn=connect()
+            conn.execute(sql.SQL('SET search_path TO {}, public').format(sql.Identifier(schema)))
+            return conn
+        self.enterContext(patch.object(main,'db',isolated))
+        self.enterContext(patch.object(worker,'db',isolated))
+        # Public may already contain production tables. Force creation in this schema.
+        with isolated() as conn:
+            schema_sql=main.ROOT.joinpath('backend/schema.sql').read_text()
+            conn.execute(schema_sql.replace('CREATE TABLE IF NOT EXISTS','CREATE TABLE'))
         self.client=self.enterContext(TestClient(main.app))
-        with main.db() as conn:
-            conn.execute('TRUNCATE observations')
 
     def history(self,x=-51):
         return self.client.get('/api/history',params={'x':x,'y':-30,'day':DAY,'km':5}).json()
@@ -52,3 +71,26 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(self.client.get('/backend/main.py').status_code,404)
         self.assertEqual(self.client.get('/').status_code,200)
         self.assertEqual(self.client.post('/api/inpe/2999-01-01').status_code,422)
+
+    @patch('backend.worker.retrieve')
+    def test_worker_recovers(self,get):
+        day=date.fromisoformat(DAY)
+        get.return_value=inpe.parse(CSV,day)
+        self.assertTrue(worker.collect('INPE',day))
+        first=self.client.get('/api/collector').json()['sources']['INPE']
+        get.side_effect=TimeoutError()
+        self.assertFalse(worker.collect('INPE',day))
+        failed=self.client.get('/api/collector').json()['sources']['INPE']
+        self.assertEqual(failed['success'],first['success'])
+        self.assertEqual(failed['problem'],'TimeoutError')
+        get.side_effect=None
+        self.assertTrue(worker.collect('INPE',day))
+        self.assertEqual(self.history()['total'],1)
+
+    @patch('backend.worker.retrieve')
+    def test_quakes_are_separate(self,get):
+        now=main.datetime.now(main.timezone.utc)
+        get.return_value=[('USGS','abc','Teste','3.5',now,-51,-30)]
+        worker.collect('USGS',now.date())
+        self.assertEqual(self.client.get('/api/quakes').json()['features'][0]['id'],'abc')
+        self.assertEqual(self.client.get('/api/days').json(),[])

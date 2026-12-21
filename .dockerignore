@@ -1,0 +1,14 @@
+**
+!requirements.txt
+!backend/
+!backend/*.py
+!backend/schema.sql
+!domain/
+!domain/*.js
+!sources/
+!sources/*.js
+!*.html
+!*.js
+!*.css
+**/__pycache__
+**/*.pyc
