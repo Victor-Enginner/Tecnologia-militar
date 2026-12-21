@@ -4,8 +4,18 @@
 {"id":"aka2026zefxfz","source":"USGS","place":"21 km ENE of Susitna North, Alaska","reading":"2.5","utc":"2026-12-21T05:04:33.077000+00:00","lon":-149.449,"lat":62.201}
 {"id":"aka2026zeigur","source":"USGS","place":"58 km NW of Eureka Roadhouse, Alaska","reading":"2.5","utc":"2026-12-21T06:15:31.825000+00:00","lon":-147.885,"lat":62.338}
 {"id":"aka2026zekxnz","source":"USGS","place":"8 km SSE of Houston, Alaska","reading":"3.7","utc":"2026-12-21T07:34:50.315000+00:00","lon":-149.771,"lat":61.554}
-{"id":"aka2026zemhzn","source":"USGS","place":"7 km S of Houston, Alaska","reading":"2.8","utc":"2026-12-21T08:16:51.392000+00:00","lon":-149.807,"lat":61.562}
+{"id":"aka2026zelafh","source":"USGS","place":"279 km WSW of Adak, Alaska","reading":"3.7","utc":"2026-12-21T07:37:53.383000+00:00","lon":179.453,"lat":51.27}
+{"id":"aka2026zemhzn","source":"USGS","place":"7 km S of Houston, Alaska","reading":"2.8","utc":"2026-12-21T08:16:51.432000+00:00","lon":-149.805,"lat":61.563}
+{"id":"aka2026zewvbm","source":"USGS","place":"21 km WNW of Anchor Point, Alaska","reading":"3.1","utc":"2026-12-21T13:31:46.475000+00:00","lon":-152.166,"lat":59.872}
+{"id":"aka2026zeyjbs","source":"USGS","place":"20 km N of Petersville, Alaska","reading":"3.1","utc":"2026-12-21T14:17:56.806000+00:00","lon":-150.772,"lat":62.676}
+{"id":"aka2026zffxdc","source":"USGS","place":"96 km S of McCarthy, Alaska","reading":"2.5","utc":"2026-12-21T18:04:03.687000+00:00","lon":-142.714,"lat":60.569}
+{"id":"aka2026zfgjvw","source":"USGS","place":"122 km SSE of Ugashik, Alaska","reading":"3.3","utc":"2026-12-21T18:18:45.994000+00:00","lon":-156.43,"lat":56.55}
+{"id":"aka2026zfirrz","source":"USGS","place":"89 km WNW of Elfin Cove, Alaska","reading":"4.2","utc":"2026-12-21T19:27:30.289000+00:00","lon":-137.702,"lat":58.571}
+{"id":"hv75087717","source":"USGS","place":"7 km SSW of Pāhala, Hawaii","reading":"2.49","utc":"2026-12-21T20:56:04.320000+00:00","lon":-155.492660522461,"lat":19.1404991149902}
+{"id":"hv75087722","source":"USGS","place":"6 km SSW of Pāhala, Hawaii","reading":"2.49","utc":"2026-12-21T20:56:39+00:00","lon":-155.50700378418,"lat":19.1486663818359}
+{"id":"nn00928443","source":"USGS","place":"15 km NNW of Gerlach, Nevada","reading":"2.49","utc":"2026-12-21T09:20:00.836000+00:00","lon":-119.4296,"lat":40.7757}
 {"id":"pr71541993","source":"USGS","place":"3 km N of Quebradillas, Puerto Rico","reading":"2.6","utc":"2026-12-21T00:56:43.350000+00:00","lon":-66.9428333333333,"lat":18.5071666666667}
+{"id":"pr71541998","source":"USGS","place":"1 km N of Magas Arriba, Puerto Rico","reading":"3.03","utc":"2026-12-21T14:00:29.800000+00:00","lon":-66.7708333333333,"lat":18.0298333333333}
 {"id":"us7000u7ic","source":"USGS","place":"150 km NW of Puerto Villamil, Ecuador","reading":"4.8","utc":"2026-12-21T00:06:19.742000+00:00","lon":-92.0008,"lat":-0.0743}
 {"id":"us7000u7in","source":"USGS","place":"16 km SE of Aktash, Russia","reading":"4.4","utc":"2026-12-21T01:19:39.238000+00:00","lon":87.9249,"lat":50.2156}
 {"id":"us7000u7ip","source":"USGS","place":"105 km SE of Atka, Alaska","reading":"3.2","utc":"2026-12-21T01:22:59.375000+00:00","lon":-173.0413,"lat":51.5724}
@@ -13,5 +23,18 @@
 {"id":"us7000u7iy","source":"USGS","place":"8 km NE of Lluta, Peru","reading":"4.2","utc":"2026-12-21T04:08:12.710000+00:00","lon":-71.9557,"lat":-15.9571}
 {"id":"us7000u7j0","source":"USGS","place":"85 km SSW of Finschhafen, Papua New Guinea","reading":"4.5","utc":"2026-12-21T04:11:00.728000+00:00","lon":147.6117,"lat":-7.2934}
 {"id":"us7000u7jd","source":"USGS","place":"162 km SE of Attu Station, Alaska","reading":"4.3","utc":"2026-12-21T05:03:48.916000+00:00","lon":174.7845,"lat":51.7655}
+{"id":"us7000u7k0","source":"USGS","place":"65 km S of Jurm, Afghanistan","reading":"4.3","utc":"2026-12-21T06:35:25.096000+00:00","lon":70.8368,"lat":36.2748}
+{"id":"us7000u7k7","source":"USGS","place":"15 km S of Ōarai, Japan","reading":"4.6","utc":"2026-12-21T06:54:06.166000+00:00","lon":140.5808,"lat":36.1702}
 {"id":"us7000u7kb","source":"USGS","place":"8 km NE of La Cocha, Argentina","reading":"5","utc":"2026-12-21T07:23:11.957000+00:00","lon":-65.5325,"lat":-27.7143}
+{"id":"us7000u7kg","source":"USGS","place":"176 km W of Neiafu, Tonga","reading":"4.4","utc":"2026-12-21T08:00:44.353000+00:00","lon":-175.6391,"lat":-18.4544}
 {"id":"us7000u7lg","source":"USGS","place":"32 km ESE of Erciş, Turkey","reading":"5.3","utc":"2026-12-21T12:40:37.432000+00:00","lon":43.6766,"lat":38.866}
+{"id":"us7000u7lr","source":"USGS","place":"20 km SE of Ōfunato, Japan","reading":"4.5","utc":"2026-12-21T13:15:54.068000+00:00","lon":141.9074,"lat":38.9596}
+{"id":"us7000u7lu","source":"USGS","place":"56 km WNW of Lebu, Chile","reading":"4.2","utc":"2026-12-21T13:35:09.859000+00:00","lon":-74.202,"lat":-37.349}
+{"id":"us7000u7lw","source":"USGS","place":"53 km WNW of Lebu, Chile","reading":"4.1","utc":"2026-12-21T13:45:04.001000+00:00","lon":-74.1972,"lat":-37.4066}
+{"id":"us7000u7n8","source":"USGS","place":"28 km W of Liuli, Tanzania","reading":"4.9","utc":"2026-12-21T16:53:05.186000+00:00","lon":34.3729,"lat":-11.1023}
+{"id":"us7000u7nf","source":"USGS","place":"136 km S of Dampit, Indonesia","reading":"4.6","utc":"2026-12-21T16:56:42.307000+00:00","lon":112.8761,"lat":-9.4352}
+{"id":"us7000u7p3","source":"USGS","place":"242 km ESE of Chiniak, Alaska","reading":"3.4","utc":"2026-12-21T16:51:07.349000+00:00","lon":-148.6586,"lat":56.688}
+{"id":"us7000u7pb","source":"USGS","place":"48 km NNW of La Peca, Peru","reading":"4.3","utc":"2026-12-21T18:13:29.933000+00:00","lon":-78.5653,"lat":-5.1927}
+{"id":"us7000u7pn","source":"USGS","place":"Izu Islands, Japan region","reading":"5.1","utc":"2026-12-21T18:55:31.717000+00:00","lon":141.4622,"lat":29.1149}
+{"id":"us7000u7qc","source":"USGS","place":"9 km WSW of Quebrada del Rosario, Panama","reading":"4.4","utc":"2026-12-21T20:12:06.778000+00:00","lon":-80.8167,"lat":7.6776}
+{"id":"us7000u7qu","source":"USGS","place":"54 km W of Atka, Alaska","reading":"5.5","utc":"2026-12-21T20:47:04.311000+00:00","lon":-174.9995,"lat":52.2169}
