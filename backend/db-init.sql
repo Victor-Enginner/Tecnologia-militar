@@ -1,0 +1,5 @@
+\getenv app_password MIDGARD_PASSWORD
+CREATE EXTENSION IF NOT EXISTS postgis;
+CREATE ROLE midgard LOGIN PASSWORD :'app_password';
+GRANT CONNECT ON DATABASE midgard TO midgard;
+GRANT USAGE, CREATE ON SCHEMA public TO midgard;

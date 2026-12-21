@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="324" viewBox="0 0 1200 324">
+<defs>
+<pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#34121b" fill="none"/></pattern>
+<path id="r" d="M760 -100 C580 106 1115 52 919 210 S740 300 870 450"/>
+<g id="s" fill="none" stroke="#ff294e"><use href="#r" stroke-width="2"/><use href="#r" x="12"/><use href="#r" x="24"/><use href="#r" x="36"/></g>
+</defs>
+<rect width="1200" height="324" fill="#000000"/><rect width="1200" height="324" fill="url(#g)"/>
+<g opacity=".55"><use href="#s" x="-192"/><use href="#s" x="-144"/><use href="#s" x="-96"/><use href="#s" x="-48"/><use href="#s" x="0"/><use href="#s" x="48"/><use href="#s" x="96"/><use href="#s" x="144"/><use href="#s" x="192"/><use href="#s" x="240"/><use href="#s" x="288"/></g>
+<use href="#r" fill="none" stroke="#66f3cf" stroke-width="24"/>
+<g font-family="monospace" fill="#ff294e" font-size="18" letter-spacing="3"><text x="52" y="67">05 / INTELIGÊNCIA GEOESPACIAL</text>
+<text x="48" y="178" font-family="Arial,sans-serif" font-weight="bold" font-size="84" letter-spacing="-3" fill="white">MIDGARD <tspan fill="#ff294e">BRASIL</tspan></text>
+<text x="54" y="252" fill="#c0d7da">VICTOR BORSARI  /  VERSÃO 0.5</text></g>
+<path d="M0 316H400" stroke="#ff294e" stroke-width="16"/><path d="M400 316H800" stroke="#ae94fe" stroke-width="16"/><path d="M800 316H1200" stroke="#ff9758" stroke-width="16"/></svg>

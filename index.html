@@ -1,0 +1,42 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.132.0/Build/Cesium/Widgets/widgets.css"><link rel="icon" href="data:,"><title>Midgard Brasil | Terra 3D</title><link rel="stylesheet" href="map.css">
+<body class="terra">
+<header><strong><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M3 28V10L18 2 33 10V28L18 34 3 28M9 25V12L18 22 27 12V25"/></svg>MIDGARD <em>BRASIL</em></strong>
+<nav><span>Terra 3D</span><a href="offline.html">Offline</a><a href="lab.html">NDWI</a></nav>
+<div class="sys"><span id="origin">Simulação</span><time id="clock"></time></div></header>
+<main>
+<div id="placeNames" aria-hidden="true"></div><div id="placeContext" hidden></div>
+<div id="viewer"></div>
+<div id="loading" role="status">Iniciando CesiumJS… <a href="offline.html">Abrir modo offline ↗</a></div>
+<div id="dest"><select id="city" aria-label="Cidade"></select><button id="fly">Explorar ↗</button></div>
+<div id="tabs"><button id="tLayers" aria-controls="left">Camadas</button><button id="tFeed" aria-controls="right">Eventos</button></div>
+<aside id="left"><h2>Temas ativos <small id="count"></small></h2><div id="layers"></div><label title="Catálogo Municípios Brasileiros · Kelvin S. do Prado">Nomes de cidades<input type="checkbox" id="names" checked></label>
+<h3>Superfície</h3>
+<label>Terreno 3D<input id="terrain" type="checkbox" checked></label>
+<label>Realçar relevo ×2<input id="exag" type="checkbox"></label>
+<p id="surface">Conectando ao terreno…</p>
+<button id="today" style="width:100%;color:#ff7890;margin-top:8px">Hoje · Brasil</button><p role="status" id="fresh"></p><details id="historyBox"><summary>Calendário · INPE</summary>
+ <p>Focos de calor · Brasil · UTC</p>
+ <select id="days" aria-label="Histórico de importações"></select>
+ <input id="day" type="date" aria-label="Dia de observação UTC" required>
+ <select id="km" aria-label="Raio em torno do centro do mapa"><option value="50">50 km do centro</option><option value="250" selected>250 km do centro</option><option value="1000">1.000 km do centro</option><option value="6000">Brasil · até 6.000 km</option></select>
+ <button id="history">Consultar dia salvo</button><button id="sync">Importar do INPE</button><p id="archive" role="status">Selecione um dia.</p></details>
+ <button id="compare">◧ Comparar imagens</button>
+ <h3>USGS · M ≥ 2,5 · 24 h</h3>
+<button id="usgs">↻ &nbsp; Atualizar sismos USGS</button><p id="status" role="status">Cenário de demonstração</p>
+</aside>
+<aside id="right"><h2>Ocorrências <small id="total"></small></h2><input id="query" type="search" placeholder="Buscar eventos   /" aria-label="Buscar local ou evento"><div class="actions"><select id="source" aria-label="Fonte"><option value="">Todas as fontes</option><option>INPE</option><option>USGS</option><option>Simulado</option></select><button id="clear">Limpar filtros</button></div><div id="near"></div><div id="feed"></div><button id="export">↓  Exportar filtro · GeoJSON</button></aside>
+<div id="tools"><button id="hide" title="Alternar painéis">⛶</button><button id="tilt" title="Inclinar ou ver de cima">3D</button><button id="plus" title="Aproximar">+</button><button id="minus" title="Afastar">−</button><button id="home" title="Voltar ao Brasil">⌖</button></div>
+<div id="info" aria-live="polite" role="region" aria-label="Detalhes do evento" hidden></div>
+</main>
+<footer><span id="coords"></span><span id="hint">Arraste para girar · Roda para zoom · Ctrl + arraste para inclinar</span><span id="credits"></span></footer>
+<script src="domain/catalog.js"></script><script src="sources/examples.js"></script><script src="sources/usgs.js"></script><script src="events.js"></script><script src="sources/cities.js"></script><script src="labels.js"></script><dialog id="comparison"><div class="bar"><h2>Imagens de satélite</h2><button id="exit" aria-label="Fechar comparação">×</button></div>
+ <div class="bar"><label>A<input type="date" id="before" ></label><label>B<input type="date" id="after" ></label>
+ <select id="region" aria-label="Recorte"><option value="here">Centro do mapa</option><option value="rs">Porto Alegre</option></select>
+ <button id="loadPair">Comparar</button></div>
+ <p id="comparisonStatus" role="status"></p>
+ <div id="swipe"><div id="second"></div><div id="first"></div><div id="divider"></div></div>
+ <input type="range" min="0" max="100" id="split" value="50" aria-label="Proporção da imagem A">
+ <p>NASA GIBS · MODIS Terra · cor natural · mosaicos diários. Hoje pode estar incompleto. Nuvens e ausência de cobertura podem ocultar o solo. <a href="https://worldview.earthdata.nasa.gov/" target="_blank" rel="noopener">NASA Worldview ↗</a></p>
+ </dialog><script src="earth.js"></script><script src="brazil.js"></script><script src="compare.js"></script></body></html>
+

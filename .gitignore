@@ -1,0 +1,13 @@
+node_modules/
+.env*
+data/
+*.tif
+*.tiff
+midgard-simulado*.csv
+
+*.geojson
+
+.venv/
+__pycache__/
+*.pyc
+*.dump
