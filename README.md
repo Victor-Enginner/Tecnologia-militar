@@ -6,6 +6,14 @@
 
 [Executar](#executar) · [Primeiro experimento](#primeiro-experimento) · [Trilha e fontes](docs/laboratorio.md) · [Contribuir](CONTRIBUTING.md)
 
+## v0.7 · Mapa público
+
+[Abrir o Midgard Brasil](https://victor-enginner.github.io/Tecnologia-militar/) · [Publicações do site](https://github.com/Victor-Enginner/Tecnologia-militar/actions/workflows/pages.yml)
+
+O mapa 3D consulta a branch de dados diretamente. No painel de camadas, confira a data UTC e a hora da coleta. Para consultar outra região, mova o globo, abra **Calendário · INPE**, escolha o dia e o raio e consulte o recorte. **Hoje · Brasil** retoma a atualização automática. O mapa mostra os 150 focos mais recentes do recorte e informa o total.
+
+O laboratório NDWI usa simulação no navegador e a visualização offline mantém seus exemplos. O PostGIS e a importação manual continuam disponíveis na instalação Docker. Veja o [guia de operação](docs/operacao.md).
+
 ## v0.6 · Coleta ambiental automática
 
 O GitHub Actions consulta focos de calor do INPE e sismos globais do USGS a cada dez minutos, sujeito a atrasos e falhas. A coleta independe do PC. Confira o horário da observação e a última consulta bem-sucedida antes de usar os dados.

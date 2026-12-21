@@ -1,0 +1,43 @@
+name: Midgard Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: midgard-pages
+  cancel-in-progress: false
+jobs:
+  web:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test
+      - name: Preparar apenas arquivos públicos
+        run: |
+          mkdir site
+          cp index.html lab.html offline.html map.css app.js atlas.js brazil.js compare.js core.js earth.js events.js labels.js map.js site/
+          cp -r domain sources site/
+          cp docs/municipios-LICENSE.txt site/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+  publish:
+    needs: web
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment

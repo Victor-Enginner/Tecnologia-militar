@@ -1,4 +1,10 @@
 const dayInput=$('day')
+if(window.archiveApi){
+  for(const option of Array.from($('source').options))if(option.value==='Simulado')option.remove()
+  $('sync').hidden=true
+  $('sync').style.display='none'
+  $('today').textContent='Hoje · Brasil · GitHub'
+}
 dayInput.max=new Date().toISOString().slice(0,10)
 dayInput.value=dayInput.max
 function mapCenter(){
@@ -11,6 +17,7 @@ function mapCenter(){
   return {x:C.Math.toDegrees(c.longitude),y:C.Math.toDegrees(c.latitude)}
 }
 async function api(path,method='GET'){
+  if(window.archiveApi)return window.archiveApi(path)
   const res=await fetch('/api/'+path,{method,signal:AbortSignal.timeout(60000)})
   if(!res.ok)throw Error('Falha na consulta')
   return res.json()
@@ -29,7 +36,7 @@ async function historyAt(importDay){
   if(!center){$('archive').textContent='Aguarde o mapa ou centralize a Terra.';return}
   if(!dayInput.reportValidity())return
   const id=++version,day=dayInput.value,km=$('km').value
-  $('archive').textContent=importDay?'Importando o CSV do INPE…':'Consultando o PostGIS…'
+  $('archive').textContent=window.archiveApi?'Lendo o arquivo público…':importDay?'Importando o CSV do INPE…':'Consultando o PostGIS…'
   $('sync').disabled=$('history').disabled=true
   try{
     if(importDay){await api('inpe/'+day,'POST');await dates()}
@@ -67,6 +74,7 @@ async function latest(){
     let cached=false
     const health=await api('collector')
     window.midgardAutomatic=health.automatic
+    if(window.archiveApi)await dates()
     if(!lastQuake){lastQuake=Date.now();$('usgs').click()}
     const current=health.sources.INPE
     if(health.automatic){
@@ -78,11 +86,11 @@ async function latest(){
     if(id!==version)return
     dispatch({kind:'inpe',records:result.items})
     refresh()
-    $('fresh').textContent=(cached?'Cache · falha na fonte':'INPE · '+result.total+' focos')+' · '+day+' UTC'+
+    $('fresh').textContent=(cached?'Atraso ou falha · ':'')+'INPE · '+result.total+' focos · '+day+' UTC'+
       (result.items.length?'\nÚltimo foco '+utc(result.items[0].observedAt):' · sem dados hoje')+
       (health.automatic?'\nColetor · '+(current?.success?utc(current.success):'aguardando'):'\nConsulta '+new Date().toISOString().slice(11,16)+' UTC')
     $('archive').textContent='Brasil · '+result.items.length+' de '+result.total+' exibidos'
-    await dates()
+    if(!window.archiveApi)await dates()
   }catch{if(id===version)$('fresh').textContent='INPE indisponível · dados anteriores preservados'}
   finally{$('sync').disabled=$('history').disabled=$('today').disabled=false}
 }
@@ -93,7 +101,7 @@ function poll(){
   if(autoToday&&Date.now()-lastAttempt>=600000)latest()
   if(window.midgardAutomatic!==undefined&&Date.now()-lastQuake>=300000&&!$('usgs').disabled){lastQuake=Date.now();$('usgs').click()}
 }
-if(location.protocol==='https:'||(location.protocol==='http:'&&location.port!=='8788')){
+if(window.archiveApi||location.protocol==='https:'||(location.protocol==='http:'&&location.port!=='8788')){
   poll()
   setInterval(poll,15000)
   document.addEventListener('visibilitychange',poll)

@@ -1,4 +1,14 @@
-# Midgard 0.6 · coleta sem navegador
+# Midgard 0.7 · mapa público e coleta sem navegador
+
+## Publicação estática
+
+Em Settings → Pages, selecione GitHub Actions como fonte. O workflow Midgard Pages testa e empacota o frontend em cada push na main. Para repetir uma publicação, use Run workflow na main. Para reverter, reverta o commit da interface e acompanhe a nova execução. Os dados são independentes da publicação do site.
+
+O navegador lê status.json e os JSONL necessários em raw.githubusercontent.com. O índice files indica quantos registros existem por fonte e dia. Um arquivo sem índice ou com contagem divergente é tratado como indisponível. Um zero confirmado é uma resposta válida. Não há token no cliente. As consultas INPE usam distância de grande círculo em quilômetros e podem diferir do PostGIS nas bordas. Os sismos cobrem as 24 horas anteriores à coleta mais recente do USGS. O arquivo pode conter registros posteriormente retirados pela fonte.
+
+Com a aba visível, o painel verifica o INPE a cada dez minutos e o USGS a cada cinco. Atrasos de agendamento, cache, rede ou da própria fonte são possíveis. Se os dados parecerem antigos, compare o horário do coletor com o arquivo e o histórico de Actions. O globo requer WebGL 2 e acesso aos provedores de imagens. O Pages serve arquivos estáticos, sem executar FastAPI ou PostgreSQL.
+
+Para testar localmente, rode node server.js e abra http://127.0.0.1:8788/?archive=1. Selecione USGS, atualize e confirme que o filtro continua ativo. Desconecte a rede e repita. O painel deve sinalizar a falha e manter a lista anterior.
 
 ## Coleta pública com orçamento zero
 

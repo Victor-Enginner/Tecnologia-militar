@@ -42,7 +42,7 @@ function receive(event) {
   $('level').textContent=fmt(event.meters)+' m'
   $('seq').textContent='#'+last
 }
-if(location.protocol==='file:'){
+if(location.protocol==='file:'||location.hostname.endsWith('.github.io')||location.hostname.endsWith('.githack.com')){
   $('status').textContent='Simulação local no navegador'
   receive(station(0))
   setInterval(()=>receive(station(last+1)),2000)
