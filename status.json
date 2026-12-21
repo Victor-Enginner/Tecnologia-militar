@@ -1,7 +1,7 @@
 {
   "INPE": {
-    "attempt": "2026-12-21T12:34:51.471800+00:00",
-    "success": "2026-12-21T12:34:51.471800+00:00",
+    "attempt": "2026-12-21T12:54:44.242304+00:00",
+    "success": "2026-12-21T12:54:44.242304+00:00",
     "day": "2026-12-21",
     "count": 428,
     "error": null,
@@ -9,8 +9,8 @@
     "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261221.csv"
   },
   "USGS": {
-    "attempt": "2026-12-21T12:34:51.471800+00:00",
-    "success": "2026-12-21T12:34:51.471800+00:00",
+    "attempt": "2026-12-21T12:54:44.242304+00:00",
+    "success": "2026-12-21T12:54:44.242304+00:00",
     "day": "2026-12-21",
     "count": 35,
     "error": null,
@@ -25,5 +25,15 @@
     "error": null,
     "latest": "2026-12-20T23:50:00+00:00",
     "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261220.csv"
+  },
+  "files": {
+    "INPE": {
+      "2026-12-20": 5268,
+      "2026-12-21": 428
+    },
+    "USGS": {
+      "2026-12-20": 19,
+      "2026-12-21": 16
+    }
   }
 }
