@@ -1,0 +1,29 @@
+{
+  "INPE": {
+    "attempt": "2026-12-21T12:34:51.471800+00:00",
+    "success": "2026-12-21T12:34:51.471800+00:00",
+    "day": "2026-12-21",
+    "count": 428,
+    "error": null,
+    "latest": "2026-12-21T11:40:00+00:00",
+    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261221.csv"
+  },
+  "USGS": {
+    "attempt": "2026-12-21T12:34:51.471800+00:00",
+    "success": "2026-12-21T12:34:51.471800+00:00",
+    "day": "2026-12-21",
+    "count": 35,
+    "error": null,
+    "latest": "2026-12-21T08:16:51.392000+00:00",
+    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
+  },
+  "INPE_PREV": {
+    "attempt": "2026-12-21T12:34:51.471800+00:00",
+    "success": "2026-12-21T12:34:51.471800+00:00",
+    "day": "2026-12-20",
+    "count": 5268,
+    "error": null,
+    "latest": "2026-12-20T23:50:00+00:00",
+    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261220.csv"
+  }
+}

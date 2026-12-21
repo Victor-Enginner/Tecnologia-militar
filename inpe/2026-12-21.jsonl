@@ -1,0 +1,428 @@
+{"id":"009f7bd8-4468-30ff-b60f-32432a89d870","source":"INPE","place":"CAMPO ALEGRE · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.2939,"lat":-9.8821}
+{"id":"013ac3fb-42d7-3f85-8e6b-5e5cc3cb07bf","source":"INPE","place":"AMONTADA · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.776501,"lat":-3.3546}
+{"id":"013fe77f-5089-3aac-a079-fd289c44182e","source":"INPE","place":"TEOTÔNIO VILELA · ALAGOAS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-36.2938,"lat":-9.8918}
+{"id":"01449821-4d6d-30ae-ac07-150bff387ebf","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:10:00+00:00","lon":-52.494,"lat":-1.718}
+{"id":"017d556c-de0f-3e5b-a4d7-204b3bc98e60","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-52.46101,"lat":-1.72154}
+{"id":"01eca26d-d4f6-3225-9031-518ff429cbf4","source":"INPE","place":"NOVA OLINDA DO MARANHÃO · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.6581,"lat":-2.8158}
+{"id":"02efac40-ab9b-3f95-9314-25a2f8e07a6e","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-60.3324,"lat":1.1577}
+{"id":"02fb5cf7-975b-3c4b-bd4c-9a88e2b983d4","source":"INPE","place":"TURMALINA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-42.6213,"lat":-17.396799}
+{"id":"0378e754-e387-3af5-8e8a-913c91545252","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-52.4733,"lat":-1.7364}
+{"id":"038a368d-8c34-3943-89ee-a986ff7b9d22","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-53.504902,"lat":-2.6606}
+{"id":"0400c5de-384c-3b34-b894-192686ecd297","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-52.7221,"lat":-0.99085}
+{"id":"04847a9f-eb58-390a-8ffe-79638c19b04c","source":"INPE","place":"VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:10:00+00:00","lon":-45.2525,"lat":-3.0907}
+{"id":"04a8d757-9d26-3d2c-8bb5-9518a5989dd4","source":"INPE","place":"JURUTI · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:20:00+00:00","lon":-55.8964,"lat":-2.1329}
+{"id":"04a8de6a-f780-3849-b454-581c1a1bf781","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-53.4707,"lat":-2.708}
+{"id":"05d85687-15a0-395b-9ba0-9952c57edc5c","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:50:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"06163a15-75fc-3d25-b8ca-e01f606341ae","source":"INPE","place":"MORADA NOVA · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-38.420799,"lat":-5.0027}
+{"id":"06c670e0-7fe4-3599-a806-1513d7d56f57","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:10:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"076b3048-e408-3e68-b4f0-a72927a421b2","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:30:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"080bae88-fa4b-3a52-b178-8f5aa0bdbf4a","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:10:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"083d4ce0-a6b1-3433-a754-cdc5f95ea59e","source":"INPE","place":"TEOTÔNIO VILELA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.2915,"lat":-9.8918}
+{"id":"0a5359cf-71ff-30c2-aa21-916742b8b600","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:40:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"0a7f3286-95b0-3acb-b1e5-780b13fbbabd","source":"INPE","place":"PARATINGA · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-42.910999,"lat":-12.6701}
+{"id":"0ad8f55c-0ad6-3559-b8ba-795f12c4e217","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-45.89048,"lat":-1.5295}
+{"id":"0ae5263c-384d-362a-8a20-c32db26cb94c","source":"INPE","place":"PINHEIRO · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.2295,"lat":-2.8004}
+{"id":"0af0bafa-11a7-3d19-8735-267ab226380d","source":"INPE","place":"CACHOEIRA DO PIRIÁ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.476299,"lat":-2.1575}
+{"id":"0afd43f0-d08d-3fd3-9cb4-85b9dbeae800","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:10:00+00:00","lon":-53.3084,"lat":-1.6245}
+{"id":"0ba210c8-bf87-337e-95e3-9ceaedf204ef","source":"INPE","place":"JAÍBA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-43.569698,"lat":-14.9826}
+{"id":"0ca6f6f8-44d4-3974-a6ab-351a9e35c8d4","source":"INPE","place":"CARUTAPERA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.9916,"lat":-1.315}
+{"id":"0d63e704-2da3-3100-be22-9097d50b03f9","source":"INPE","place":"SANTA LUZIA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.857399,"lat":-3.9223}
+{"id":"0d80102a-129e-38ba-987c-15ac086e2be9","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-52.494,"lat":-1.718}
+{"id":"0f1d001e-f439-3e76-86bf-4e2f0f6046b4","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-52.4736,"lat":-1.718}
+{"id":"0f9af4cf-eed5-3ac7-b216-347b8f68121d","source":"INPE","place":"BANDEIRA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.478901,"lat":-15.8645}
+{"id":"1072a50d-c6b8-353b-b749-34dfe54578d0","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-53.3025,"lat":-2.0102}
+{"id":"10ed6676-6534-3c37-a301-ebf04e936097","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:30:00+00:00","lon":-53.3025,"lat":-2.0102}
+{"id":"115f617f-4e45-3cc8-96a6-b4813605b9c6","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:20:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"116572be-1279-3e4a-bcbc-6e48c2d0d861","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:10:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"13f6dbe4-3dea-3777-a526-0fca33604431","source":"INPE","place":"CORURIPE · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.365299,"lat":-10.0652}
+{"id":"143bd028-4cf5-3ccf-b4fa-b8f9d3af66c7","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-51.83356,"lat":-0.75569}
+{"id":"14fe969d-f6e4-3c8b-b2d9-ce8603b7dd73","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:20:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"151b708c-deee-3804-890f-32709486c88d","source":"INPE","place":"CAMPO ALEGRE · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.306301,"lat":-9.8852}
+{"id":"151fc7a9-22e8-3df1-8784-1bd583dd0a97","source":"INPE","place":"BOCA DA MATA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.220699,"lat":-9.6987}
+{"id":"165c2cc0-d0b6-3eb6-bf57-95f81819cedb","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:10:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"172ddc27-6115-325c-85b7-b4ac95c56f1f","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:30:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"177591d5-7528-31d7-ab50-0695a113536b","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:50:00+00:00","lon":-53.4505,"lat":-2.7081}
+{"id":"17b40ef8-67a3-32b5-af6e-dc43b76ae559","source":"INPE","place":"ATALAIA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.0737,"lat":-9.528}
+{"id":"18dc358f-d626-3561-9c23-11d38a08437b","source":"INPE","place":"CARIÚS · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.434898,"lat":-6.5952}
+{"id":"18dcf652-d0b5-34a3-bb7f-5b5deda3c6bd","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-60.609001,"lat":1.5651}
+{"id":"19282519-c303-33bb-a5a9-0b6df4265362","source":"INPE","place":"ITATIM · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.750999,"lat":-12.8468}
+{"id":"1936a62a-05f1-39fc-a129-099cbe69e6d0","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-52.494,"lat":-1.718}
+{"id":"1a3761a9-b947-31e3-8a01-0e9b10eda8a9","source":"INPE","place":"JUCÁS · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.572102,"lat":-6.5245}
+{"id":"1a5daf18-27ee-3ebc-8d85-45ef690a72be","source":"INPE","place":"MOJUÍ DOS CAMPOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:10:00+00:00","lon":-54.4868,"lat":-3.109}
+{"id":"1acaccd4-d381-3e2a-b44d-c69ddc75f3c7","source":"INPE","place":"PIRITIBA · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.625702,"lat":-11.6874}
+{"id":"1ae3b5bd-9c4e-3757-a6d4-52366b050c42","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T07:00:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"1ce4b216-6d34-373c-8df7-1ad83664b3a3","source":"INPE","place":"COTEGIPE · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-44.344101,"lat":-11.8957}
+{"id":"1d782ab6-478a-3805-a584-a9e6ddf4066e","source":"INPE","place":"BANDEIRA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.476501,"lat":-15.8743}
+{"id":"1e81cd18-47a4-3edc-9aba-fdb522ecb72f","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:50:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"1e97e47c-a12a-340b-855f-00917569f571","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:10:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"1ed570fb-fba7-35f4-917b-67bd73baea4d","source":"INPE","place":"PIRITIBA · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.6185,"lat":-11.6857}
+{"id":"1ef6fad8-b13d-3f6c-8fba-d217d1d87ce0","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:40:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"1f114ab5-7222-32f0-99a8-19f427fb2b56","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:10:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"1f3dd0d1-d07c-3f40-b7f5-595b24b8e128","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-45.87752,"lat":-1.53142}
+{"id":"1fb2f5b9-8334-3e19-8741-f114d9bf0ace","source":"INPE","place":"TURIAÇU · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-45.5575,"lat":-1.9381}
+{"id":"1fbfbf98-448e-30f7-b751-e6de0a2c6b76","source":"INPE","place":"ITAMBÉ · PERNAMBUCO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-35.2178,"lat":-7.4069}
+{"id":"206f2cc2-fe52-3d5e-84e2-94865bba1e5b","source":"INPE","place":"BARRAS · PIAUÍ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:00:00+00:00","lon":-42.5515,"lat":-4.1875}
+{"id":"2150baa7-129f-386a-8d32-6a12b0f01978","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:00:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"22677c37-6a8d-38f8-93c7-b92991e61fe0","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-52.4733,"lat":-1.7364}
+{"id":"23f87b40-e9c8-3572-897e-ddd909786e2f","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:30:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"24c300be-2c95-3098-aed2-b2cda9e36adb","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-52.47127,"lat":-1.71995}
+{"id":"24d2a15c-0b8a-31d5-8efa-01e761df652b","source":"INPE","place":"PIQUET CARNEIRO · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.463501,"lat":-5.9105}
+{"id":"24f28918-89f1-3a87-8d27-9a52c66e16ac","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:50:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"264b0835-ee00-3742-938d-b3803e138af0","source":"INPE","place":"PORTO VELHO · RONDÔNIA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:40:00+00:00","lon":-62.7966,"lat":-8.2418}
+{"id":"27e8190d-b6fe-3f3c-b020-4de51ed1e7bf","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:30:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"2870fe66-ca9f-3570-87be-6550c3106284","source":"INPE","place":"BARRAS · PIAUÍ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:50:00+00:00","lon":-42.5515,"lat":-4.1875}
+{"id":"28886de2-644e-36ae-80e3-2c90e5ccaa4f","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:20:00+00:00","lon":-52.4736,"lat":-1.718}
+{"id":"29f24ce1-3a54-3276-b9c7-b09166f74235","source":"INPE","place":"CAPITÃO POÇO · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:30:00+00:00","lon":-47.233,"lat":-2.174}
+{"id":"2ab83d18-d117-319c-b984-f6ae3a21dcd2","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-55.1238,"lat":-2.1896}
+{"id":"2acbf4dc-3f96-333c-adee-9178e8bff309","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-53.714298,"lat":-2.2095}
+{"id":"2b4b4e6e-c727-3a22-bb7a-864052cba1cc","source":"INPE","place":"JORDÂNIA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.452801,"lat":-15.8792}
+{"id":"2bf6b699-9db6-3cc8-ac88-94385234b147","source":"INPE","place":"NOVA CANAÃ · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.269402,"lat":-14.7538}
+{"id":"2c16c913-afcc-38ac-bd2e-1243748932dd","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:10:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"2f2c2b3f-5daa-3854-82ad-888725b0aea6","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:20:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"2fb62322-d53c-3a52-8e4e-60633ef4f7bd","source":"INPE","place":"WENCESLAU GUIMARÃES · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.5826,"lat":-13.6443}
+{"id":"30bf641c-50ee-37ce-94c6-1028cebac7e0","source":"INPE","place":"NOVO ORIENTE · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.783699,"lat":-5.4989}
+{"id":"31318e03-b633-30b4-9c92-653e69a21cd2","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-53.227,"lat":-1.6614}
+{"id":"328b8d71-5c50-3769-b9c0-bc3a7609a0ec","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:40:00+00:00","lon":-53.2272,"lat":-1.643}
+{"id":"35ebdb82-a4e0-36ad-9ea9-47331ba9c766","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:50:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"370511e4-cd4a-3139-a521-b69fde043b84","source":"INPE","place":"GOVERNADOR NUNES FREIRE · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.898602,"lat":-2.005}
+{"id":"3724237e-410d-3847-9ffc-7a1cba70c8b8","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:00:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"387e2a75-8a47-3d5e-93b9-9cb1bbd75e80","source":"INPE","place":"MOMBAÇA · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.787201,"lat":-5.9561}
+{"id":"389ad1a5-cc02-3379-90c4-08014581285e","source":"INPE","place":"ACARAÚ · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.053699,"lat":-2.8629}
+{"id":"38c1e5b2-e84d-3fab-adbb-60dba0c3cb0b","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:50:00+00:00","lon":-53.9411,"lat":-2.3944}
+{"id":"39a102b6-b7cd-32fb-b4ba-50240e73ae2e","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"39da903b-7dda-3d36-8dca-a6f84f7f8ae6","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-53.486,"lat":-2.6462}
+{"id":"3aed005a-c923-3d46-a617-a512b20be063","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-51.8284,"lat":-0.763}
+{"id":"3b3d79d0-4a39-3e17-8889-169d65961760","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"3ce05bb7-109b-3a72-8236-273e2c4b7e87","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-53.4505,"lat":-2.7081}
+{"id":"3d23d7ab-f9b8-3d17-8ae8-653b4e8fd0cb","source":"INPE","place":"BOA VISTA DO TUPIM · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.894299,"lat":-12.9776}
+{"id":"3d63f0ef-fa34-3e88-8388-9cf0b9d28eb7","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-60.327099,"lat":1.1516}
+{"id":"3d8523fb-dcda-3b8c-b765-deacea26e156","source":"INPE","place":"BONITO DE MINAS · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.108601,"lat":-15.0209}
+{"id":"3ef23a20-223d-3dfd-a325-9e8899b8b2fc","source":"INPE","place":"PORTEIRINHA · MINAS GERAIS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:20:00+00:00","lon":-43.2189,"lat":-15.7437}
+{"id":"3f23213e-cb95-3fb9-a29f-80440cea639d","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-51.8489,"lat":-0.763}
+{"id":"404f1395-35f5-344d-b4ad-0453fc5ae8a0","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-51.59406,"lat":-0.4408}
+{"id":"41a9fe52-e28d-3717-acf4-9b4393da7c6e","source":"INPE","place":"MORPARÁ · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-43.174198,"lat":-11.7715}
+{"id":"42624a19-0a84-370f-87b8-675a4ac5d3c5","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:00:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"42f22be6-df30-3d54-b44a-5b9b73b4c919","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-55.5836,"lat":-1.932}
+{"id":"4352d0ba-087f-30f9-838a-d4644ff10e41","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:20:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"4424669e-07a9-3056-b01b-9bdc0127a6ae","source":"INPE","place":"COSTA MARQUES · RONDÔNIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-63.706799,"lat":-12.3896}
+{"id":"4425b3a3-dd59-346b-8ac9-6bcd92203330","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:50:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"44b8080d-3c57-3455-b9fa-f669e540cb76","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-55.5836,"lat":-1.932}
+{"id":"471674a6-5f87-386d-b11f-578045e479b8","source":"INPE","place":"LARANJEIRAS · SERGIPE","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-37.184399,"lat":-10.7734}
+{"id":"47993dbd-aa8c-39d9-b2f6-5df1bafce4b1","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:30:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"48650758-2e81-3e2b-b12a-a37bb6403409","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · MSG-03","utc":"2026-12-21T04:15:00+00:00","lon":-45.87,"lat":-1.52}
+{"id":"48e5aed7-22b5-34c8-89a5-7bb0eb5fb73b","source":"INPE","place":"DOM PEDRO · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-44.436699,"lat":-4.98}
+{"id":"48ecc478-36f6-306d-9d71-de88e5b62b61","source":"INPE","place":"BANDEIRA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.481201,"lat":-15.8548}
+{"id":"49d52c27-3aa5-300f-8626-40d1450f8f86","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:20:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"4b754156-25d8-34c3-9b61-a39771388ddb","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-53.30283,"lat":-1.63159}
+{"id":"4c8aa6b8-3674-32fb-8984-9311d5cb580e","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-54.6574,"lat":-4.1378}
+{"id":"4e9abbb4-d890-3108-bad9-15a11bb9a60d","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:50:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"4ea18db1-118a-3506-8f58-019dfba238f8","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:10:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"50b5820b-f6ff-334e-ab50-35877bace5d9","source":"INPE","place":"BOA VISTA DO TUPIM · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.896599,"lat":-12.9678}
+{"id":"5195f6fc-5af2-375c-aba5-a7cfae081841","source":"INPE","place":"TURIAÇU · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.5546,"lat":-1.9366}
+{"id":"525d69a0-3ae9-3ed9-8265-99bc979e3bfe","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:50:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"531534cb-a38c-3b6b-9810-c2dae1fc455c","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-53.76357,"lat":-1.17041}
+{"id":"533380a4-50a9-3a76-9619-1bc3c5b920de","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-60.6139,"lat":1.5585}
+{"id":"5335cc4a-3b39-34b0-9882-62f0f57b81d5","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-53.29127,"lat":-2.01315}
+{"id":"53444806-89fe-379c-8c47-0279ed651e40","source":"INPE","place":"SAPEZAL · MATO GROSSO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-58.9413,"lat":-13.1435}
+{"id":"53a623bf-3ec7-3bbd-8586-1cd079519896","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:50:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"53ad3653-a7bd-3763-bade-88c65cb67427","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-51.8284,"lat":-0.763}
+{"id":"53d0acd2-ebc5-3787-ab0c-835a9befa9b3","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T11:10:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"54fdc057-246c-342e-a57b-74519ee4aff8","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-53.2272,"lat":-1.643}
+{"id":"55eb4b16-0789-31cd-b7db-ca421fbe9406","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T07:40:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"5675c7b2-3fdc-39a9-baef-afcfd7d4cf76","source":"INPE","place":"PEDRO DO ROSÁRIO · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-45.4611,"lat":-2.9225}
+{"id":"56836223-3eef-3d06-91d9-8a8d3fe73535","source":"INPE","place":"MUCURI · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.866001,"lat":-18.056999}
+{"id":"56c35304-abf6-3dc0-82e5-cc8398f26008","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-51.842201,"lat":-0.7627}
+{"id":"58b98e9f-139d-339a-a643-66595e937f31","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:30:00+00:00","lon":-53.512,"lat":-2.6712}
+{"id":"597cd85d-7670-35b2-92d7-c2baeb72682b","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:10:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"5a013b7f-b1b1-358b-846d-dc26d5e89c43","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-55.6033,"lat":-1.932}
+{"id":"5a1fd790-c916-3c56-a534-e052a512b8f9","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:50:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"5a7f99b6-7f1a-34c3-830f-34e60c78aaf7","source":"INPE","place":"PORTEIRINHA · MINAS GERAIS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:30:00+00:00","lon":-43.1945,"lat":-15.7443}
+{"id":"5b630c81-a540-349f-b290-40413061acee","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:10:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"5b777d09-cdc4-34db-a640-dfddb5b652b2","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:40:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"5cd51f7a-e627-3b51-b885-dd2fbb9934f1","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:30:00+00:00","lon":-55.1238,"lat":-2.1896}
+{"id":"5cf6a0fa-659d-3f33-8d0d-5038c1121d06","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-52.56092,"lat":-1.75469}
+{"id":"5ef3b4e3-3e49-300e-b658-3854ebc8591e","source":"INPE","place":"PORTO VELHO · RONDÔNIA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:30:00+00:00","lon":-62.7966,"lat":-8.2418}
+{"id":"5f0a2022-b99a-3b95-8da3-e900e24a7180","source":"INPE","place":"JEQUIÉ · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.9664,"lat":-13.9094}
+{"id":"6127d617-a20b-3ebf-898f-fc78d3ab74cf","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-52.494,"lat":-1.718}
+{"id":"614aa237-8f3f-3dca-a1f0-ee53367a2b40","source":"INPE","place":"CACHOEIRA DO PIRIÁ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.456799,"lat":-2.1737}
+{"id":"6179eb9f-ae03-3736-a95a-9e534e374714","source":"INPE","place":"BONITO DE MINAS · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.101501,"lat":-15.0091}
+{"id":"61e3b723-fdec-3884-a8cc-53d57d6589a3","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-51.8284,"lat":-0.763}
+{"id":"6270f32f-c9d5-3c96-9c87-d52164b2f1e7","source":"INPE","place":"COTEGIPE · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-44.351898,"lat":-11.8974}
+{"id":"62f2ffcd-05c2-3127-94e7-3f9f3e5af72d","source":"INPE","place":"JEQUIÉ · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.973801,"lat":-13.9111}
+{"id":"641379d2-c9af-34a5-bb87-1d308e402105","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:50:00+00:00","lon":-53.9411,"lat":-2.3944}
+{"id":"649b826c-d80d-376d-8419-425010f69cbb","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:40:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"6507a76c-5245-35d5-893d-db4377bc790a","source":"INPE","place":"SÃO JOÃO DO SOTER · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-43.841,"lat":-4.8647}
+{"id":"6514dd31-d323-36bc-a4fc-8cdc437a168f","source":"INPE","place":"VISEU · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.225498,"lat":-1.6675}
+{"id":"65b548f7-1ff4-3c67-93f5-4084507c6f69","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-52.494,"lat":-1.718}
+{"id":"65ff4415-ebd6-3230-8174-72011cd8e44e","source":"INPE","place":"CAPITÃO POÇO · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-47.1847,"lat":-1.9895}
+{"id":"67f293ff-9bc2-3b56-b13b-06993972c55c","source":"INPE","place":"BONITO DE MINAS · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.110699,"lat":-15.0111}
+{"id":"680226b3-4140-3f74-a609-8a018ed3fc02","source":"INPE","place":"MOMBAÇA · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.778599,"lat":-5.9541}
+{"id":"686c9f94-af82-3fd4-9f2a-ad89d90d0c19","source":"INPE","place":"SÃO JOÃO DO SOTER · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-43.8456,"lat":-4.876}
+{"id":"68b3f255-4689-3ece-b2a4-59bd989de7bd","source":"INPE","place":"PRESIDENTE MÉDICI · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.7514,"lat":-2.26}
+{"id":"69b1c332-d39a-3f10-b00d-b2ca2fad737f","source":"INPE","place":"CARUTAPERA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.984501,"lat":-1.3133}
+{"id":"69e97bb8-89aa-3521-b51b-f07f3e779303","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-53.507,"lat":-2.6509}
+{"id":"6a58f784-b846-378c-964e-d89263e5c0a5","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:30:00+00:00","lon":-52.4938,"lat":-1.7363}
+{"id":"6a63cddf-93a4-36c2-989d-1c77347ae4c6","source":"INPE","place":"LAJEDÃO · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-40.1985,"lat":-17.5947}
+{"id":"6a9cf2cf-3165-3553-930e-9cec52dbadac","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-51.827202,"lat":-0.7592}
+{"id":"6af03228-ce46-379c-ba2b-80921b5441f5","source":"INPE","place":"VISEU · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.358299,"lat":-1.5227}
+{"id":"6b04db01-5b84-3322-b6e3-7f0cf4aff589","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-53.512,"lat":-2.6712}
+{"id":"6b7f44be-97a1-3348-befe-bb5f3136bc7d","source":"INPE","place":"PEDRO DO ROSÁRIO · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.292,"lat":-2.9178}
+{"id":"6cd6a3b1-6f42-3237-b0c8-a974182b25a8","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:20:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"6dc34c07-e1e0-3624-87fe-1bc46fd5aab3","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-52.77869,"lat":-1.48724}
+{"id":"6f34bb84-ce7a-3df2-a8bc-fc2e0bae21ec","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-52.92967,"lat":-1.4638}
+{"id":"6f892844-e2eb-3515-86ce-7292122ec853","source":"INPE","place":"ATALAIA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.076099,"lat":-9.5183}
+{"id":"70b0e9f1-0c8e-3704-b623-40b4356fe9b9","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:40:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"718b8419-5907-3a3c-bdfc-803f9cc934b5","source":"INPE","place":"MURICI · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-35.9869,"lat":-9.3205}
+{"id":"719dc7fc-a225-346a-850a-d291bbd91be4","source":"INPE","place":"IGUATU · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.231098,"lat":-6.4539}
+{"id":"723b0cda-1081-3382-9610-3335a588a2d8","source":"INPE","place":"ITAMBÉ · PERNAMBUCO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-35.201801,"lat":-7.4029}
+{"id":"72439897-0914-3ad0-8c59-82047b018d2d","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:50:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"72d0fe8a-52cd-3ca2-b456-3cc4d7d0f3dd","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:30:00+00:00","lon":-55.1238,"lat":-2.1896}
+{"id":"732745ab-8033-3e52-88b2-060c165f1482","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"73a39c1c-a5cb-3101-b4a7-50f970222979","source":"INPE","place":"SABOEIRO · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.899899,"lat":-6.6639}
+{"id":"74df11d1-7c96-3b27-b9c8-8dba05517faa","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-52.473202,"lat":-1.7247}
+{"id":"75dbd2ec-5f00-30f0-86f5-2af95d9eb4ba","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:50:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"773d430e-2366-35bc-8473-7165fba1f62e","source":"INPE","place":"JOAQUIM PIRES · PIAUÍ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-41.970402,"lat":-3.5774}
+{"id":"7755458c-19a5-351e-8c2c-0847b1b2af76","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-53.512,"lat":-2.6712}
+{"id":"776e0025-1369-3f1e-95db-6d0d06c76d51","source":"INPE","place":"TURIAÇU · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.5476,"lat":-1.935}
+{"id":"7817348d-7c48-34e5-9ecf-80148126d896","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-54.6574,"lat":-4.1378}
+{"id":"788df416-18dc-3f90-a804-d0d46b28e33b","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:40:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"78bd2908-2dc1-3c6f-8439-ee1b458dd121","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"78c27574-b9d7-3692-b5bc-65efbe4dc3d3","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-60.924702,"lat":1.1669}
+{"id":"792275d0-0231-3d62-89c8-10c03205978e","source":"INPE","place":"SAPEZAL · MATO GROSSO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-58.9413,"lat":-13.1435}
+{"id":"793e3ccc-a480-3cf1-9461-3f7beb0dafe7","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-51.467701,"lat":-0.3283}
+{"id":"7a7f27b1-f1af-3404-b913-c8fcaf5ed8aa","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-55.1238,"lat":-2.1896}
+{"id":"7b5c60e4-f95e-3348-8834-4d858503ce87","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:50:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"7b7be9c0-53a7-32fb-8bae-442029dd08e5","source":"INPE","place":"SANTA HELENA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.3703,"lat":-2.3996}
+{"id":"7c3bcd78-85eb-3771-b416-88a49c8a15cb","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:10:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"7cc9f126-6574-3fcd-9890-8e655548d5b9","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:30:00+00:00","lon":-52.494,"lat":-1.718}
+{"id":"7f3379f8-9ea9-3e41-b1c0-f53cfccbf622","source":"INPE","place":"PARAGOMINAS · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.872601,"lat":-2.4538}
+{"id":"7f438d11-0af4-3a70-9a8b-a4493b0f7727","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-53.483898,"lat":-2.6559}
+{"id":"7f6b2a0e-bbd4-32b9-8a7c-744f89d12f6f","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:30:00+00:00","lon":-51.8284,"lat":-0.763}
+{"id":"7f962586-ef8d-3d5d-9c2f-7de7b043276c","source":"INPE","place":"BOCA DA MATA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.233299,"lat":-9.7018}
+{"id":"7fedbc5c-c322-387c-bb44-3c66ea17b73e","source":"INPE","place":"CORRENTINA · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.455002,"lat":-13.7227}
+{"id":"804eeb13-5237-3918-9816-8b2652c241b7","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T07:30:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"8495e540-d95b-3318-9909-177da5d6b10e","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.867699,"lat":-1.534}
+{"id":"84c625a6-da3b-3e0f-9a36-9dae4cf2899f","source":"INPE","place":"CRUZ · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.255299,"lat":-2.8895}
+{"id":"84d295cb-60a5-3efa-a666-0df2bd89ff2a","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:50:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"854cf6b9-334c-372c-98ca-5e67bbf7a26f","source":"INPE","place":"TURILÂNDIA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.563599,"lat":-2.3304}
+{"id":"8566af49-01a1-3ca7-be69-4ac0548a8505","source":"INPE","place":"PORTEIRINHA · MINAS GERAIS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:20:00+00:00","lon":-43.1945,"lat":-15.7443}
+{"id":"85ed39b1-ce4a-3f53-b571-be04e8b2fbea","source":"INPE","place":"TEOTÔNIO VILELA · ALAGOAS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-36.2938,"lat":-9.8918}
+{"id":"86d64c54-e205-3cd3-b49e-5fce99b9d389","source":"INPE","place":"BARRAS · PIAUÍ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:00:00+00:00","lon":-42.5751,"lat":-4.1873}
+{"id":"8744c8fb-7b5d-3adf-a653-c8d610826d36","source":"INPE","place":"CACHOEIRA DO PIRIÁ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.422199,"lat":-2.2585}
+{"id":"88456636-a397-3e38-9e2b-f7e93373c821","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-53.2272,"lat":-1.643}
+{"id":"886af576-2e2b-3294-9125-7108785fd180","source":"INPE","place":"CAPITÃO POÇO · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-47.237,"lat":-2.1765}
+{"id":"88ba6c61-a293-3622-a20b-05672c6d9839","source":"INPE","place":"PIMENTA BUENO · RONDÔNIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-60.4739,"lat":-11.933}
+{"id":"88d0834b-1939-38d8-b916-a13293cf0831","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"89aa4e85-e4c3-3c02-a71c-496825726bb2","source":"INPE","place":"CACHOEIRA DO PIRIÁ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.516399,"lat":-2.0122}
+{"id":"89c92a65-d871-375d-9f4e-188c12146607","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"8a3d87a8-be63-36e0-9947-b4b191c8f488","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"8bd5191e-0c7a-37d3-b188-2c4a4bfbf053","source":"INPE","place":"WENCESLAU GUIMARÃES · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.592499,"lat":-13.6362}
+{"id":"8bf47d23-7b68-3e1a-b241-d040825b5f73","source":"INPE","place":"PIQUET CARNEIRO · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.4725,"lat":-5.9126}
+{"id":"8c27f4d6-2b16-3669-8f89-176765ec33c4","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-53.4505,"lat":-2.7081}
+{"id":"8cbe15ca-da1e-3c75-a630-1abe2deac06a","source":"INPE","place":"PARAGOMINAS · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.8647,"lat":-2.452}
+{"id":"8d8d3dcd-4022-3e27-bddc-cb52e5b890d4","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:50:00+00:00","lon":-55.1238,"lat":-2.1896}
+{"id":"8e2f4f6c-a281-3246-98de-e660edea2c7a","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:30:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"8e634aca-b915-3b57-b0d2-392b514691d0","source":"INPE","place":"CAPITÃO POÇO · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-47.245098,"lat":-2.1783}
+{"id":"8e6bf4b4-d3e5-3f75-9dfa-87b81e1ddecc","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · MSG-03","utc":"2026-12-21T04:15:00+00:00","lon":-45.87,"lat":-1.55}
+{"id":"8f2d4655-5cce-30fe-8ff2-49201b1c3b3d","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"8f57b0a8-9ccb-3773-9d75-09df7aefb249","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:30:00+00:00","lon":-52.4736,"lat":-1.718}
+{"id":"8fa22f7e-6ae6-3f75-a2b3-3853485d33e2","source":"INPE","place":"PAJEÚ DO PIAUÍ · PIAUÍ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-42.8857,"lat":-7.9253}
+{"id":"90506063-6285-3db1-85fb-8d305a292d85","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:50:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"90a47d16-7a14-353f-b2d3-ea05b7a24676","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-52.456001,"lat":-1.7208}
+{"id":"91aacf50-6a27-33aa-9395-e55f419c4ce3","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:50:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"920423f0-18eb-3fcb-a5b8-21ed31016127","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:40:00+00:00","lon":-53.9209,"lat":-2.3944}
+{"id":"924d7f2f-9b21-35f0-bfc3-5bcd35a22406","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:20:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"92ab3ea5-5c58-3907-a885-cb312542090a","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:10:00+00:00","lon":-53.3084,"lat":-1.6245}
+{"id":"93ca3139-5a33-370e-b8d4-e0649c5c5110","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:40:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"93d64ad4-5e36-3fe0-be59-01e9d2528a03","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-53.4707,"lat":-2.708}
+{"id":"94413043-e08d-3b82-95ce-395beb8e9451","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:20:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"94c199e5-d467-3878-8bf5-a04afe8d2037","source":"INPE","place":"PIMENTA BUENO · RONDÔNIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-60.487499,"lat":-11.9364}
+{"id":"94c9fe2b-f903-31ab-999c-fd3ac7e9290d","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:20:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"9517e283-d199-3a11-b2d1-0b5bc47db98b","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-51.58445,"lat":-0.44224}
+{"id":"953b2e61-50f6-3f0b-baba-4c930298139a","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:40:00+00:00","lon":-53.512,"lat":-2.6712}
+{"id":"95c9f7ac-25da-3cd6-9eea-b55e452369af","source":"INPE","place":"BOA VISTA DO TUPIM · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.903599,"lat":-12.9695}
+{"id":"95ff56ee-8a8e-3ac9-aaea-2f4509d0c8ef","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:20:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"9687ed9d-71e9-35f7-bf06-aaeecdccb1f4","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T11:40:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"96f45fc6-1971-3fd1-a0f5-ff794a59da24","source":"INPE","place":"CRUZ · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.264099,"lat":-2.8915}
+{"id":"97742743-31be-3087-8d2b-bc9bae72e0a3","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:20:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"97c8ff9e-e572-3967-a5a4-c10d29f22cf4","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:50:00+00:00","lon":-53.4707,"lat":-2.708}
+{"id":"980aa929-0ac8-337b-90c3-799d86300c5f","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:40:00+00:00","lon":-53.4505,"lat":-2.7081}
+{"id":"981932e3-932c-3592-bc1e-b49882268f05","source":"INPE","place":"BOA VISTA DO TUPIM · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.901299,"lat":-12.9793}
+{"id":"98edaa45-2c15-3671-aeed-fc3cec0818eb","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:10:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"990f2ae3-e35e-3b53-bf6a-80e6eaae40e7","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:30:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"9a053753-9602-3854-82bf-f5252f56a218","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:40:00+00:00","lon":-53.4707,"lat":-2.708}
+{"id":"9a1fc0b1-706a-3307-8ec4-09c52499b9d3","source":"INPE","place":"NOVO ORIENTE · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.775902,"lat":-5.4971}
+{"id":"9bbbda04-d095-3a6a-86ac-cd57a404bf0f","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:00:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"9be5b9dc-a059-3693-a7ab-844d9b48610e","source":"INPE","place":"SÃO JOÃO DO SOTER · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-43.847801,"lat":-4.8662}
+{"id":"9beb00f9-82a8-3399-8de5-54f8f61c8106","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:40:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"9c07b413-083a-3edc-9a72-a318d47caf99","source":"INPE","place":"MORADA NOVA · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-38.4314,"lat":-5.0052}
+{"id":"9c35d6af-ea21-33e3-82e3-3b860fb9ab61","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-51.481701,"lat":-0.3315}
+{"id":"9c7dd900-4e16-3126-8749-10447a887a79","source":"INPE","place":"JORDÂNIA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.407501,"lat":-15.8173}
+{"id":"9e1e5739-abe3-3dca-a5d1-b984bb13a5b1","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:10:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"9e783b49-6feb-3970-b58b-041bfa49916b","source":"INPE","place":"PORTO VELHO · RONDÔNIA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:50:00+00:00","lon":-62.7966,"lat":-8.2418}
+{"id":"9e92b548-18d9-37a6-8926-f1ff5d5bf281","source":"INPE","place":"ATALAIA · ALAGOAS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-36.0596,"lat":-9.5307}
+{"id":"9eecfa41-adb1-3f2f-a6f1-c7ebc4741d3b","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"9f66f951-7bc6-306a-9d3f-99cad6a7a41d","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"9f7a1099-7e64-3c71-a89e-08ce0939bb7a","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-52.4938,"lat":-1.7363}
+{"id":"a0e3c9e1-68c6-3f82-b599-f64cfc125006","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-55.1238,"lat":-2.1896}
+{"id":"a0e5baa1-ee90-3926-bf9d-72552aec3917","source":"INPE","place":"CORURIPE · ALAGOAS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:30:00+00:00","lon":-36.1719,"lat":-9.9711}
+{"id":"a1cc66b0-4a4f-3e6f-9d3d-c652bc2bf716","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:20:00+00:00","lon":-51.8284,"lat":-0.763}
+{"id":"a1dff383-fc53-32df-b7c7-538a416983ed","source":"INPE","place":"JEQUIÉ · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.971401,"lat":-13.9208}
+{"id":"a1eb247f-c337-32c7-9961-356b0ec847ca","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T11:40:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"a28bcea1-358d-3a74-8a62-a167e8f8c7f6","source":"INPE","place":"CACHOEIRA DO PIRIÁ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.523998,"lat":-2.0139}
+{"id":"a2a73ae0-b073-39bd-b204-2e17641d23ed","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.874901,"lat":-1.5356}
+{"id":"a30e4ab6-9c75-32ce-9730-5073016af26f","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:20:00+00:00","lon":-53.2272,"lat":-1.643}
+{"id":"a46928cf-5cbb-3947-8a47-71be3002008c","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-53.22242,"lat":-1.64388}
+{"id":"a67b94f6-4af0-39e8-922f-4bf0f90f40b9","source":"INPE","place":"PENEDO · ALAGOAS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-36.4347,"lat":-10.1587}
+{"id":"a7c0a374-b9a1-3d6e-85a7-856cb5a4d8da","source":"INPE","place":"PEDRO DO ROSÁRIO · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.463299,"lat":-2.9156}
+{"id":"a7d554ac-5b12-3b5f-bb59-fdde338bd69c","source":"INPE","place":"ATALAIA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.063202,"lat":-9.5151}
+{"id":"a823dfc6-0230-3230-8a8a-bcc77d05d5e0","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"a891da09-722e-34a5-890d-4543aea2f41a","source":"INPE","place":"SAPEZAL · MATO GROSSO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-58.9413,"lat":-13.1435}
+{"id":"a9a040c3-a973-323e-81ef-27e5548f59d9","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:00:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"aa321156-217f-30c2-9960-405dc526344c","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T11:00:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"aacb6129-0f11-3ab4-91ce-a5fc32389e8a","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-55.5836,"lat":-1.932}
+{"id":"ac2a20c2-5e42-354c-a8d2-13d6bc266428","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-51.812199,"lat":-0.7558}
+{"id":"ac3b4029-f129-3955-80cf-1e6caa5831c7","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T07:20:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"ad245af8-890c-3671-b754-e11560461da4","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-52.4938,"lat":-1.7363}
+{"id":"ad3d0b3d-72f1-3003-8d6b-1a233417ec9e","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:10:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"add5c3a2-613a-3fd8-a783-f9c23f74e5ca","source":"INPE","place":"WENCESLAU GUIMARÃES · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.5849,"lat":-13.6345}
+{"id":"af44fd8f-cfd9-3f23-a3e7-de3bfcdadae9","source":"INPE","place":"WENCESLAU GUIMARÃES · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.590099,"lat":-13.646}
+{"id":"af9f6fdb-e911-326c-88af-234e4d0f3d4e","source":"INPE","place":"RIBEIRÃO DO LARGO · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.7239,"lat":-15.4972}
+{"id":"b1b3b38b-6c87-3c60-8802-7dda619e03f1","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"b208b4c9-85bc-3c7f-a3df-52df13ab5ec3","source":"INPE","place":"MOJUÍ DOS CAMPOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-54.4868,"lat":-3.109}
+{"id":"b3313c11-8934-3c6b-b875-aae1c77b0cbe","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-52.4736,"lat":-1.718}
+{"id":"b343645a-49d6-351d-abc0-c1b1433e396d","source":"INPE","place":"JURUTI · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:10:00+00:00","lon":-55.8964,"lat":-2.1329}
+{"id":"b37146ff-0228-320f-abe1-d2479ca47956","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-52.4753,"lat":-1.7149}
+{"id":"b38d5059-41b9-3ac1-9744-52bb358bfe0f","source":"INPE","place":"SANTA LUZIA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.849998,"lat":-3.9206}
+{"id":"b4b7e6f2-466d-3319-9a97-8ab87b7f0afe","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-52.4736,"lat":-1.718}
+{"id":"b4e68283-331e-3c41-9643-43724871cb20","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"b53d5d37-3be5-3740-b5b8-562b6f229888","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:10:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"b53f8903-9e3d-3ed3-850c-2109da82c505","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-53.4707,"lat":-2.708}
+{"id":"b5953625-5623-3bd7-87d1-1246e4dd80c8","source":"INPE","place":"TURMALINA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-42.613701,"lat":-17.395201}
+{"id":"b67f9632-4541-36bb-b5a6-9cdf04d1c8ed","source":"INPE","place":"JEQUIÉ · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.964001,"lat":-13.9191}
+{"id":"b699a913-9690-3cab-8e2b-b62a39b82373","source":"INPE","place":"CARIÚS · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.426102,"lat":-6.5931}
+{"id":"b6cbb7b5-2ecd-3f47-abb5-72e44504ed5f","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:50:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"b711f464-10a5-32c8-a1d8-b135ab5eb04d","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:40:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"b7aed3b2-46e2-3775-91ab-53d0205c7e06","source":"INPE","place":"MORADA NOVA · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-38.410099,"lat":-5.0002}
+{"id":"b7b317f3-b7ac-3756-ad7a-c930907fe9f1","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"b7e9757f-262f-3e5e-ade3-797292ec1648","source":"INPE","place":"CARUTAPERA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.0718,"lat":-1.6013}
+{"id":"b830fcb7-7150-3520-9318-fbaf90c111bc","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.882,"lat":-1.5373}
+{"id":"b8f2e17b-fa89-3141-9e4d-0f98aef7366a","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:30:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"b91423ae-7511-3218-a64d-d3f07570943e","source":"INPE","place":"BANDEIRA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.469398,"lat":-15.8727}
+{"id":"b94de0fa-c93e-30aa-9769-a1f94a7e7f94","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:30:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"b95f71f6-6d1a-3edb-a712-acb3cc4596f5","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-53.4505,"lat":-2.7081}
+{"id":"bb7620ef-e7bd-378d-82c0-43289a43c588","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:30:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"bc192999-3619-3ef0-9f5c-3b9678c70da6","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"be219ba5-b3e5-3c86-9369-a44d341478d6","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:10:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"be353b0c-8268-3095-874b-bfd41893e305","source":"INPE","place":"ITAMBÉ · PERNAMBUCO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-35.199402,"lat":-7.4126}
+{"id":"c07c8cfa-c2a4-37da-958f-1680acc87707","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:30:00+00:00","lon":-53.4707,"lat":-2.708}
+{"id":"c0daaf60-f08a-34e7-a348-71a365584da6","source":"INPE","place":"PORTO VELHO · RONDÔNIA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-62.7966,"lat":-8.2418}
+{"id":"c0f3acd0-533c-35d4-8e7e-58c915807f9f","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:10:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"c10821b1-a3c4-3d54-9bd1-1b3816679d47","source":"INPE","place":"PORTO VELHO · RONDÔNIA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:10:00+00:00","lon":-62.7966,"lat":-8.2418}
+{"id":"c2fe116e-ae38-39a7-9f35-72d2e9f8675d","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:50:00+00:00","lon":-53.9209,"lat":-2.3944}
+{"id":"c3499465-b4fb-3f9b-ae92-956d49173666","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-53.3084,"lat":-1.6245}
+{"id":"c3b56762-c69a-3a2e-ac21-c12e3a2b6a8a","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:00:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"c41c1931-ee8a-3e69-a2f2-8df27671489a","source":"INPE","place":"TURIAÇU · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-45.5575,"lat":-1.9381}
+{"id":"c51bae26-307f-345e-90e5-066e4721c61b","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-52.4736,"lat":-1.718}
+{"id":"c5abbb0a-6777-35d1-8823-cc4eccb70eac","source":"INPE","place":"MORPARÁ · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-43.1814,"lat":-11.7731}
+{"id":"c5fac414-461c-3441-9bc3-89420ff6ac4a","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:30:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"ca6d01e6-b6f7-3b57-aba8-30452386cfe7","source":"INPE","place":"ACARAÚ · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.0355,"lat":-2.8587}
+{"id":"cb319b5b-0ed5-38a2-85db-9846227e4ae6","source":"INPE","place":"SAPEZAL · MATO GROSSO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:40:00+00:00","lon":-58.9413,"lat":-13.1435}
+{"id":"cbecc822-d5b6-353c-851c-4e5c13526b63","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"cd3bfe4a-8307-31d9-9e21-ffce3d3a722c","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:10:00+00:00","lon":-53.4707,"lat":-2.708}
+{"id":"cd47d469-1818-3013-97a6-0dafce29d0a4","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:40:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"cdbb07a6-0bf0-387b-aa41-5c0d54228e3b","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:00:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"cde5f6a3-dcb6-3819-b552-1d277229a800","source":"INPE","place":"PRESIDENTE MÉDICI · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.744202,"lat":-2.2583}
+{"id":"ce1d8cd3-1567-3776-9f81-e18729dd7f5e","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:00:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"ce686312-1db2-36ea-925b-9c47d7be2acc","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"cf69a2e4-5cef-3983-b33d-29ee629b6a08","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:40:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"d007bfe7-8ce5-3c10-97e9-c4793c382d89","source":"INPE","place":"MURICI · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-35.973598,"lat":-9.3172}
+{"id":"d1261be8-fad0-331a-8f59-d0c3053dacf7","source":"INPE","place":"PORTO VELHO · RONDÔNIA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-62.7966,"lat":-8.2418}
+{"id":"d13a25d8-bf6e-346a-a19b-7625405845a8","source":"INPE","place":"LAJEDÃO · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-40.193,"lat":-17.6149}
+{"id":"d19adee4-43ac-30ee-a602-2e2621dfdf7f","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:00:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"d1bb1e10-50da-3b82-921a-0d0209269475","source":"INPE","place":"SÃO MATEUS · ESPÍRITO SANTO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.9944,"lat":-18.4986}
+{"id":"d1cc6ad7-1649-378a-a6b4-4cdb3cdcec25","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"d224a3b9-f2d8-3f6f-b494-a0349655f0a6","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:40:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"d2f00c62-1ec0-301a-b603-0356cb74c1d4","source":"INPE","place":"TURIAÇU · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.5616,"lat":-1.9382}
+{"id":"d2f4a859-7719-35d5-b097-c5a639c9a74a","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-52.494,"lat":-1.718}
+{"id":"d31f8695-e7f1-3dd3-87f6-a3c2087ee823","source":"INPE","place":"VISEU · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.365601,"lat":-1.5243}
+{"id":"d4472720-f13a-3369-a602-867daadc6d46","source":"INPE","place":"JOAQUIM PIRES · PIAUÍ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-41.9631,"lat":-3.5757}
+{"id":"d4a8701d-2b9f-3e44-94f0-6b6e75c974b5","source":"INPE","place":"ACARAÚ · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.044601,"lat":-2.8608}
+{"id":"d4f810d8-cf77-39dc-8fe3-a0387862c8bf","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:10:00+00:00","lon":-53.9411,"lat":-2.3944}
+{"id":"d536cec2-1a5c-33d0-96ca-cfaa4350d36b","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:30:00+00:00","lon":-53.2272,"lat":-1.643}
+{"id":"d548b54f-0d1e-3618-829e-483309b28526","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-53.2338,"lat":-1.64214}
+{"id":"d58d6000-4e13-3c42-ac38-283ee40dd986","source":"INPE","place":"CÁCERES · MATO GROSSO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-58.1805,"lat":-16.476299}
+{"id":"d5f491e3-a604-3688-bd90-c7bd209b2b0e","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:40:00+00:00","lon":-53.4917,"lat":-2.6712}
+{"id":"d631fa22-f3de-39d3-aa9c-46ff78f3e21e","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-53.4707,"lat":-2.708}
+{"id":"d71f62af-b587-380a-adc5-9c8bbe74a6df","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-53.2272,"lat":-1.643}
+{"id":"d7a06ffb-c828-309f-aeff-a253c59cd218","source":"INPE","place":"PENEDO · ALAGOAS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-36.4078,"lat":-10.1592}
+{"id":"d7a607f2-04ab-3ce4-a0ca-eac03eb4a585","source":"INPE","place":"ATALAIA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.060799,"lat":-9.5248}
+{"id":"d81211c4-3f95-381b-abbe-161d0c63c189","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:40:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"d8549c98-6104-3af6-828a-51494ca8b78a","source":"INPE","place":"PORTO VELHO · RONDÔNIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-62.792801,"lat":-8.2411}
+{"id":"d85f7f69-c47f-39d4-b4c1-b7d4bac303a2","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:10:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"d8d783fe-18e9-36c8-a924-e3886fb2602e","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-51.8284,"lat":-0.763}
+{"id":"d903f8d3-514c-322b-b26d-daf4c3f10186","source":"INPE","place":"BONITO DE MINAS · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.0924,"lat":-15.0072}
+{"id":"d940738b-c18f-3dee-980b-1d38ea9f8b08","source":"INPE","place":"PEDRO DO ROSÁRIO · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-45.4618,"lat":-2.9039}
+{"id":"dad859d6-3fb6-37ef-94de-b152410212ed","source":"INPE","place":"BONITO DE MINAS · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.0994,"lat":-15.0189}
+{"id":"db28ff62-44e9-38fd-9113-9675e7047bfe","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:30:00+00:00","lon":-52.4733,"lat":-1.7364}
+{"id":"ddff1d8c-0e34-3c86-9dce-b96a023f27d1","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"dea461cc-5837-3517-915a-fbe344710774","source":"INPE","place":"TURIAÇU · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.582802,"lat":-1.9431}
+{"id":"df3ce424-65d4-3bc4-af61-4b40f3c574df","source":"INPE","place":"ULIANÓPOLIS · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-47.73641,"lat":-3.92459}
+{"id":"df57f0b5-969e-39aa-b5d2-cf1e9b819c53","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-53.28978,"lat":-2.00321}
+{"id":"df81c05c-262e-3e85-bde1-594e7152c6a9","source":"INPE","place":"CAMPO ALEGRE · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.279099,"lat":-9.8888}
+{"id":"dff4be0a-be98-3002-9e12-48ed287b89c7","source":"INPE","place":"BANDEIRA · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.474098,"lat":-15.8531}
+{"id":"e0e45b5b-4194-3a7f-85d3-cdbf15dd2703","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:30:00+00:00","lon":-45.9012,"lat":-1.5291}
+{"id":"e10711f6-67a0-3807-8d4d-6523218b6afe","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-53.9209,"lat":-2.3944}
+{"id":"e1b858e2-8009-3507-a640-edfbc8642e33","source":"INPE","place":"MATIAS CARDOSO · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-43.561901,"lat":-14.981}
+{"id":"e2944a33-ccae-3a21-8b64-b49bf3b9ddcc","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-51.814301,"lat":-0.7461}
+{"id":"e2ba4c92-f28f-374b-9114-94d1673548d4","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:10:00+00:00","lon":-51.8284,"lat":-0.763}
+{"id":"e2d1e6ba-0afd-33d6-95e2-80205c96f63e","source":"INPE","place":"PORTO VELHO · RONDÔNIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-62.803799,"lat":-8.2438}
+{"id":"e3266e49-6d4a-3f9f-b5a6-595833634a3d","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:50:00+00:00","lon":-52.4736,"lat":-1.718}
+{"id":"e5aa8c52-eeb3-3319-b0a4-5805bf849134","source":"INPE","place":"CORURIPE · ALAGOAS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:30:00+00:00","lon":-36.1448,"lat":-9.9716}
+{"id":"e5f500c4-de79-393a-8759-38a1ea466f3a","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:30:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"e6753529-5074-3109-82fe-adde7d3e1c01","source":"INPE","place":"TEOTÔNIO VILELA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.303902,"lat":-9.8949}
+{"id":"e7500f50-54b8-3d00-bba7-404ea15a89fa","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-53.29126,"lat":-1.63336}
+{"id":"e799c670-5150-3128-85ee-099599c9f8f6","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T06:00:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"e7a42ef9-0d13-3cd8-8d26-d94848e1f433","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-54.651299,"lat":-4.1313}
+{"id":"e8f3e116-a22a-31cc-91b2-ca7873d40ee3","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:20:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"e9096b74-8701-3a0a-909f-e653efd08980","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:40:00+00:00","lon":-52.5751,"lat":-1.7546}
+{"id":"e923d125-274a-3d84-bf3d-b19c730bc951","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:20:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"e9551957-9180-3796-b4d8-cfce5ecc1e00","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-53.764801,"lat":-1.1726}
+{"id":"e9d1c314-7f8c-3de3-813d-9125a387cb17","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:00:00+00:00","lon":-45.9008,"lat":-1.5477}
+{"id":"eacf9fb3-f91c-3305-ac05-44732a4b55eb","source":"INPE","place":"LARANJEIRAS · SERGIPE","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-37.181999,"lat":-10.7832}
+{"id":"eb0ff043-6129-34b3-8c75-b17a9672774e","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-53.4505,"lat":-2.7081}
+{"id":"eb1717e5-564e-3e26-aaa8-ed5d2dbf3fc3","source":"INPE","place":"SÃO JOSÉ DA LAJE · ALAGOAS","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:20:00+00:00","lon":-36.0136,"lat":-8.9939}
+{"id":"eb7cf4cd-42e4-368e-87d6-ac224908cc45","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-51.8293,"lat":-0.7495}
+{"id":"ed84df82-9484-3023-a0fd-4ba7ca75c711","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:30:00+00:00","lon":-53.4505,"lat":-2.7081}
+{"id":"ed9daaff-7e82-31e8-a41a-8af19ba14328","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:10:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"edb3e82f-d622-3225-9d9d-be5ccb51cbcd","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:00:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"edd7aa06-a293-37af-af33-1e6d0f09aa5c","source":"INPE","place":"RUBIM · MINAS GERAIS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.587399,"lat":-16.353201}
+{"id":"ee819782-85e3-3ca9-812f-ef68832f1289","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:10:00+00:00","lon":-52.5145,"lat":-1.7179}
+{"id":"ee9ac6a1-eb1d-39fb-97da-63b8cf2d0e09","source":"INPE","place":"CAPITÃO POÇO · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-47.228802,"lat":-2.1746}
+{"id":"efed173d-df56-36cc-bc1e-b680aec39388","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-52.492599,"lat":-1.7188}
+{"id":"f18e6aff-e43a-3460-9452-f5ab64f14a0b","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:20:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"f22971b2-31ed-37cf-88e0-ae3350947663","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:40:00+00:00","lon":-53.9411,"lat":-2.3944}
+{"id":"f2697018-7a48-3d2e-a258-87fa9d1f2148","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:10:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"f2a88627-b090-3e8d-b92c-16627d83e5b9","source":"INPE","place":"BOCA DA MATA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.2458,"lat":-9.705}
+{"id":"f322b385-3ddd-3ab6-ba69-902dc918b781","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T08:00:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"f3c5b2b3-6e90-399d-aa27-2ff81084d016","source":"INPE","place":"VISEU · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-46.2328,"lat":-1.6692}
+{"id":"f413b2ef-8f77-3b79-bf36-6cfc6717fee5","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-52.4736,"lat":-1.718}
+{"id":"f61a38d0-1a9d-3fb6-9697-4492a22cbd11","source":"INPE","place":"MORPARÁ · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-43.188499,"lat":-11.7747}
+{"id":"f6feb42e-e518-3092-b03c-43638d4000d1","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:00:00+00:00","lon":-52.494,"lat":-1.718}
+{"id":"f71b9071-dba5-399d-8358-3ed49b776234","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:20:00+00:00","lon":-53.5124,"lat":-2.6528}
+{"id":"f7587bac-684e-3f4c-a475-dc7986701632","source":"INPE","place":"CÂNDIDO MENDES · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-45.836201,"lat":-1.7433}
+{"id":"f777f477-b745-3363-80c3-85dfd7319b73","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T07:10:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"f79eb57d-bb62-3984-b770-26ebbb942049","source":"INPE","place":"IGUATU · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.222,"lat":-6.4517}
+{"id":"f7f6a33d-0e80-3dc4-84dd-48ec657bbfe6","source":"INPE","place":"ANADIA · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-36.349998,"lat":-9.6585}
+{"id":"f854edb5-ed45-3f4d-a5c4-7131633a4ec7","source":"INPE","place":"BOA VISTA DO TUPIM · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.887199,"lat":-12.976}
+{"id":"f88c62b0-ac27-3ce0-a399-bb28e41234b6","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T05:30:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"fa990384-1143-34a7-b9b0-8575bec9d4ce","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T04:00:00+00:00","lon":-45.8789,"lat":-1.5292}
+{"id":"fb84fabf-f705-323b-a8f1-f2111bb6e6ff","source":"INPE","place":"AFRÂNIO · PERNAMBUCO","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.9944,"lat":-8.7068}
+{"id":"fc1e1821-db86-3190-877e-7fc616d520c6","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T00:00:00+00:00","lon":-51.8285,"lat":-0.7446}
+{"id":"fc5372db-61aa-3f9e-8af6-c40d570a4dce","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T01:59:00+00:00","lon":-60.349899,"lat":1.1463}
+{"id":"fd39256a-baf3-3e38-834b-beed7f8cd790","source":"INPE","place":"GODOFREDO VIANA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-21T03:30:00+00:00","lon":-45.8785,"lat":-1.5477}
+{"id":"fdc4de13-e302-385a-a1c9-8d83610139b4","source":"INPE","place":"BARRAS · PIAUÍ","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-21T07:13:00+00:00","lon":-42.55599,"lat":-4.18352}
+{"id":"fe47e9cf-5cd3-34ff-bd67-9093cf998bfd","source":"INPE","place":"UBAÍRA · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-39.771,"lat":-13.1924}
+{"id":"fed73efe-517f-3e60-8092-1a7d36f173f2","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T01:30:00+00:00","lon":-53.4922,"lat":-2.6528}
+{"id":"ff82597b-e805-3c1b-b99b-8a80524d9e71","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-21T02:00:00+00:00","lon":-53.9411,"lat":-2.3944}
+{"id":"ffe8fdc4-ca6e-3df5-af2a-159cbde40110","source":"INPE","place":"BOA VISTA DO TUPIM · BAHIA","reading":"Foco de calor · METOP-C","utc":"2026-12-21T00:19:00+00:00","lon":-40.8895,"lat":-12.9662}
