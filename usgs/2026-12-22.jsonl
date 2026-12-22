@@ -3,9 +3,12 @@
 {"id":"aka2026zgmjqz","source":"USGS","place":"43 km S of Ivanof Bay, Alaska","reading":"3.7","utc":"2026-12-22T10:18:13.292000+00:00","lon":-159.387,"lat":55.512}
 {"id":"aka2026zgurkd","source":"USGS","place":"68 km WNW of Happy Valley, Alaska","reading":"4.1","utc":"2026-12-22T14:26:53.778000+00:00","lon":-152.927,"lat":60.108}
 {"id":"aka2026zgwbbz","source":"USGS","place":"165 km SE of Perryville, Alaska","reading":"3","utc":"2026-12-22T15:08:05.723000+00:00","lon":-157.387,"lat":54.807}
+{"id":"aka2026zhiamk","source":"USGS","place":"11 km W of Houston, Alaska","reading":"3.2","utc":"2026-12-22T21:07:11.791000+00:00","lon":-150.029,"lat":61.627}
+{"id":"av94560753","source":"USGS","place":"156 km W of Adak, Alaska","reading":"2.49","utc":"2026-12-22T01:23:27.350000+00:00","lon":-178.892333333333,"lat":51.7783333333333}
 {"id":"ci41593248","source":"USGS","place":"3 km SE of Ontario, CA","reading":"2.96","utc":"2026-12-22T09:36:23.360000+00:00","lon":-117.59783,"lat":34.03483}
 {"id":"hv75087882","source":"USGS","place":"14 km E of Naalehu, Hawaii","reading":"2.49","utc":"2026-12-22T02:04:29.260000+00:00","lon":-155.443161010742,"lat":19.0750007629395}
 {"id":"nc75482006","source":"USGS","place":"28 km WNW of Ferndale, CA","reading":"3.35","utc":"2026-12-22T12:58:27.010000+00:00","lon":-124.558334350586,"lat":40.6935005187988}
+{"id":"nc75482091","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.65","utc":"2026-12-22T19:56:35.810000+00:00","lon":-121.949333190918,"lat":37.7958335876465}
 {"id":"us7000u7tf","source":"USGS","place":"176 km SE of Vilyuchinsk, Russia","reading":"4.9","utc":"2026-12-22T01:16:19.029000+00:00","lon":160.2466,"lat":51.8132}
 {"id":"us7000u7ti","source":"USGS","place":"57 km S of Whites City, New Mexico","reading":"2.5","utc":"2026-12-22T01:41:36.556000+00:00","lon":-104.3774,"lat":31.6534}
 {"id":"us7000u7tr","source":"USGS","place":"53 km WSW of Carahue, Chile","reading":"4.5","utc":"2026-12-22T02:20:41.181000+00:00","lon":-73.7341,"lat":-38.8972}
@@ -18,3 +21,9 @@
 {"id":"us7000u7vj","source":"USGS","place":"203 km ESE of Ust’-Kamchatsk Staryy, Russia","reading":"4.5","utc":"2026-12-22T11:33:18.465000+00:00","lon":165.4691,"lat":55.5117}
 {"id":"us7000u7vv","source":"USGS","place":"130 km NNE of Ruteng, Indonesia","reading":"4.4","utc":"2026-12-22T12:48:21.255000+00:00","lon":120.9106,"lat":-7.5189}
 {"id":"us7000u7w9","source":"USGS","place":"46 km SW of Kandrian, Papua New Guinea","reading":"4.5","utc":"2026-12-22T15:00:29.682000+00:00","lon":149.3026,"lat":-6.5535}
+{"id":"us7000u7x6","source":"USGS","place":"2 km WNW of Agrón, Spain","reading":"4.8","utc":"2026-12-22T16:32:35.699000+00:00","lon":-3.8537,"lat":37.0406}
+{"id":"us7000u7x8","source":"USGS","place":"Carlsberg Ridge","reading":"4.6","utc":"2026-12-22T16:37:59.594000+00:00","lon":67.6018,"lat":-1.3491}
+{"id":"us7000u7xj","source":"USGS","place":"120 km S of Akureyri, Iceland","reading":"5.4","utc":"2026-12-22T17:43:31.332000+00:00","lon":-17.7905,"lat":64.6137}
+{"id":"us7000u7y1","source":"USGS","place":"152 km WSW of Santa Genoveva de Docordó, Colombia","reading":"4.7","utc":"2026-12-22T19:55:01.062000+00:00","lon":-78.6952,"lat":3.902}
+{"id":"us7000u7y7","source":"USGS","place":"229 km SE of Hihifo, Tonga","reading":"5.2","utc":"2026-12-22T20:21:08.767000+00:00","lon":-172.1082,"lat":-17.2391}
+{"id":"us7000u7y9","source":"USGS","place":"155 km W of Port Orford, Oregon","reading":"4.2","utc":"2026-12-22T20:39:53.449000+00:00","lon":-126.3616,"lat":42.4938}
