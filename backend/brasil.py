@@ -106,13 +106,14 @@ def collect(root, now, fetch=None):
             if fetch:
                 text = fetch(url)
             else:
-                res = httpx.get(url, timeout=25, follow_redirects=True,
-                                headers={'User-Agent':'MidgardBrasil/0.8 (https://github.com/Victor-Enginner/Tecnologia-militar)'})
+                with httpx.Client(transport=httpx.HTTPTransport(retries=1), timeout=25,
+                                  follow_redirects=True) as client:
+                    res = client.get(url, headers={'User-Agent':'MidgardBrasil/0.8 (https://github.com/Victor-Enginner/Tecnologia-militar)'})
                 res.raise_for_status()
                 text = res.content.decode('utf8', errors='replace')
             rows = list(parse(text))
         except Exception as exc:
-            print(source, type(exc).__name__)
+            print(source, type(exc).__name__, str(exc)[:140])
             rows = []
         return source, rows
 
@@ -147,5 +148,9 @@ def collect(root, now, fetch=None):
 
 if __name__ == '__main__':
     state = collect(Path(sys.argv[1]), datetime.now(UTC))
-    sys.exit(0 if all(s['count'] for s in state.values()) else 1)
+    for source, group in state.items():
+        if group['count'] < group['expected']:
+            print(f"::warning::{source} retornou {group['count']} de {group['expected']} medições")
+    sys.exit(0 if state['METAR']['count'] and state['SGB']['count'] and
+             (state['SiMCosta']['count'] or state['PIRATA']['count']) else 1)
 

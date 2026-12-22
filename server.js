@@ -2,7 +2,7 @@ const http = require('node:http')
 const fs = require('node:fs')
 const {station} = require('./core')
 const started = Date.now()
-const files = {'/sources/archive.js':'sources/archive.js','/labels.js':'labels.js','/sources/cities.js':'sources/cities.js','/brazil.js':'brazil.js','/compare.js':'compare.js','/domain/catalog.js':'domain/catalog.js','/sources/examples.js':'sources/examples.js','/sources/usgs.js':'sources/usgs.js','/earth.js':'earth.js','/events.js':'events.js','/offline.html':'offline.html','/':'index.html','/index.html':'index.html','/lab.html':'lab.html','/atlas.js':'atlas.js','/map.css':'map.css','/map.js':'map.js','/core.js':'core.js','/app.js':'app.js'}
+const files = {'/sources/archive.js':'sources/archive.js','/labels.js':'labels.js','/sources/cities.js':'sources/cities.js','/brazil.js':'brazil.js','/compare.js':'compare.js','/domain/catalog.js':'domain/catalog.js','/sources/brasil.js':'sources/brasil.js','/sources/usgs.js':'sources/usgs.js','/earth.js':'earth.js','/events.js':'events.js','/offline.html':'offline.html','/':'index.html','/index.html':'index.html','/lab.html':'lab.html','/atlas.js':'atlas.js','/map.css':'map.css','/map.js':'map.js','/core.js':'core.js','/app.js':'app.js'}
 http.createServer((req,res) => {
   req.url=req.url.split('?')[0]
   if (req.url === '/events') {

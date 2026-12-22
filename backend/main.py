@@ -31,7 +31,7 @@ async def lifespan(app):
     init_schema()
     yield
 
-app=FastAPI(title='Midgard Brasil', version='0.7.0', lifespan=lifespan)
+app=FastAPI(title='Midgard Brasil', version='0.8.0', lifespan=lifespan)
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=['127.0.0.1','localhost','testserver'])
 
 @app.get('/api/health')
@@ -118,7 +118,7 @@ async def stream():
     return StreamingResponse(send(),media_type='text/event-stream',headers={'Cache-Control':'no-cache'})
 
 PUBLIC={'index.html','offline.html','lab.html','map.css','atlas.js','app.js','core.js',
-        'map.js','earth.js','events.js','sources/usgs.js','sources/examples.js',
+        'map.js','earth.js','events.js','sources/usgs.js','sources/brasil.js',
         'domain/catalog.js','sources/cities.js','sources/archive.js','labels.js','brazil.js','compare.js'}
 
 @app.get('/{path:path}',include_in_schema=False)

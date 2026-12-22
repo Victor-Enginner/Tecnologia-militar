@@ -10,6 +10,13 @@ async function check(browser,mode,width){
  p.on('pageerror',e=>errors.push(e.message))
  p.on('console',e=>{if(e.type()==='error') console.log('Console:',e.text().slice(0,120))})
  let data=[sample]
+ const stamp=new Date().toISOString()
+ const groups=Object.fromEntries(['SGB','METAR','SiMCosta','PIRATA'].map((source,i)=>[source,{
+   attempt:stamp,expected:1,items:[{id:source+':1',source,name:i===1?'Manaus':'Teste '+i,
+     value:'Teste',x:-60+i,y:-3+i,observedAt:stamp,receivedAt:stamp}]
+ }]))
+ await p.route('**/git/ref/heads/dados-ambientais',r=>r.fulfill({json:{object:{sha:'1'.repeat(40)}}}))
+ await p.route('**/brasil.json',r=>r.fulfill({json:groups}))
  await p.route('**/2.5_day.geojson',r=>data===null?r.abort():r.fulfill({json:{type:'FeatureCollection',features:data}}))
  await p.goto(base+mode,{timeout:90000})
  if(online)await p.waitForFunction(()=>document.querySelector('#loading').hidden&&viewer?.scene.globe.tilesLoaded,null,{timeout:90000})
@@ -23,6 +30,8 @@ async function check(browser,mode,width){
    await p.click('#usgs')
    await p.waitForFunction(()=>!document.querySelector('#usgs').disabled)
  }
+ await panel('right')
+ await p.click('#feed button:first-child')
  await panel('right')
  await p.click('#near button')
  assert.ok(await p.locator('.distance').count()>0)

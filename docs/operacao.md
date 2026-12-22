@@ -1,4 +1,21 @@
-# Midgard 0.7 · mapa público e coleta sem navegador
+# Midgard 0.8 · mapa público e coleta sem navegador
+
+## Medições brasileiras
+
+O workflow Coleta ambiental executa `python -m backend.brasil DIRETORIO` e salva a última observação válida de cada ponto em brasil.json na branch dados-ambientais. As revisões ficam no Git. O calendário do mapa é exclusivo do INPE. A v0.8 lê essas novas séries pelo arquivo, inclusive no Docker, sem criar histórico delas no PostGIS.
+
+| Fonte | Cobertura prevista | Leitura |
+|---|---|---|
+| [SGB/SACE](https://sace.sgb.gov.br/index_bacias_monitoradas.php) | Rio Branco, Xapuri, Manaus, Encantado e Estrela | Nível em cm e referência de inundação do próprio posto. Horários sem fuso interpretados como Brasília (UTC−3), uma hipótese que exige conferência. |
+| [NOAA Aviation Weather Center](https://aviationweather.gov/data/api/) | 27 aeroportos brasileiros selecionados | Temperatura do ar em °C do boletim METAR. Não representa toda a cidade. |
+| [SiMCosta / FURG](https://simcosta.furg.br/home) | RJ-4, Rio de Janeiro | Altura significativa de onda em metros. Dados cortesia do Sistema de Monitoramento da Costa Brasileira, Universidade Federal do Rio Grande. |
+| [NOAA NDBC / PIRATA](https://www.ndbc.noaa.gov/station_page.php?station=31003) | Boia 31003, Atlântico ao largo do Nordeste | Vento em m/s ou temperatura do ar em °C. Integra uma rede internacional. |
+
+As coordenadas de rios e da RJ-4 são as cadastradas nos mapas dos provedores. A comparação de cota não confirma extensão de inundação ou risco individual. Consulte a Defesa Civil para orientações. O SGB publica HTML e o SiMCosta pode recusar conexões. Mudanças nas fontes exigem revisar os adaptadores.
+
+O navegador verifica a cada dez minutos com a aba visível. O GitHub pode atrasar a coleta por horas. Uma leitura com mais de três horas, ou recuperada de uma cópia anterior, aparece como anterior. Após 24 horas ela sai do mapa. Se faltar a RJ-4 ou a leitura estiver antiga, o navegador tenta consultar diretamente o SiMCosta. A leitura direta só atualiza o dispositivo. As contagens do painel mostram recentes sobre previstas por fonte e o número de anteriores. O workflow registra aviso para cobertura parcial e falha se uma categoria inteira ficar sem leituras válidas. Um resultado vazio não comprova ausência de cheias.
+
+Para conferir, filtre SGB e compare o horário, o nível e a cota de um ponto com seu relatório no campo url do arquivo. Exporte GeoJSON e confira a origem e o horário. A ação Atualizar Brasil relê o arquivo remoto, sem disparar uma coleta no servidor.
 
 ## Publicação estática
 

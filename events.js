@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id)
 const colors=['#00eeff','#ff733a','#ed89ff','#36ff91','#ffed33','#ff3d61']
-let state=Catalog.create(window.archiveApi?[]:examples),visible=[],chosen
+let state=Catalog.create([]),visible=[],chosen
 function node(tag,parent,text,cls){
   const el=document.createElement(tag)
   el.textContent=text||''
@@ -101,9 +101,9 @@ function showSource(){
   $('usgs').disabled=state.phase==='loading'
   $('usgs').textContent=error?'Tentar novamente':$('usgs').disabled?'Consultando…':'↻  Atualizar sismos'
   $('status').textContent=(error?'Falha · dados preservados. ':delayed?'Coleta atrasada · ':'')+(state.received?
-    received+(received===1?' recebido · ':' recebidos · ')+filtered+' no filtro\n'+utc(state.received):window.archiveApi?'Sem consulta válida':'Sem consulta válida · simulação')
+    received+(received===1?' recebido · ':' recebidos · ')+filtered+' no filtro\n'+utc(state.received):'Sem consulta válida')
   $('status').classList.toggle('error',error)
-  $('origin').textContent=error?'USGS indisponível':[...new Set(state.items.map(e=>e.source))].join(' + ')
+  $('origin').textContent=error?'USGS indisponível':new Set(state.items.map(e=>e.source)).size+' fontes'
 }
 $('usgs').onclick=async()=>{
   dispatch({kind:'begin'})

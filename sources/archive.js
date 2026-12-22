@@ -80,10 +80,13 @@ const Archive = (() => {
       }))}
     }
   }
-  return {parse,client}
+  async function brasil(){
+    return JSON.parse(await read('brasil.json',await revision()))
+  }
+  return {parse,client,brasil}
 })()
 if(typeof module!=='undefined')module.exports=Archive
-else if(location.hostname.endsWith('.github.io')||location.hostname.endsWith('.githack.com')||location.search.includes('archive=1')){
+else if(document.getElementById('history')&&(location.hostname.endsWith('.github.io')||location.hostname.endsWith('.githack.com')||location.search.includes('archive=1'))){
   window.archiveApi=Archive.client(Catalog.distance)
   window.midgardAutomatic=true
 }

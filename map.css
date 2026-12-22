@@ -118,3 +118,11 @@ dialog::backdrop{background:#000b;backdrop-filter:blur(6px)}
 #divider{position:absolute;top:0;bottom:0;width:2px;background:white;box-shadow:0 0 6px #000}
 #split{display:block;width:min(100%,57vh);margin:6px auto;accent-color:var(--red);padding:0}
 @media(max-width:1000px){#placeContext{top:116px}#city{max-width:175px}}
+#brPanel{border-block:1px solid #292930;margin:8px 0;padding:10px 0}
+#brPanel summary{cursor:pointer;color:#ff7890;font-weight:bold}
+#brPanel small{display:block;font-size:11px;line-height:1.45;margin-top:7px}
+#brStatus button{width:100%;background:transparent;justify-content:space-between;padding:6px 0;border:0;font-size:12px;color:#f5f5fa}
+#brStatus button:hover{background:#29101a}
+#brStatus button span+span{color:#36ff91;font:11px var(--mono)}
+#brStatus .partial,#brStatus button span.partial{color:#ffcb62}
+#brUpdate{margin-top:6px;width:100%}

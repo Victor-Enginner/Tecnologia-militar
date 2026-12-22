@@ -6,7 +6,7 @@
 
 [Executar](#executar) · [Primeiro experimento](#primeiro-experimento) · [Trilha e fontes](docs/laboratorio.md) · [Contribuir](CONTRIBUTING.md)
 
-## v0.7 · Mapa público
+## v0.8 · Rios, estações e boias
 
 [Abrir o Midgard Brasil no GitHub Pages](https://victor-enginner.github.io/Tecnologia-militar/) · [Publicações e testes do site](https://github.com/Victor-Enginner/Tecnologia-militar/actions/workflows/pages.yml)
 
@@ -14,7 +14,9 @@ O site é publicado a partir da branch `main`. Após a publicação, o GitHub Ac
 
 O mapa 3D consulta a branch de dados diretamente. No painel de camadas, confira a data UTC e a hora da coleta. Para consultar outra região, mova o globo, abra **Calendário · INPE**, escolha o dia e o raio e consulte o recorte. **Hoje · Brasil** retoma a atualização automática. O mapa mostra os 150 focos mais recentes do recorte e informa o total.
 
-O laboratório NDWI usa simulação no navegador e a visualização offline mantém seus exemplos. O PostGIS e a importação manual continuam disponíveis na instalação Docker. Veja o [guia de operação](docs/operacao.md).
+Em **Brasil · medições**, clique na fonte para filtrar os pontos. Cada ponto apresenta horário UTC e unidade. O painel separa medições recentes das anteriores. A camada de rios compara o nível com a cota de inundação de cada posto. Não use essa comparação como alerta oficial. A cobertura é parcial.
+
+Os mapas 3D e 2D usam o [arquivo brasileiro](https://github.com/Victor-Enginner/Tecnologia-militar/blob/dados-ambientais/brasil.json). Somente o laboratório NDWI usa uma estação simulada. Veja as [fontes, horários e limitações](docs/operacao.md).
 
 ## v0.6 · Coleta ambiental automática
 
