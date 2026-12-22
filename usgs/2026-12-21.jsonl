@@ -11,11 +11,14 @@
 {"id":"aka2026zffxdc","source":"USGS","place":"96 km S of McCarthy, Alaska","reading":"2.5","utc":"2026-12-21T18:04:03.687000+00:00","lon":-142.714,"lat":60.569}
 {"id":"aka2026zfgjvw","source":"USGS","place":"122 km SSE of Ugashik, Alaska","reading":"3.3","utc":"2026-12-21T18:18:45.994000+00:00","lon":-156.43,"lat":56.55}
 {"id":"aka2026zfirrz","source":"USGS","place":"89 km WNW of Elfin Cove, Alaska","reading":"4.2","utc":"2026-12-21T19:27:30.289000+00:00","lon":-137.702,"lat":58.571}
+{"id":"aka2026zfmdmd","source":"USGS","place":"98 km SSW of Atka, Alaska","reading":"3.7","utc":"2026-12-21T21:11:18.666000+00:00","lon":-174.948,"lat":51.443}
+{"id":"aka2026zfnfvl","source":"USGS","place":"110 km S of Adak, Alaska","reading":"3.1","utc":"2026-12-21T21:44:06.257000+00:00","lon":-176.356,"lat":50.898}
 {"id":"hv75087717","source":"USGS","place":"7 km SSW of Pāhala, Hawaii","reading":"2.49","utc":"2026-12-21T20:56:04.320000+00:00","lon":-155.492660522461,"lat":19.1404991149902}
-{"id":"hv75087722","source":"USGS","place":"6 km SSW of Pāhala, Hawaii","reading":"2.49","utc":"2026-12-21T20:56:39+00:00","lon":-155.50700378418,"lat":19.1486663818359}
+{"id":"hv75087722","source":"USGS","place":"5 km SSW of Pāhala, Hawaii","reading":"2.51","utc":"2026-12-21T20:56:39.050000+00:00","lon":-155.493166666667,"lat":19.1508333333333}
 {"id":"nn00928443","source":"USGS","place":"15 km NNW of Gerlach, Nevada","reading":"2.49","utc":"2026-12-21T09:20:00.836000+00:00","lon":-119.4296,"lat":40.7757}
 {"id":"pr71541993","source":"USGS","place":"3 km N of Quebradillas, Puerto Rico","reading":"2.6","utc":"2026-12-21T00:56:43.350000+00:00","lon":-66.9428333333333,"lat":18.5071666666667}
 {"id":"pr71541998","source":"USGS","place":"1 km N of Magas Arriba, Puerto Rico","reading":"3.03","utc":"2026-12-21T14:00:29.800000+00:00","lon":-66.7708333333333,"lat":18.0298333333333}
+{"id":"pr71542028","source":"USGS","place":"4 km W of Hormigueros, Puerto Rico","reading":"2.56","utc":"2026-12-21T23:25:50.820000+00:00","lon":-67.17,"lat":18.1316666666667}
 {"id":"us7000u7ic","source":"USGS","place":"150 km NW of Puerto Villamil, Ecuador","reading":"4.8","utc":"2026-12-21T00:06:19.742000+00:00","lon":-92.0008,"lat":-0.0743}
 {"id":"us7000u7in","source":"USGS","place":"16 km SE of Aktash, Russia","reading":"4.4","utc":"2026-12-21T01:19:39.238000+00:00","lon":87.9249,"lat":50.2156}
 {"id":"us7000u7ip","source":"USGS","place":"105 km SE of Atka, Alaska","reading":"3.2","utc":"2026-12-21T01:22:59.375000+00:00","lon":-173.0413,"lat":51.5724}

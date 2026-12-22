@@ -1,39 +1,41 @@
 {
   "INPE": {
-    "attempt": "2026-12-21T21:16:18.088289+00:00",
-    "success": "2026-12-21T21:16:18.088289+00:00",
-    "day": "2026-12-21",
-    "count": 5437,
+    "attempt": "2026-12-22T02:43:50.063124+00:00",
+    "success": "2026-12-22T02:43:50.063124+00:00",
+    "day": "2026-12-22",
+    "count": 222,
     "error": null,
-    "latest": "2026-12-21T20:40:00+00:00",
-    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261221.csv"
+    "latest": "2026-12-22T01:40:00+00:00",
+    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261222.csv"
   },
   "USGS": {
-    "attempt": "2026-12-21T21:16:18.088289+00:00",
-    "success": "2026-12-21T21:16:18.088289+00:00",
-    "day": "2026-12-21",
-    "count": 41,
+    "attempt": "2026-12-22T02:43:50.063124+00:00",
+    "success": "2026-12-22T02:43:50.063124+00:00",
+    "day": "2026-12-22",
+    "count": 39,
     "error": null,
-    "latest": "2026-12-21T20:56:39+00:00",
+    "latest": "2026-12-22T02:04:29.260000+00:00",
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
   },
   "INPE_PREV": {
-    "attempt": "2026-12-21T12:34:51.471800+00:00",
-    "success": "2026-12-21T12:34:51.471800+00:00",
-    "day": "2026-12-20",
-    "count": 5268,
+    "attempt": "2026-12-22T02:43:50.063124+00:00",
+    "success": "2026-12-22T02:43:50.063124+00:00",
+    "day": "2026-12-21",
+    "count": 5872,
     "error": null,
-    "latest": "2026-12-20T23:50:00+00:00",
-    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261220.csv"
+    "latest": "2026-12-21T22:40:00+00:00",
+    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261221.csv"
   },
   "files": {
     "INPE": {
       "2026-12-20": 5268,
-      "2026-12-21": 5437
+      "2026-12-21": 5872,
+      "2026-12-22": 222
     },
     "USGS": {
       "2026-12-20": 19,
-      "2026-12-21": 40
+      "2026-12-21": 43,
+      "2026-12-22": 4
     }
   }
 }
