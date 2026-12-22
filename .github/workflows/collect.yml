@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/collect.yml'
       - 'backend/archive.py'
+      - 'backend/brasil.py'
       - 'backend/feeds.py'
       - 'backend/inpe.py'
 concurrency:
@@ -40,12 +41,17 @@ jobs:
         id: batch
         continue-on-error: true
         run: python -m backend.archive "$RUNNER_TEMP/archive"
+      - name: Ler estações, rios e boias do Brasil
+        id: brasil
+        continue-on-error: true
+        run: python -m backend.brasil "$RUNNER_TEMP/archive"
       - name: Publicar fontes disponíveis sem sobrescrever histórico
         run: |
           set -eu
           cd "$RUNNER_TEMP/archive"
           test -s status.json
           git add -- status.json
+          if test -s brasil.json; then git add -- brasil.json; fi
           for src in inpe usgs; do
             if test -d "$src"; then git add -- "$src"/*.jsonl; fi
           done
@@ -54,6 +60,6 @@ jobs:
             git push origin HEAD:refs/heads/dados-ambientais
           fi
       - name: Sinalizar fonte incompleta
-        if: steps.batch.outcome == 'failure'
+        if: steps.batch.outcome == 'failure' || steps.brasil.outcome == 'failure'
         run: exit 1
 
