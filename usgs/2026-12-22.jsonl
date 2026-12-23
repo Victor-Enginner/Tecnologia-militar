@@ -5,10 +5,12 @@
 {"id":"aka2026zgwbbz","source":"USGS","place":"165 km SE of Perryville, Alaska","reading":"3","utc":"2026-12-22T15:08:05.723000+00:00","lon":-157.387,"lat":54.807}
 {"id":"aka2026zhiamk","source":"USGS","place":"11 km W of Houston, Alaska","reading":"3.2","utc":"2026-12-22T21:07:11.791000+00:00","lon":-150.029,"lat":61.627}
 {"id":"av94560753","source":"USGS","place":"156 km W of Adak, Alaska","reading":"2.49","utc":"2026-12-22T01:23:27.350000+00:00","lon":-178.892333333333,"lat":51.7783333333333}
+{"id":"av94561343","source":"USGS","place":"39 km W of Nikolski, Alaska","reading":"2.65","utc":"2026-12-22T08:43:49.400000+00:00","lon":-169.446333333333,"lat":52.9151666666667}
 {"id":"ci41593248","source":"USGS","place":"3 km SE of Ontario, CA","reading":"2.96","utc":"2026-12-22T09:36:23.360000+00:00","lon":-117.59783,"lat":34.03483}
 {"id":"hv75087882","source":"USGS","place":"14 km E of Naalehu, Hawaii","reading":"2.49","utc":"2026-12-22T02:04:29.260000+00:00","lon":-155.443161010742,"lat":19.0750007629395}
 {"id":"nc75482006","source":"USGS","place":"28 km WNW of Ferndale, CA","reading":"3.35","utc":"2026-12-22T12:58:27.010000+00:00","lon":-124.558334350586,"lat":40.6935005187988}
 {"id":"nc75482091","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.65","utc":"2026-12-22T19:56:35.810000+00:00","lon":-121.949333190918,"lat":37.7958335876465}
+{"id":"nc75482216","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"3.74","utc":"2026-12-22T23:23:33.440000+00:00","lon":-121.953330993652,"lat":37.7931671142578}
 {"id":"us7000u7tf","source":"USGS","place":"176 km SE of Vilyuchinsk, Russia","reading":"4.9","utc":"2026-12-22T01:16:19.029000+00:00","lon":160.2466,"lat":51.8132}
 {"id":"us7000u7ti","source":"USGS","place":"57 km S of Whites City, New Mexico","reading":"2.5","utc":"2026-12-22T01:41:36.556000+00:00","lon":-104.3774,"lat":31.6534}
 {"id":"us7000u7tr","source":"USGS","place":"53 km WSW of Carahue, Chile","reading":"4.5","utc":"2026-12-22T02:20:41.181000+00:00","lon":-73.7341,"lat":-38.8972}
