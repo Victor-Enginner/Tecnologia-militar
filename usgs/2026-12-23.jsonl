@@ -1,2 +1,12 @@
 {"id":"aka2026zhpvpw","source":"USGS","place":"90 km NNW of Aleneva, Alaska","reading":"2.7","utc":"2026-12-23T01:01:26.942000+00:00","lon":-153.659,"lat":58.776}
+{"id":"aka2026zhwxgg","source":"USGS","place":"49 km SSE of Glacier View, Alaska","reading":"2.5","utc":"2026-12-23T04:33:19.589000+00:00","lon":-147.409,"lat":61.381}
+{"id":"aka2026zhyvtu","source":"USGS","place":"29 km SSE of Denali National Park, Alaska","reading":"2.7","utc":"2026-12-23T05:31:30.730000+00:00","lon":-151.525,"lat":63.291}
+{"id":"aka2026zhzerx","source":"USGS","place":"44 km WSW of Cantwell, Alaska","reading":"2.6","utc":"2026-12-23T05:42:25.886000+00:00","lon":-149.779,"lat":63.241}
+{"id":"aka2026ziesxi","source":"USGS","place":"48 km WNW of Nanwalek, Alaska","reading":"2.5","utc":"2026-12-23T08:28:05.899000+00:00","lon":-152.748,"lat":59.446}
 {"id":"nc75482491","source":"USGS","place":"16 km NW of Pinnacles, CA","reading":"2.67","utc":"2026-12-23T01:49:18.050000+00:00","lon":-121.275497436523,"lat":36.6295013427734}
+{"id":"nc75482696","source":"USGS","place":"17 km W of Bridgeport, CA","reading":"2.65","utc":"2026-12-23T06:42:34.220000+00:00","lon":-119.423500061035,"lat":38.2509994506836}
+{"id":"nc75482731","source":"USGS","place":"3 km ENE of San Ramon, CA","reading":"3.08","utc":"2026-12-23T08:41:53.840000+00:00","lon":-121.952667236328,"lat":37.7924995422363}
+{"id":"us7000u7zv","source":"USGS","place":"62 km NW of Abra Pampa, Argentina","reading":"4.7","utc":"2026-12-23T00:05:05.160000+00:00","lon":-66.1691,"lat":-22.3661}
+{"id":"us7000u804","source":"USGS","place":"7 km SE of El Cacao, Panama","reading":"4.7","utc":"2026-12-23T00:45:13.918000+00:00","lon":-80.3572,"lat":7.406}
+{"id":"us7000u80r","source":"USGS","place":"Bonin Islands, Japan region","reading":"4.2","utc":"2026-12-23T03:07:58.243000+00:00","lon":139.7224,"lat":27.8918}
+{"id":"us7000u81e","source":"USGS","place":"south of the Fiji Islands","reading":"4.9","utc":"2026-12-23T07:10:52.179000+00:00","lon":179.9064,"lat":-23.7772}
