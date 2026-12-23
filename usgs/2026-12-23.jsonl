@@ -3,10 +3,24 @@
 {"id":"aka2026zhyvtu","source":"USGS","place":"29 km SSE of Denali National Park, Alaska","reading":"2.7","utc":"2026-12-23T05:31:30.730000+00:00","lon":-151.525,"lat":63.291}
 {"id":"aka2026zhzerx","source":"USGS","place":"44 km WSW of Cantwell, Alaska","reading":"2.6","utc":"2026-12-23T05:42:25.886000+00:00","lon":-149.779,"lat":63.241}
 {"id":"aka2026ziesxi","source":"USGS","place":"48 km WNW of Nanwalek, Alaska","reading":"2.5","utc":"2026-12-23T08:28:05.899000+00:00","lon":-152.748,"lat":59.446}
+{"id":"aka2026zikkmn","source":"USGS","place":"15 km S of Point Possession, Alaska","reading":"2.7","utc":"2026-12-23T11:18:41.410000+00:00","lon":-150.637,"lat":60.788}
+{"id":"aka2026zimagz","source":"USGS","place":"19 km ESE of Glacier View, Alaska","reading":"2.7","utc":"2026-12-23T12:06:33.860000+00:00","lon":-147.31,"lat":61.746}
+{"id":"aka2026zimizu","source":"USGS","place":"69 km WSW of Akhiok, Alaska","reading":"2.5","utc":"2026-12-23T12:16:35.875000+00:00","lon":-155.203,"lat":56.672}
+{"id":"aka2026zinzdg","source":"USGS","place":"48 km NNE of Chase, Alaska","reading":"2.5","utc":"2026-12-23T13:06:22.388000+00:00","lon":-149.629,"lat":62.823}
+{"id":"aka2026zipglz","source":"USGS","place":"60 km N of Petersville, Alaska","reading":"2.9","utc":"2026-12-23T13:43:38.566000+00:00","lon":-150.549,"lat":63.029}
+{"id":"hv75088367","source":"USGS","place":"9 km E of Pāhala, Hawaii","reading":"2.47","utc":"2026-12-23T10:21:37.690000+00:00","lon":-155.384994506836,"lat":19.200834274292}
 {"id":"nc75482491","source":"USGS","place":"16 km NW of Pinnacles, CA","reading":"2.67","utc":"2026-12-23T01:49:18.050000+00:00","lon":-121.275497436523,"lat":36.6295013427734}
 {"id":"nc75482696","source":"USGS","place":"17 km W of Bridgeport, CA","reading":"2.65","utc":"2026-12-23T06:42:34.220000+00:00","lon":-119.423500061035,"lat":38.2509994506836}
 {"id":"nc75482731","source":"USGS","place":"3 km ENE of San Ramon, CA","reading":"3.08","utc":"2026-12-23T08:41:53.840000+00:00","lon":-121.952667236328,"lat":37.7924995422363}
+{"id":"nc75482781","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"3.37","utc":"2026-12-23T10:02:57.590000+00:00","lon":-121.951667785645,"lat":37.7970008850098}
 {"id":"us7000u7zv","source":"USGS","place":"62 km NW of Abra Pampa, Argentina","reading":"4.7","utc":"2026-12-23T00:05:05.160000+00:00","lon":-66.1691,"lat":-22.3661}
 {"id":"us7000u804","source":"USGS","place":"7 km SE of El Cacao, Panama","reading":"4.7","utc":"2026-12-23T00:45:13.918000+00:00","lon":-80.3572,"lat":7.406}
 {"id":"us7000u80r","source":"USGS","place":"Bonin Islands, Japan region","reading":"4.2","utc":"2026-12-23T03:07:58.243000+00:00","lon":139.7224,"lat":27.8918}
 {"id":"us7000u81e","source":"USGS","place":"south of the Fiji Islands","reading":"4.9","utc":"2026-12-23T07:10:52.179000+00:00","lon":179.9064,"lat":-23.7772}
+{"id":"us7000u820","source":"USGS","place":"99 km E of La Tirana, Chile","reading":"4.6","utc":"2026-12-23T09:11:12.351000+00:00","lon":-68.7062,"lat":-20.3034}
+{"id":"us7000u821","source":"USGS","place":"262 km ENE of Lospalos, Timor Leste","reading":"4.3","utc":"2026-12-23T09:26:30.481000+00:00","lon":129.0201,"lat":-7.2727}
+{"id":"us7000u82k","source":"USGS","place":"33 km NE of Okhotsk, Russia","reading":"4.5","utc":"2026-12-23T12:02:52.275000+00:00","lon":143.6868,"lat":59.5424}
+{"id":"us7000u82u","source":"USGS","place":"north of Svalbard","reading":"5","utc":"2026-12-23T13:06:54.991000+00:00","lon":29.3635,"lat":86.0119}
+{"id":"us7000u82x","source":"USGS","place":"south of the Fiji Islands","reading":"4.5","utc":"2026-12-23T13:13:45.094000+00:00","lon":178.5877,"lat":-26.1277}
+{"id":"us7000u830","source":"USGS","place":"Revilla Gigedo Islands region","reading":"4.3","utc":"2026-12-23T13:36:43.256000+00:00","lon":-109.1358,"lat":19.567}
+{"id":"us7000u837","source":"USGS","place":"Southwest Indian Ridge","reading":"5","utc":"2026-12-23T14:38:22.906000+00:00","lon":58.4561,"lat":-31.2604}
