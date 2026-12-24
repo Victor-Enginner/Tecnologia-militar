@@ -1,5 +1,19 @@
 {"id":"aka2026zjlxpx","source":"USGS","place":"134 km SSE of Perryville, Alaska","reading":"2.8","utc":"2026-12-24T01:03:04.350000+00:00","lon":-157.969,"lat":54.9}
 {"id":"aka2026zjmnyb","source":"USGS","place":"135 km SSE of Perryville, Alaska","reading":"2.6","utc":"2026-12-24T01:21:55.322000+00:00","lon":-158.094,"lat":54.852}
+{"id":"aka2026zjqezh","source":"USGS","place":"68 km ENE of Chignik, Alaska","reading":"3.2","utc":"2026-12-24T03:11:31.619000+00:00","lon":-157.33,"lat":56.452}
+{"id":"aka2026zjwxlz","source":"USGS","place":"271 km SE of Chignik, Alaska","reading":"3.2","utc":"2026-12-24T06:32:31.697000+00:00","lon":-155.354,"lat":54.574}
+{"id":"aka2026zjycbx","source":"USGS","place":"44 km NNW of Juneau, Alaska","reading":"3.9","utc":"2026-12-24T07:08:04.110000+00:00","lon":-134.621,"lat":58.689}
+{"id":"aka2026zjykue","source":"USGS","place":"19 km N of Fishhook, Alaska","reading":"2.5","utc":"2026-12-24T07:18:07.948000+00:00","lon":-149.166,"lat":61.915}
 {"id":"nc75483181","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.68","utc":"2026-12-24T00:29:31.880000+00:00","lon":-121.957832336426,"lat":37.7961654663086}
 {"id":"nc75483186","source":"USGS","place":"11 km S of South Lake Tahoe, CA","reading":"2.86","utc":"2026-12-24T00:35:54.960000+00:00","lon":-120.004165649414,"lat":38.8296661376953}
 {"id":"nc75483196","source":"USGS","place":"9 km SSW of Muir Beach, CA","reading":"2.57","utc":"2026-12-24T00:59:07.670000+00:00","lon":-122.635498046875,"lat":37.7985000610352}
+{"id":"nn00928521","source":"USGS","place":"18 km SE of Silver Springs, Nevada","reading":"3.17","utc":"2026-12-24T02:16:49.814000+00:00","lon":-119.0737,"lat":39.3}
+{"id":"us7000u88x","source":"USGS","place":"9 km S of Greenfield, Ohio","reading":"3","utc":"2026-12-24T01:53:34.740000+00:00","lon":-83.3773,"lat":39.2647}
+{"id":"us7000u88z","source":"USGS","place":"9 km WNW of Ōzu, Japan","reading":"4.5","utc":"2026-12-24T01:55:45.185000+00:00","lon":132.461,"lat":33.5463}
+{"id":"us7000u890","source":"USGS","place":"254 km SSE of Amahai, Indonesia","reading":"4.6","utc":"2026-12-24T02:04:11.887000+00:00","lon":129.7653,"lat":-5.4834}
+{"id":"us7000u899","source":"USGS","place":"1 km S of Cumbre de Barranca Honda, Mexico","reading":"4.2","utc":"2026-12-24T03:02:07.579000+00:00","lon":-98.3367,"lat":16.7213}
+{"id":"us7000u89d","source":"USGS","place":"western Xizang","reading":"4.2","utc":"2026-12-24T03:29:11.270000+00:00","lon":86.715,"lat":34.418}
+{"id":"us7000u89g","source":"USGS","place":"88 km SE of Shinmachi, Japan","reading":"5.1","utc":"2026-12-24T04:06:29.632000+00:00","lon":141.0788,"lat":34.6553}
+{"id":"us7000u89s","source":"USGS","place":"15 km NNE of Netrakona, Bangladesh","reading":"4.8","utc":"2026-12-24T05:23:15.754000+00:00","lon":90.7791,"lat":25.0111}
+{"id":"us7000u89z","source":"USGS","place":"Pacific-Antarctic Ridge","reading":"5.4","utc":"2026-12-24T05:55:15.373000+00:00","lon":-141.7883,"lat":-56.6385}
+{"id":"us7000u8a6","source":"USGS","place":"13 km SSW of Santiago Tepextla, Mexico","reading":"4.7","utc":"2026-12-24T07:03:57.071000+00:00","lon":-98.5026,"lat":16.228}
