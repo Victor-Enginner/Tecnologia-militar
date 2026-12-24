@@ -7,11 +7,15 @@
 {"id":"aka2026zkagwh","source":"USGS","place":"59 km E of Egegik, Alaska","reading":"2.6","utc":"2026-12-24T08:13:35.473000+00:00","lon":-156.381,"lat":58.129}
 {"id":"aka2026zkbnmy","source":"USGS","place":"44 km WSW of Cantwell, Alaska","reading":"2.6","utc":"2026-12-24T08:51:35.971000+00:00","lon":-149.792,"lat":63.264}
 {"id":"aka2026zkmzcl","source":"USGS","place":"29 km N of Chickaloon, Alaska","reading":"2.6","utc":"2026-12-24T14:35:14.716000+00:00","lon":-148.428,"lat":62.063}
-{"id":"ci41379807","source":"USGS","place":"20 km SSW of San Pedro, CA","reading":"2.77","utc":"2026-12-24T12:48:29.880000+00:00","lon":-118.35667,"lat":33.563}
+{"id":"aka2026zkpulk","source":"USGS","place":"110 km SSW of Clarks Point, Alaska","reading":"2.6","utc":"2026-12-24T15:58:52.270000+00:00","lon":-159.428,"lat":57.957}
+{"id":"aka2026zkrpnc","source":"USGS","place":"63 km W of Ninilchik, Alaska","reading":"2.5","utc":"2026-12-24T16:53:18.188000+00:00","lon":-152.786,"lat":60.166}
+{"id":"aka2026zkwmot","source":"USGS","place":"113 km ENE of Ouzinkie, Alaska","reading":"2.7","utc":"2026-12-24T19:19:40.014000+00:00","lon":-150.801,"lat":58.404}
+{"id":"ci41379807","source":"USGS","place":"20 km SSW of San Pedro, CA","reading":"3.1","utc":"2026-12-24T12:48:29.850000+00:00","lon":-118.34767,"lat":33.56183}
 {"id":"nc75483181","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.68","utc":"2026-12-24T00:29:31.880000+00:00","lon":-121.957832336426,"lat":37.7961654663086}
 {"id":"nc75483186","source":"USGS","place":"11 km S of South Lake Tahoe, CA","reading":"2.86","utc":"2026-12-24T00:35:54.960000+00:00","lon":-120.004165649414,"lat":38.8296661376953}
 {"id":"nc75483196","source":"USGS","place":"9 km SSW of Muir Beach, CA","reading":"2.57","utc":"2026-12-24T00:59:07.670000+00:00","lon":-122.635498046875,"lat":37.7985000610352}
 {"id":"nn00928521","source":"USGS","place":"18 km SE of Silver Springs, Nevada","reading":"3.17","utc":"2026-12-24T02:16:49.814000+00:00","lon":-119.0737,"lat":39.3}
+{"id":"pr71542078","source":"USGS","place":"6 km SSW of Indios, Puerto Rico","reading":"2.85","utc":"2026-12-24T15:24:50+00:00","lon":-66.842,"lat":17.9368333333333}
 {"id":"us7000u88x","source":"USGS","place":"9 km S of Greenfield, Ohio","reading":"3","utc":"2026-12-24T01:53:34.740000+00:00","lon":-83.3773,"lat":39.2647}
 {"id":"us7000u88z","source":"USGS","place":"9 km WNW of Ōzu, Japan","reading":"4.5","utc":"2026-12-24T01:55:45.185000+00:00","lon":132.461,"lat":33.5463}
 {"id":"us7000u890","source":"USGS","place":"254 km SSE of Amahai, Indonesia","reading":"4.6","utc":"2026-12-24T02:04:11.887000+00:00","lon":129.7653,"lat":-5.4834}
@@ -25,5 +29,12 @@
 {"id":"us7000u8ac","source":"USGS","place":"83 km ENE of Puerto Ocopa, Peru","reading":"4.5","utc":"2026-12-24T07:40:46.161000+00:00","lon":-73.6635,"lat":-10.7401}
 {"id":"us7000u8ad","source":"USGS","place":"13 km S of Cuya, Chile","reading":"4.1","utc":"2026-12-24T07:55:11.495000+00:00","lon":-70.1776,"lat":-19.283}
 {"id":"us7000u8b6","source":"USGS","place":"south of the Fiji Islands","reading":"5","utc":"2026-12-24T12:47:37.365000+00:00","lon":179.2782,"lat":-25.8638}
+{"id":"us7000u8bf","source":"USGS","place":"108 km ENE of Nabire, Indonesia","reading":"4.4","utc":"2026-12-24T13:44:51.920000+00:00","lon":136.3705,"lat":-2.9078}
 {"id":"us7000u8bi","source":"USGS","place":"78 km WSW of Tuapejat, Indonesia","reading":"5.2","utc":"2026-12-24T14:22:39.831000+00:00","lon":98.8987,"lat":-2.1893}
 {"id":"us7000u8bk","source":"USGS","place":"76 km SSE of Pondaguitan, Philippines","reading":"5.3","utc":"2026-12-24T14:37:12.397000+00:00","lon":126.344,"lat":5.6923}
+{"id":"us7000u8bl","source":"USGS","place":"17 km ENE of San Clemente, Chile","reading":"4.5","utc":"2026-12-24T14:41:51.035000+00:00","lon":-71.3057,"lat":-35.4832}
+{"id":"us7000u8bu","source":"USGS","place":"western Indian-Antarctic Ridge","reading":"4.5","utc":"2026-12-24T15:25:17.666000+00:00","lon":125.5391,"lat":-49.758}
+{"id":"us7000u8c3","source":"USGS","place":"17 km NNE of Dharamsala, India","reading":"5","utc":"2026-12-24T16:23:53.844000+00:00","lon":76.39,"lat":32.3667}
+{"id":"us7000u8cb","source":"USGS","place":"130 km S of Kokopo, Papua New Guinea","reading":"5.1","utc":"2026-12-24T16:59:57.192000+00:00","lon":152.1982,"lat":-5.5214}
+{"id":"us7000u8cg","source":"USGS","place":"Southwest Indian Ridge","reading":"5","utc":"2026-12-24T17:35:11.036000+00:00","lon":58.4175,"lat":-31.2808}
+{"id":"us7000u8ck","source":"USGS","place":"Owen Fracture Zone region","reading":"4.4","utc":"2026-12-24T18:41:02.641000+00:00","lon":56.6363,"lat":14.2139}
