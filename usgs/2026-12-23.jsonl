@@ -10,18 +10,22 @@
 {"id":"aka2026zimagz","source":"USGS","place":"19 km ESE of Glacier View, Alaska","reading":"2.7","utc":"2026-12-23T12:06:33.860000+00:00","lon":-147.31,"lat":61.746}
 {"id":"aka2026zimcsc","source":"USGS","place":"273 km WSW of Adak, Alaska","reading":"3.4","utc":"2026-12-23T12:09:46.764000+00:00","lon":179.503,"lat":51.374}
 {"id":"aka2026zimizu","source":"USGS","place":"69 km WSW of Akhiok, Alaska","reading":"2.5","utc":"2026-12-23T12:16:35.875000+00:00","lon":-155.203,"lat":56.672}
+{"id":"aka2026zinwji","source":"USGS","place":"254 km ESE of Attu Station, Alaska","reading":"4.3","utc":"2026-12-23T13:01:43.370000+00:00","lon":176.452,"lat":51.732}
 {"id":"aka2026zinzdg","source":"USGS","place":"48 km NNE of Chase, Alaska","reading":"2.5","utc":"2026-12-23T13:06:22.388000+00:00","lon":-149.629,"lat":62.823}
 {"id":"aka2026zipglz","source":"USGS","place":"60 km N of Petersville, Alaska","reading":"2.9","utc":"2026-12-23T13:43:38.566000+00:00","lon":-150.549,"lat":63.029}
+{"id":"aka2026ziwihb","source":"USGS","place":"87 km SE of King Cove, Alaska","reading":"2.9","utc":"2026-12-23T17:18:13.269000+00:00","lon":-161.204,"lat":54.607}
 {"id":"aka2026ziwzbp","source":"USGS","place":"76 km S of Perryville, Alaska","reading":"2.5","utc":"2026-12-23T17:35:00.148000+00:00","lon":-159.092,"lat":55.224}
+{"id":"aka2026zjaoym","source":"USGS","place":"147 km ESE of Nikolski, Alaska","reading":"3","utc":"2026-12-23T19:23:20.706000+00:00","lon":-166.778,"lat":52.546}
 {"id":"aka2026zjdoxo","source":"USGS","place":"9 km SSE of Susitna North, Alaska","reading":"2.7","utc":"2026-12-23T20:53:11.834000+00:00","lon":-149.812,"lat":62.082}
-{"id":"ci41379495","source":"USGS","place":"1 km WSW of Brawley, CA","reading":"2.45","utc":"2026-12-23T18:17:35.300000+00:00","lon":-115.53567,"lat":32.977}
-{"id":"ci41379551","source":"USGS","place":"1 km SSW of Brawley, CA","reading":"2.6","utc":"2026-12-23T20:23:07.870000+00:00","lon":-115.53483,"lat":32.97267}
+{"id":"ci41379495","source":"USGS","place":"1 km WSW of Brawley, CA","reading":"2.48","utc":"2026-12-23T18:17:35.210000+00:00","lon":-115.5395,"lat":32.97533}
+{"id":"ci41379551","source":"USGS","place":"1 km SW of Brawley, CA","reading":"2.7","utc":"2026-12-23T20:23:07.740000+00:00","lon":-115.538,"lat":32.97383}
 {"id":"hv75088367","source":"USGS","place":"9 km E of Pāhala, Hawaii","reading":"2.47","utc":"2026-12-23T10:21:37.690000+00:00","lon":-155.384994506836,"lat":19.200834274292}
 {"id":"hv75088497","source":"USGS","place":"3 km SW of Pāhala, Hawaii","reading":"2.72","utc":"2026-12-23T17:41:33.970000+00:00","lon":-155.500671386719,"lat":19.1768341064453}
 {"id":"nc75482491","source":"USGS","place":"16 km NW of Pinnacles, CA","reading":"2.67","utc":"2026-12-23T01:49:18.050000+00:00","lon":-121.275497436523,"lat":36.6295013427734}
 {"id":"nc75482696","source":"USGS","place":"17 km W of Bridgeport, CA","reading":"2.65","utc":"2026-12-23T06:42:34.220000+00:00","lon":-119.423500061035,"lat":38.2509994506836}
 {"id":"nc75482731","source":"USGS","place":"3 km ENE of San Ramon, CA","reading":"3.08","utc":"2026-12-23T08:41:53.840000+00:00","lon":-121.952667236328,"lat":37.7924995422363}
 {"id":"nc75482781","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"3.34","utc":"2026-12-23T10:02:57.590000+00:00","lon":-121.951667785645,"lat":37.7970008850098}
+{"id":"pr71542073","source":"USGS","place":"66 km SE of Punta Cana, Dominican Republic","reading":"3.34","utc":"2026-12-23T22:48:09.840000+00:00","lon":-67.939,"lat":18.1803333333333}
 {"id":"us7000u7zv","source":"USGS","place":"62 km NW of Abra Pampa, Argentina","reading":"4.7","utc":"2026-12-23T00:05:05.160000+00:00","lon":-66.1691,"lat":-22.3661}
 {"id":"us7000u804","source":"USGS","place":"7 km SE of El Cacao, Panama","reading":"4.7","utc":"2026-12-23T00:45:13.918000+00:00","lon":-80.3572,"lat":7.406}
 {"id":"us7000u80r","source":"USGS","place":"Bonin Islands, Japan region","reading":"4.2","utc":"2026-12-23T03:07:58.243000+00:00","lon":139.7224,"lat":27.8918}
@@ -35,4 +39,9 @@
 {"id":"us7000u837","source":"USGS","place":"Southwest Indian Ridge","reading":"5","utc":"2026-12-23T14:38:22.906000+00:00","lon":58.4561,"lat":-31.2604}
 {"id":"us7000u83i","source":"USGS","place":"71 km SSE of Copiapó, Chile","reading":"4.9","utc":"2026-12-23T15:57:04.809000+00:00","lon":-70.026,"lat":-27.9537}
 {"id":"us7000u83r","source":"USGS","place":"South Sandwich Islands region","reading":"5.3","utc":"2026-12-23T16:21:55.041000+00:00","lon":-25.2217,"lat":-57.7781}
+{"id":"us7000u85e","source":"USGS","place":"32 km N of Kerben, Kyrgyzstan","reading":"4.4","utc":"2026-12-23T19:45:54.433000+00:00","lon":71.7139,"lat":41.7849}
 {"id":"us7000u85u","source":"USGS","place":"124 km S of Kokopo, Papua New Guinea","reading":"5.1","utc":"2026-12-23T20:12:15.246000+00:00","lon":152.2608,"lat":-5.4651}
+{"id":"us7000u863","source":"USGS","place":"38 km NNW of Padangsidempuan, Indonesia","reading":"4.4","utc":"2026-12-23T17:13:14.769000+00:00","lon":99.1433,"lat":1.6982}
+{"id":"us7000u86p","source":"USGS","place":"97 km S of Adak, Alaska","reading":"4.3","utc":"2026-12-23T20:58:29.784000+00:00","lon":-176.3815,"lat":51.0111}
+{"id":"us7000u87a","source":"USGS","place":"Kermadec Islands, New Zealand","reading":"4.8","utc":"2026-12-23T21:58:43.146000+00:00","lon":-178.4209,"lat":-30.1154}
+{"id":"us7000u87h","source":"USGS","place":"27 km NNW of Port-Olry, Vanuatu","reading":"5","utc":"2026-12-23T22:20:51.743000+00:00","lon":166.9776,"lat":-14.8093}
