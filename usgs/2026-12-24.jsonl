@@ -4,6 +4,10 @@
 {"id":"aka2026zjwxlz","source":"USGS","place":"271 km SE of Chignik, Alaska","reading":"3.2","utc":"2026-12-24T06:32:31.697000+00:00","lon":-155.354,"lat":54.574}
 {"id":"aka2026zjycbx","source":"USGS","place":"44 km NNW of Juneau, Alaska","reading":"3.9","utc":"2026-12-24T07:08:04.110000+00:00","lon":-134.621,"lat":58.689}
 {"id":"aka2026zjykue","source":"USGS","place":"19 km N of Fishhook, Alaska","reading":"2.5","utc":"2026-12-24T07:18:07.948000+00:00","lon":-149.166,"lat":61.915}
+{"id":"aka2026zkagwh","source":"USGS","place":"59 km E of Egegik, Alaska","reading":"2.6","utc":"2026-12-24T08:13:35.473000+00:00","lon":-156.381,"lat":58.129}
+{"id":"aka2026zkbnmy","source":"USGS","place":"44 km WSW of Cantwell, Alaska","reading":"2.6","utc":"2026-12-24T08:51:35.971000+00:00","lon":-149.792,"lat":63.264}
+{"id":"aka2026zkmzcl","source":"USGS","place":"29 km N of Chickaloon, Alaska","reading":"2.6","utc":"2026-12-24T14:35:14.716000+00:00","lon":-148.428,"lat":62.063}
+{"id":"ci41379807","source":"USGS","place":"20 km SSW of San Pedro, CA","reading":"2.77","utc":"2026-12-24T12:48:29.880000+00:00","lon":-118.35667,"lat":33.563}
 {"id":"nc75483181","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.68","utc":"2026-12-24T00:29:31.880000+00:00","lon":-121.957832336426,"lat":37.7961654663086}
 {"id":"nc75483186","source":"USGS","place":"11 km S of South Lake Tahoe, CA","reading":"2.86","utc":"2026-12-24T00:35:54.960000+00:00","lon":-120.004165649414,"lat":38.8296661376953}
 {"id":"nc75483196","source":"USGS","place":"9 km SSW of Muir Beach, CA","reading":"2.57","utc":"2026-12-24T00:59:07.670000+00:00","lon":-122.635498046875,"lat":37.7985000610352}
@@ -16,4 +20,10 @@
 {"id":"us7000u89g","source":"USGS","place":"88 km SE of Shinmachi, Japan","reading":"5.1","utc":"2026-12-24T04:06:29.632000+00:00","lon":141.0788,"lat":34.6553}
 {"id":"us7000u89s","source":"USGS","place":"15 km NNE of Netrakona, Bangladesh","reading":"4.8","utc":"2026-12-24T05:23:15.754000+00:00","lon":90.7791,"lat":25.0111}
 {"id":"us7000u89z","source":"USGS","place":"Pacific-Antarctic Ridge","reading":"5.4","utc":"2026-12-24T05:55:15.373000+00:00","lon":-141.7883,"lat":-56.6385}
+{"id":"us7000u8a2","source":"USGS","place":"279 km SSW of Akhiok, Alaska","reading":"3.3","utc":"2026-12-24T06:32:31.471000+00:00","lon":-155.2388,"lat":54.5051}
 {"id":"us7000u8a6","source":"USGS","place":"13 km SSW of Santiago Tepextla, Mexico","reading":"4.7","utc":"2026-12-24T07:03:57.071000+00:00","lon":-98.5026,"lat":16.228}
+{"id":"us7000u8ac","source":"USGS","place":"83 km ENE of Puerto Ocopa, Peru","reading":"4.5","utc":"2026-12-24T07:40:46.161000+00:00","lon":-73.6635,"lat":-10.7401}
+{"id":"us7000u8ad","source":"USGS","place":"13 km S of Cuya, Chile","reading":"4.1","utc":"2026-12-24T07:55:11.495000+00:00","lon":-70.1776,"lat":-19.283}
+{"id":"us7000u8b6","source":"USGS","place":"south of the Fiji Islands","reading":"5","utc":"2026-12-24T12:47:37.365000+00:00","lon":179.2782,"lat":-25.8638}
+{"id":"us7000u8bi","source":"USGS","place":"78 km WSW of Tuapejat, Indonesia","reading":"5.2","utc":"2026-12-24T14:22:39.831000+00:00","lon":98.8987,"lat":-2.1893}
+{"id":"us7000u8bk","source":"USGS","place":"76 km SSE of Pondaguitan, Philippines","reading":"5.3","utc":"2026-12-24T14:37:12.397000+00:00","lon":126.344,"lat":5.6923}
