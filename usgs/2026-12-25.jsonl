@@ -3,16 +3,34 @@
 {"id":"aka2026zlwqil","source":"USGS","place":"71 km SSE of Atka, Alaska","reading":"3.4","utc":"2026-12-25T08:24:00.158000+00:00","lon":-173.739,"lat":51.617}
 {"id":"aka2026zlxfyq","source":"USGS","place":"85 km SSE of Sand Point, Alaska","reading":"3.2","utc":"2026-12-25T08:41:53.185000+00:00","lon":-160.224,"lat":54.586}
 {"id":"aka2026zmioau","source":"USGS","place":"77 km E of Chiniak, Alaska","reading":"2.7","utc":"2026-12-25T14:21:04.987000+00:00","lon":-150.989,"lat":57.634}
+{"id":"aka2026zmkple","source":"USGS","place":"112 km E of Chignik, Alaska","reading":"2.6","utc":"2026-12-25T15:22:38.472000+00:00","lon":-156.582,"lat":56.292}
+{"id":"aka2026zmlkgb","source":"USGS","place":"37 km E of Yakutat, Alaska","reading":"4","utc":"2026-12-25T15:46:36.805000+00:00","lon":-139.073,"lat":59.526}
+{"id":"aka2026zmltiz","source":"USGS","place":"40 km E of Yakutat, Alaska","reading":"3.7","utc":"2026-12-25T15:57:04.909000+00:00","lon":-139.01,"lat":59.576}
+{"id":"aka2026zmmtgr","source":"USGS","place":"42 km E of Yakutat, Alaska","reading":"2.7","utc":"2026-12-25T16:26:57.567000+00:00","lon":-138.97,"lat":59.56}
+{"id":"aka2026zmnpwe","source":"USGS","place":"47 km E of Yakutat, Alaska","reading":"2.7","utc":"2026-12-25T16:53:01.333000+00:00","lon":-138.901,"lat":59.621}
+{"id":"aka2026zmnweh","source":"USGS","place":"5 km NW of Knik-Fairview, Alaska","reading":"2.7","utc":"2026-12-25T17:00:22.378000+00:00","lon":-149.667,"lat":61.549}
+{"id":"aka2026zmogqn","source":"USGS","place":"15 km WNW of Nikiski, Alaska","reading":"2.6","utc":"2026-12-25T17:13:30.306000+00:00","lon":-151.545,"lat":60.751}
+{"id":"aka2026zmsvtl","source":"USGS","place":"60 km E of Cantwell, Alaska","reading":"2.7","utc":"2026-12-25T19:29:48.651000+00:00","lon":-147.755,"lat":63.462}
+{"id":"attqlyja","source":"USGS","place":"35 km E of Yakutat, Alaska","reading":"4.1","utc":"2026-12-25T15:47:34+00:00","lon":-139.1,"lat":59.6}
+{"id":"hv75089337","source":"USGS","place":"13 km S of Fern Forest, Hawaii","reading":"3","utc":"2026-12-25T16:25:41.870000+00:00","lon":-155.122665405273,"lat":19.3443336486816}
+{"id":"hv75089382","source":"USGS","place":"9 km ENE of Honaunau-Napoopoo, Hawaii","reading":"2.52","utc":"2026-12-25T19:59:57.530000+00:00","lon":-155.780670166016,"lat":19.4818325042725}
 {"id":"nc75483806","source":"USGS","place":"21 km SE of Pinnacles, CA","reading":"3.59","utc":"2026-12-25T03:54:25.430000+00:00","lon":-120.960998535156,"lat":36.4063339233398}
 {"id":"nc75483821","source":"USGS","place":"33 km WSW of Ferndale, CA","reading":"2.67","utc":"2026-12-25T04:33:15.640000+00:00","lon":-124.650665283203,"lat":40.5110015869141}
+{"id":"nc75484056","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.91","utc":"2026-12-25T16:53:39.800000+00:00","lon":-121.950164794922,"lat":37.7961654663086}
+{"id":"nc75484086","source":"USGS","place":"5 km SW of Alamo, CA","reading":"3.46","utc":"2026-12-25T16:22:26.040000+00:00","lon":-122.070335388184,"lat":37.8165016174316}
+{"id":"pr2026359000","source":"USGS","place":"168 km NNW of The Valley, Anguilla","reading":"3.96","utc":"2026-12-25T18:16:33.730000+00:00","lon":-63.6555,"lat":19.6326}
 {"id":"pr71542103","source":"USGS","place":"48 km N of Isabela, Puerto Rico","reading":"3","utc":"2026-12-25T01:45:45.570000+00:00","lon":-66.9886666666667,"lat":18.9416666666667}
 {"id":"pr71542118","source":"USGS","place":"5 km NNE of Villalba, Puerto Rico","reading":"2.67","utc":"2026-12-25T05:06:22.330000+00:00","lon":-66.4746666666667,"lat":18.1698333333333}
 {"id":"pr71542128","source":"USGS","place":"2 km SE of Maria Antonia, Puerto Rico","reading":"3.02","utc":"2026-12-25T05:18:07.260000+00:00","lon":-66.873,"lat":17.9585}
 {"id":"pr71542143","source":"USGS","place":"6 km SSW of Indios, Puerto Rico","reading":"2.54","utc":"2026-12-25T05:39:21.580000+00:00","lon":-66.8391666666667,"lat":17.9428333333333}
 {"id":"pr71542148","source":"USGS","place":"4 km SW of Indios, Puerto Rico","reading":"2.59","utc":"2026-12-25T05:40:33.630000+00:00","lon":-66.8451666666667,"lat":17.9603333333333}
+{"id":"pr71542193","source":"USGS","place":"29 km N of Cruz Bay, U.S. Virgin Islands","reading":"2.74","utc":"2026-12-25T18:43:51.690000+00:00","lon":-64.7586666666667,"lat":18.5965}
+{"id":"pr71542213","source":"USGS","place":"113 km NNE of Vieques, Puerto Rico","reading":"3.42","utc":"2026-12-25T19:15:47.080000+00:00","lon":-65.5163333333333,"lat":19.4068333333333}
 {"id":"us7000u8ek","source":"USGS","place":"17 km WSW of Orkney, South Africa","reading":"4.8","utc":"2026-12-25T02:47:09.136000+00:00","lon":26.5181,"lat":-27.0567}
 {"id":"us7000u8ep","source":"USGS","place":"93 km SSW of Atocha, Bolivia","reading":"4.5","utc":"2026-12-25T03:29:13.181000+00:00","lon":-66.6767,"lat":-21.6658}
 {"id":"us7000u8fm","source":"USGS","place":"117 km NNW of Hirara, Japan","reading":"4.4","utc":"2026-12-25T08:26:37.205000+00:00","lon":124.7601,"lat":25.7479}
 {"id":"us7000u8fv","source":"USGS","place":"173 km ESE of Gizo, Solomon Islands","reading":"5.1","utc":"2026-12-25T09:16:36.739000+00:00","lon":158.1527,"lat":-8.9773}
 {"id":"us7000u8gl","source":"USGS","place":"33 km NW of Whites City, New Mexico","reading":"3.2","utc":"2026-12-25T10:48:00.641000+00:00","lon":-104.6614,"lat":32.3577}
 {"id":"us7000u8gw","source":"USGS","place":"South Sandwich Islands region","reading":"5","utc":"2026-12-25T11:45:56.417000+00:00","lon":-27.7758,"lat":-56.0527}
+{"id":"us7000u8i2","source":"USGS","place":"135 km SW of Puerto Madero, Mexico","reading":"4.9","utc":"2026-12-25T15:18:16.354000+00:00","lon":-93.2365,"lat":13.787}
+{"id":"us7000u8iv","source":"USGS","place":"22 km SW of Jal, New Mexico","reading":"2.5","utc":"2026-12-25T17:42:06.325000+00:00","lon":-103.3409,"lat":31.9531}
