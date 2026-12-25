@@ -7,9 +7,12 @@
 {"id":"aka2026zkagwh","source":"USGS","place":"59 km E of Egegik, Alaska","reading":"2.6","utc":"2026-12-24T08:13:35.473000+00:00","lon":-156.381,"lat":58.129}
 {"id":"aka2026zkbnmy","source":"USGS","place":"44 km WSW of Cantwell, Alaska","reading":"2.6","utc":"2026-12-24T08:51:35.971000+00:00","lon":-149.792,"lat":63.264}
 {"id":"aka2026zkmzcl","source":"USGS","place":"29 km N of Chickaloon, Alaska","reading":"2.6","utc":"2026-12-24T14:35:14.716000+00:00","lon":-148.428,"lat":62.063}
+{"id":"aka2026zkolzg","source":"USGS","place":"228 km SE of Chiniak, Alaska","reading":"3.4","utc":"2026-12-24T15:19:41.506000+00:00","lon":-149.454,"lat":56.255}
 {"id":"aka2026zkpulk","source":"USGS","place":"110 km SSW of Clarks Point, Alaska","reading":"2.6","utc":"2026-12-24T15:58:52.270000+00:00","lon":-159.428,"lat":57.957}
 {"id":"aka2026zkrpnc","source":"USGS","place":"63 km W of Ninilchik, Alaska","reading":"2.5","utc":"2026-12-24T16:53:18.188000+00:00","lon":-152.786,"lat":60.166}
+{"id":"aka2026zksfaz","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.6","utc":"2026-12-24T17:13:32.595000+00:00","lon":179.96,"lat":50.176}
 {"id":"aka2026zkwmot","source":"USGS","place":"113 km ENE of Ouzinkie, Alaska","reading":"2.7","utc":"2026-12-24T19:19:40.014000+00:00","lon":-150.801,"lat":58.404}
+{"id":"aka2026zlalju","source":"USGS","place":"230 km S of Sand Point, Alaska","reading":"3.5","utc":"2026-12-24T21:18:03.536000+00:00","lon":-160.53,"lat":53.266}
 {"id":"ci41379807","source":"USGS","place":"20 km SSW of San Pedro, CA","reading":"3.1","utc":"2026-12-24T12:48:29.850000+00:00","lon":-118.34767,"lat":33.56183}
 {"id":"nc75483181","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.68","utc":"2026-12-24T00:29:31.880000+00:00","lon":-121.957832336426,"lat":37.7961654663086}
 {"id":"nc75483186","source":"USGS","place":"11 km S of South Lake Tahoe, CA","reading":"2.86","utc":"2026-12-24T00:35:54.960000+00:00","lon":-120.004165649414,"lat":38.8296661376953}
