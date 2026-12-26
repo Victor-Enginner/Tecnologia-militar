@@ -1,16 +1,21 @@
+{"id":"aka2026zlmuda","source":"USGS","place":"57 km SE of Adak, Alaska","reading":"3","utc":"2026-12-25T03:28:22.400000+00:00","lon":-175.965,"lat":51.572}
 {"id":"aka2026zlpyqj","source":"USGS","place":"297 km ESE of Attu Station, Alaska","reading":"4.3","utc":"2026-12-25T05:03:30.019000+00:00","lon":176.878,"lat":51.44}
 {"id":"aka2026zlughb","source":"USGS","place":"41 km W of Anchor Point, Alaska","reading":"4","utc":"2026-12-25T07:12:20.770000+00:00","lon":-152.574,"lat":59.808}
 {"id":"aka2026zlwqil","source":"USGS","place":"71 km SSE of Atka, Alaska","reading":"3.4","utc":"2026-12-25T08:24:00.158000+00:00","lon":-173.739,"lat":51.617}
 {"id":"aka2026zlxfyq","source":"USGS","place":"85 km SSE of Sand Point, Alaska","reading":"3.2","utc":"2026-12-25T08:41:53.185000+00:00","lon":-160.224,"lat":54.586}
+{"id":"aka2026zlzxlu","source":"USGS","place":"62 km SSE of Sand Point, Alaska","reading":"3","utc":"2026-12-25T10:01:50.598000+00:00","lon":-160.029,"lat":54.849}
+{"id":"aka2026zmdyjy","source":"USGS","place":"south of Alaska","reading":"3.4","utc":"2026-12-25T12:02:44.613000+00:00","lon":-153.619,"lat":53.855}
 {"id":"aka2026zmioau","source":"USGS","place":"77 km E of Chiniak, Alaska","reading":"2.7","utc":"2026-12-25T14:21:04.987000+00:00","lon":-150.989,"lat":57.634}
 {"id":"aka2026zmkple","source":"USGS","place":"112 km E of Chignik, Alaska","reading":"2.6","utc":"2026-12-25T15:22:38.472000+00:00","lon":-156.582,"lat":56.292}
 {"id":"aka2026zmlkgb","source":"USGS","place":"37 km E of Yakutat, Alaska","reading":"4","utc":"2026-12-25T15:46:36.805000+00:00","lon":-139.073,"lat":59.526}
-{"id":"aka2026zmltiz","source":"USGS","place":"40 km E of Yakutat, Alaska","reading":"3.7","utc":"2026-12-25T15:57:04.909000+00:00","lon":-139.01,"lat":59.576}
+{"id":"aka2026zmltiz","source":"USGS","place":"41 km E of Yakutat, Alaska","reading":"3.7","utc":"2026-12-25T15:57:04.284000+00:00","lon":-138.994,"lat":59.544}
 {"id":"aka2026zmmtgr","source":"USGS","place":"42 km E of Yakutat, Alaska","reading":"2.7","utc":"2026-12-25T16:26:57.567000+00:00","lon":-138.97,"lat":59.56}
 {"id":"aka2026zmnpwe","source":"USGS","place":"47 km E of Yakutat, Alaska","reading":"2.7","utc":"2026-12-25T16:53:01.333000+00:00","lon":-138.901,"lat":59.621}
 {"id":"aka2026zmnweh","source":"USGS","place":"5 km NW of Knik-Fairview, Alaska","reading":"2.7","utc":"2026-12-25T17:00:22.378000+00:00","lon":-149.667,"lat":61.549}
 {"id":"aka2026zmogqn","source":"USGS","place":"15 km WNW of Nikiski, Alaska","reading":"2.6","utc":"2026-12-25T17:13:30.306000+00:00","lon":-151.545,"lat":60.751}
+{"id":"aka2026zmppqc","source":"USGS","place":"157 km NW of Lorino, Russia","reading":"4","utc":"2026-12-25T17:51:28.311000+00:00","lon":-173.671,"lat":66.665}
 {"id":"aka2026zmsvtl","source":"USGS","place":"60 km E of Cantwell, Alaska","reading":"2.7","utc":"2026-12-25T19:29:48.651000+00:00","lon":-147.755,"lat":63.462}
+{"id":"aka2026zmzzje","source":"USGS","place":"40 km N of Petersville, Alaska","reading":"2.6","utc":"2026-12-25T23:03:51.856000+00:00","lon":-150.791,"lat":62.858}
 {"id":"attqlyja","source":"USGS","place":"35 km E of Yakutat, Alaska","reading":"4.1","utc":"2026-12-25T15:47:34+00:00","lon":-139.1,"lat":59.6}
 {"id":"hv75089337","source":"USGS","place":"13 km S of Fern Forest, Hawaii","reading":"3","utc":"2026-12-25T16:25:41.870000+00:00","lon":-155.122665405273,"lat":19.3443336486816}
 {"id":"hv75089382","source":"USGS","place":"9 km ENE of Honaunau-Napoopoo, Hawaii","reading":"2.52","utc":"2026-12-25T19:59:57.530000+00:00","lon":-155.780670166016,"lat":19.4818325042725}
@@ -32,5 +37,15 @@
 {"id":"us7000u8fv","source":"USGS","place":"173 km ESE of Gizo, Solomon Islands","reading":"5.1","utc":"2026-12-25T09:16:36.739000+00:00","lon":158.1527,"lat":-8.9773}
 {"id":"us7000u8gl","source":"USGS","place":"33 km NW of Whites City, New Mexico","reading":"3.2","utc":"2026-12-25T10:48:00.641000+00:00","lon":-104.6614,"lat":32.3577}
 {"id":"us7000u8gw","source":"USGS","place":"South Sandwich Islands region","reading":"5","utc":"2026-12-25T11:45:56.417000+00:00","lon":-27.7758,"lat":-56.0527}
+{"id":"us7000u8hq","source":"USGS","place":"74 km E of Kyzyl-Eshme, Kyrgyzstan","reading":"4.5","utc":"2026-12-25T14:46:42.817000+00:00","lon":73.1362,"lat":39.5516}
 {"id":"us7000u8i2","source":"USGS","place":"135 km SW of Puerto Madero, Mexico","reading":"4.9","utc":"2026-12-25T15:18:16.354000+00:00","lon":-93.2365,"lat":13.787}
+{"id":"us7000u8ib","source":"USGS","place":"3 km N of Gugeşti, Romania","reading":"4","utc":"2026-12-25T15:53:11.614000+00:00","lon":27.1296,"lat":45.5967}
 {"id":"us7000u8iv","source":"USGS","place":"22 km SW of Jal, New Mexico","reading":"2.5","utc":"2026-12-25T17:42:06.325000+00:00","lon":-103.3409,"lat":31.9531}
+{"id":"us7000u8j3","source":"USGS","place":"95 km W of El Aguilar, Argentina","reading":"4.1","utc":"2026-12-25T19:23:43.912000+00:00","lon":-66.614,"lat":-23.2388}
+{"id":"us7000u8je","source":"USGS","place":"288 km WSW of Tual, Indonesia","reading":"4.3","utc":"2026-12-25T20:19:18.161000+00:00","lon":130.3128,"lat":-6.5345}
+{"id":"us7000u8jk","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.4","utc":"2026-12-25T13:15:57.724000+00:00","lon":177.3627,"lat":51.8877}
+{"id":"us7000u8jl","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.6","utc":"2026-12-25T16:08:38.057000+00:00","lon":177.192,"lat":51.6193}
+{"id":"us7000u8jm","source":"USGS","place":"298 km ESE of Attu Station, Alaska","reading":"3.4","utc":"2026-12-25T16:18:38.342000+00:00","lon":177.2574,"lat":51.8627}
+{"id":"us7000u8jq","source":"USGS","place":"230 km E of Levuka, Fiji","reading":"4.4","utc":"2026-12-25T21:24:15.348000+00:00","lon":-178.5141,"lat":-17.9279}
+{"id":"us7000u8jv","source":"USGS","place":"199 km N of Palu, Indonesia","reading":"5.5","utc":"2026-12-25T21:52:23.612000+00:00","lon":119.93,"lat":0.8933}
+{"id":"us7000u8k5","source":"USGS","place":"280 km ESE of Attu Station, Alaska","reading":"4.4","utc":"2026-12-25T22:33:18.042000+00:00","lon":176.8662,"lat":51.7232}
