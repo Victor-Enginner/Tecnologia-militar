@@ -4,6 +4,7 @@
 {"id":"aka2026znpdnk","source":"USGS","place":"68 km SSW of False Pass, Alaska","reading":"2.5","utc":"2026-12-26T06:38:28.144000+00:00","lon":-163.736,"lat":54.267}
 {"id":"aka2026zohcqp","source":"USGS","place":"78 km SSE of Port Graham, Alaska","reading":"2.9","utc":"2026-12-26T15:37:12.938000+00:00","lon":-151.222,"lat":58.718}
 {"id":"aka2026zoisun","source":"USGS","place":"82 km NNW of Aleneva, Alaska","reading":"2.6","utc":"2026-12-26T16:26:08.098000+00:00","lon":-153.6,"lat":58.704}
+{"id":"aka2026zosvrk","source":"USGS","place":"90 km W of Akhiok, Alaska","reading":"2.5","utc":"2026-12-26T21:29:02.098000+00:00","lon":-155.646,"lat":56.843}
 {"id":"ci41380703","source":"USGS","place":"88 km SSW of Alberto Oviedo Mota, B.C., MX","reading":"2.79","utc":"2026-12-26T11:10:57.620000+00:00","lon":-115.50167,"lat":31.488}
 {"id":"nc75484381","source":"USGS","place":"16 km NW of Pinnacles, CA","reading":"2.79","utc":"2026-12-26T14:39:12.260000+00:00","lon":-121.272331237793,"lat":36.6326675415039}
 {"id":"nm60629736","source":"USGS","place":"2 km SSE of Ridgely, Tennessee","reading":"3.67","utc":"2026-12-26T10:10:51.190000+00:00","lon":-89.4813333333333,"lat":36.2435}
@@ -19,3 +20,6 @@
 {"id":"us7000u8mn","source":"USGS","place":"49 km NNE of Chamba, India","reading":"4.6","utc":"2026-12-26T08:56:05.974000+00:00","lon":76.4055,"lat":32.9365}
 {"id":"us7000u8mq","source":"USGS","place":"0 km WNW of Yunjin, China","reading":"5.1","utc":"2026-12-26T08:58:07.116000+00:00","lon":105.6369,"lat":29.0843}
 {"id":"us7000u8nl","source":"USGS","place":"77 km WNW of Diego de Almagro, Chile","reading":"5","utc":"2026-12-26T14:57:32.650000+00:00","lon":-70.8028,"lat":-26.248}
+{"id":"us7000u8p5","source":"USGS","place":"29 km E of Honaunau-Napoopoo, Hawaii","reading":"2.8","utc":"2026-12-26T18:25:25.844000+00:00","lon":-155.5874,"lat":19.4713}
+{"id":"us7000u8pf","source":"USGS","place":"190 km SSE of Baubau, Indonesia","reading":"5.5","utc":"2026-12-26T21:08:37.510000+00:00","lon":123.4662,"lat":-6.9537}
+{"id":"us7000u8pv","source":"USGS","place":"South Sandwich Islands region","reading":"5.3","utc":"2026-12-26T21:29:20.884000+00:00","lon":-25.5328,"lat":-58.7072}
