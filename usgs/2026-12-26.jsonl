@@ -2,8 +2,12 @@
 {"id":"aka2026zniamh","source":"USGS","place":"43 km E of Yakutat, Alaska","reading":"2.6","utc":"2026-12-26T03:05:05.926000+00:00","lon":-138.956,"lat":59.581}
 {"id":"aka2026znmilr","source":"USGS","place":"47 km WNW of Anchor Point, Alaska","reading":"2.7","utc":"2026-12-26T05:14:13.069000+00:00","lon":-152.592,"lat":59.967}
 {"id":"aka2026znpdnk","source":"USGS","place":"68 km SSW of False Pass, Alaska","reading":"2.5","utc":"2026-12-26T06:38:28.144000+00:00","lon":-163.736,"lat":54.267}
+{"id":"aka2026zohcqp","source":"USGS","place":"78 km SSE of Port Graham, Alaska","reading":"2.9","utc":"2026-12-26T15:37:12.938000+00:00","lon":-151.222,"lat":58.718}
+{"id":"aka2026zoisun","source":"USGS","place":"82 km NNW of Aleneva, Alaska","reading":"2.6","utc":"2026-12-26T16:26:08.098000+00:00","lon":-153.6,"lat":58.704}
 {"id":"ci41380703","source":"USGS","place":"88 km SSW of Alberto Oviedo Mota, B.C., MX","reading":"2.79","utc":"2026-12-26T11:10:57.620000+00:00","lon":-115.50167,"lat":31.488}
-{"id":"nm60629736","source":"USGS","place":"2 km SSE of Ridgely, Tennessee","reading":"3.7","utc":"2026-12-26T10:10:51.160000+00:00","lon":-89.4778333333333,"lat":36.2438333333333}
+{"id":"nc75484381","source":"USGS","place":"16 km NW of Pinnacles, CA","reading":"2.79","utc":"2026-12-26T14:39:12.260000+00:00","lon":-121.272331237793,"lat":36.6326675415039}
+{"id":"nm60629736","source":"USGS","place":"2 km SSE of Ridgely, Tennessee","reading":"3.67","utc":"2026-12-26T10:10:51.190000+00:00","lon":-89.4813333333333,"lat":36.2435}
+{"id":"pr71542243","source":"USGS","place":"59 km SE of Boca de Yuma, Dominican Republic","reading":"3.06","utc":"2026-12-26T15:39:56.180000+00:00","lon":-68.2178333333333,"lat":17.9915}
 {"id":"tx2026zjfckl","source":"USGS","place":"13 km W of Stanton, Texas","reading":"2.6","utc":"2026-12-26T02:43:10.269000+00:00","lon":-101.924,"lat":32.107}
 {"id":"us7000u8l1","source":"USGS","place":"23 km SE of Kushima, Japan","reading":"4.6","utc":"2026-12-26T01:53:56.838000+00:00","lon":131.4107,"lat":31.3369}
 {"id":"us7000u8l8","source":"USGS","place":"127 km NNE of Lospalos, Timor Leste","reading":"4.1","utc":"2026-12-26T02:47:11.850000+00:00","lon":127.6024,"lat":-7.5411}
@@ -14,3 +18,4 @@
 {"id":"us7000u8mi","source":"USGS","place":"Mid-Indian Ridge","reading":"4.9","utc":"2026-12-26T07:41:39.381000+00:00","lon":74.3125,"lat":-28.5982}
 {"id":"us7000u8mn","source":"USGS","place":"49 km NNE of Chamba, India","reading":"4.6","utc":"2026-12-26T08:56:05.974000+00:00","lon":76.4055,"lat":32.9365}
 {"id":"us7000u8mq","source":"USGS","place":"0 km WNW of Yunjin, China","reading":"5.1","utc":"2026-12-26T08:58:07.116000+00:00","lon":105.6369,"lat":29.0843}
+{"id":"us7000u8nl","source":"USGS","place":"77 km WNW of Diego de Almagro, Chile","reading":"5","utc":"2026-12-26T14:57:32.650000+00:00","lon":-70.8028,"lat":-26.248}
