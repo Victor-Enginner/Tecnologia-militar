@@ -1,8 +1,16 @@
 {"id":"aka2026znhbgn","source":"USGS","place":"71 km SSE of Kokhanok, Alaska","reading":"2.8","utc":"2026-12-26T02:35:56.185000+00:00","lon":-154.318,"lat":58.841}
 {"id":"aka2026zniamh","source":"USGS","place":"43 km E of Yakutat, Alaska","reading":"2.6","utc":"2026-12-26T03:05:05.926000+00:00","lon":-138.956,"lat":59.581}
 {"id":"aka2026znmilr","source":"USGS","place":"47 km WNW of Anchor Point, Alaska","reading":"2.7","utc":"2026-12-26T05:14:13.069000+00:00","lon":-152.592,"lat":59.967}
+{"id":"aka2026znpdnk","source":"USGS","place":"68 km SSW of False Pass, Alaska","reading":"2.5","utc":"2026-12-26T06:38:28.144000+00:00","lon":-163.736,"lat":54.267}
+{"id":"ci41380703","source":"USGS","place":"88 km SSW of Alberto Oviedo Mota, B.C., MX","reading":"2.79","utc":"2026-12-26T11:10:57.620000+00:00","lon":-115.50167,"lat":31.488}
+{"id":"nm60629736","source":"USGS","place":"2 km SSE of Ridgely, Tennessee","reading":"3.7","utc":"2026-12-26T10:10:51.160000+00:00","lon":-89.4778333333333,"lat":36.2438333333333}
 {"id":"tx2026zjfckl","source":"USGS","place":"13 km W of Stanton, Texas","reading":"2.6","utc":"2026-12-26T02:43:10.269000+00:00","lon":-101.924,"lat":32.107}
 {"id":"us7000u8l1","source":"USGS","place":"23 km SE of Kushima, Japan","reading":"4.6","utc":"2026-12-26T01:53:56.838000+00:00","lon":131.4107,"lat":31.3369}
 {"id":"us7000u8l8","source":"USGS","place":"127 km NNE of Lospalos, Timor Leste","reading":"4.1","utc":"2026-12-26T02:47:11.850000+00:00","lon":127.6024,"lat":-7.5411}
 {"id":"us7000u8le","source":"USGS","place":"50 km NNW of Yonakuni, Japan","reading":"4.2","utc":"2026-12-26T03:46:49.548000+00:00","lon":122.7819,"lat":24.8803}
 {"id":"us7000u8lg","source":"USGS","place":"67 km SE of Adak, Alaska","reading":"2.6","utc":"2026-12-26T02:54:25.661000+00:00","lon":-176.0801,"lat":51.3729}
+{"id":"us7000u8ly","source":"USGS","place":"183 km SE of Gizo, Solomon Islands","reading":"4.6","utc":"2026-12-26T05:05:02.791000+00:00","lon":158.0181,"lat":-9.2832}
+{"id":"us7000u8mg","source":"USGS","place":"20 km SSW of Púcuro, Panama","reading":"4.4","utc":"2026-12-26T07:17:48.280000+00:00","lon":-77.5747,"lat":7.8166}
+{"id":"us7000u8mi","source":"USGS","place":"Mid-Indian Ridge","reading":"4.9","utc":"2026-12-26T07:41:39.381000+00:00","lon":74.3125,"lat":-28.5982}
+{"id":"us7000u8mn","source":"USGS","place":"49 km NNE of Chamba, India","reading":"4.6","utc":"2026-12-26T08:56:05.974000+00:00","lon":76.4055,"lat":32.9365}
+{"id":"us7000u8mq","source":"USGS","place":"0 km WNW of Yunjin, China","reading":"5.1","utc":"2026-12-26T08:58:07.116000+00:00","lon":105.6369,"lat":29.0843}
