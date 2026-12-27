@@ -2,13 +2,17 @@
 {"id":"aka2026zniamh","source":"USGS","place":"43 km E of Yakutat, Alaska","reading":"2.6","utc":"2026-12-26T03:05:05.926000+00:00","lon":-138.956,"lat":59.581}
 {"id":"aka2026znmilr","source":"USGS","place":"47 km WNW of Anchor Point, Alaska","reading":"2.7","utc":"2026-12-26T05:14:13.069000+00:00","lon":-152.592,"lat":59.967}
 {"id":"aka2026znpdnk","source":"USGS","place":"68 km SSW of False Pass, Alaska","reading":"2.5","utc":"2026-12-26T06:38:28.144000+00:00","lon":-163.736,"lat":54.267}
+{"id":"aka2026znsfpy","source":"USGS","place":"92 km SW of Adak, Alaska","reading":"2.6","utc":"2026-12-26T08:10:51.023000+00:00","lon":-177.694,"lat":51.369}
+{"id":"aka2026znskpa","source":"USGS","place":"62 km SE of Akutan, Alaska","reading":"3.2","utc":"2026-12-26T08:16:35.657000+00:00","lon":-165.227,"lat":53.679}
 {"id":"aka2026zohcqp","source":"USGS","place":"78 km SSE of Port Graham, Alaska","reading":"2.9","utc":"2026-12-26T15:37:12.938000+00:00","lon":-151.222,"lat":58.718}
 {"id":"aka2026zoisun","source":"USGS","place":"82 km NNW of Aleneva, Alaska","reading":"2.6","utc":"2026-12-26T16:26:08.098000+00:00","lon":-153.6,"lat":58.704}
 {"id":"aka2026zosvrk","source":"USGS","place":"90 km W of Akhiok, Alaska","reading":"2.5","utc":"2026-12-26T21:29:02.098000+00:00","lon":-155.646,"lat":56.843}
+{"id":"aka2026zovldg","source":"USGS","place":"74 km W of Salamatof, Alaska","reading":"2.6","utc":"2026-12-26T22:46:48.217000+00:00","lon":-152.666,"lat":60.547}
 {"id":"ci41380703","source":"USGS","place":"88 km SSW of Alberto Oviedo Mota, B.C., MX","reading":"2.79","utc":"2026-12-26T11:10:57.620000+00:00","lon":-115.50167,"lat":31.488}
 {"id":"nc75484381","source":"USGS","place":"16 km NW of Pinnacles, CA","reading":"2.79","utc":"2026-12-26T14:39:12.260000+00:00","lon":-121.272331237793,"lat":36.6326675415039}
 {"id":"nm60629736","source":"USGS","place":"2 km SSE of Ridgely, Tennessee","reading":"3.67","utc":"2026-12-26T10:10:51.190000+00:00","lon":-89.4813333333333,"lat":36.2435}
 {"id":"pr71542243","source":"USGS","place":"59 km SE of Boca de Yuma, Dominican Republic","reading":"3.06","utc":"2026-12-26T15:39:56.180000+00:00","lon":-68.2178333333333,"lat":17.9915}
+{"id":"pr71542263","source":"USGS","place":"43 km W of Pole Ojea, Puerto Rico","reading":"2.8","utc":"2026-12-26T22:05:15.180000+00:00","lon":-67.5926666666667,"lat":17.9811666666667}
 {"id":"tx2026zjfckl","source":"USGS","place":"13 km W of Stanton, Texas","reading":"2.6","utc":"2026-12-26T02:43:10.269000+00:00","lon":-101.924,"lat":32.107}
 {"id":"us7000u8l1","source":"USGS","place":"23 km SE of Kushima, Japan","reading":"4.6","utc":"2026-12-26T01:53:56.838000+00:00","lon":131.4107,"lat":31.3369}
 {"id":"us7000u8l8","source":"USGS","place":"127 km NNE of Lospalos, Timor Leste","reading":"4.1","utc":"2026-12-26T02:47:11.850000+00:00","lon":127.6024,"lat":-7.5411}
@@ -23,3 +27,4 @@
 {"id":"us7000u8p5","source":"USGS","place":"29 km E of Honaunau-Napoopoo, Hawaii","reading":"2.8","utc":"2026-12-26T18:25:25.844000+00:00","lon":-155.5874,"lat":19.4713}
 {"id":"us7000u8pf","source":"USGS","place":"190 km SSE of Baubau, Indonesia","reading":"5.5","utc":"2026-12-26T21:08:37.510000+00:00","lon":123.4662,"lat":-6.9537}
 {"id":"us7000u8pv","source":"USGS","place":"South Sandwich Islands region","reading":"5.3","utc":"2026-12-26T21:29:20.884000+00:00","lon":-25.5328,"lat":-58.7072}
+{"id":"us7000u8px","source":"USGS","place":"70 km W of San Juan, Peru","reading":"4.2","utc":"2026-12-26T21:43:56.117000+00:00","lon":-75.8208,"lat":-15.332}
