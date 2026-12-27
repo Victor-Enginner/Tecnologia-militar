@@ -4,10 +4,16 @@
 {"id":"aka2026znpdnk","source":"USGS","place":"68 km SSW of False Pass, Alaska","reading":"2.5","utc":"2026-12-26T06:38:28.144000+00:00","lon":-163.736,"lat":54.267}
 {"id":"aka2026znsfpy","source":"USGS","place":"92 km SW of Adak, Alaska","reading":"2.6","utc":"2026-12-26T08:10:51.023000+00:00","lon":-177.694,"lat":51.369}
 {"id":"aka2026znskpa","source":"USGS","place":"62 km SE of Akutan, Alaska","reading":"3.2","utc":"2026-12-26T08:16:35.657000+00:00","lon":-165.227,"lat":53.679}
-{"id":"aka2026zohcqp","source":"USGS","place":"78 km SSE of Port Graham, Alaska","reading":"2.9","utc":"2026-12-26T15:37:12.938000+00:00","lon":-151.222,"lat":58.718}
-{"id":"aka2026zoisun","source":"USGS","place":"82 km NNW of Aleneva, Alaska","reading":"2.6","utc":"2026-12-26T16:26:08.098000+00:00","lon":-153.6,"lat":58.704}
-{"id":"aka2026zosvrk","source":"USGS","place":"90 km W of Akhiok, Alaska","reading":"2.5","utc":"2026-12-26T21:29:02.098000+00:00","lon":-155.646,"lat":56.843}
-{"id":"aka2026zovldg","source":"USGS","place":"74 km W of Salamatof, Alaska","reading":"2.6","utc":"2026-12-26T22:46:48.217000+00:00","lon":-152.666,"lat":60.547}
+{"id":"aka2026zohcqp","source":"USGS","place":"78 km SSE of Port Graham, Alaska","reading":"2.9","utc":"2026-12-26T15:37:12.880000+00:00","lon":-151.228,"lat":58.716}
+{"id":"aka2026zoisun","source":"USGS","place":"82 km NNW of Aleneva, Alaska","reading":"2.8","utc":"2026-12-26T16:26:08.056000+00:00","lon":-153.609,"lat":58.708}
+{"id":"aka2026zojyol","source":"USGS","place":"151 km WSW of Adak, Alaska","reading":"2.7","utc":"2026-12-26T17:02:20.188000+00:00","lon":-178.599,"lat":51.273}
+{"id":"aka2026zokchh","source":"USGS","place":"272 km ESE of Attu Station, Alaska","reading":"3.5","utc":"2026-12-26T17:06:13.778000+00:00","lon":176.681,"lat":51.662}
+{"id":"aka2026zomtav","source":"USGS","place":"33 km ESE of Yakutat, Alaska","reading":"2.5","utc":"2026-12-26T18:25:57.391000+00:00","lon":-139.148,"lat":59.483}
+{"id":"aka2026zontbx","source":"USGS","place":"88 km S of Adak, Alaska","reading":"2.8","utc":"2026-12-26T18:56:13.280000+00:00","lon":-176.545,"lat":51.082}
+{"id":"aka2026zosvrk","source":"USGS","place":"90 km W of Akhiok, Alaska","reading":"2.5","utc":"2026-12-26T21:29:02.100000+00:00","lon":-155.64,"lat":56.824}
+{"id":"aka2026zourop","source":"USGS","place":"87 km SE of Unalaska, Alaska","reading":"2.7","utc":"2026-12-26T22:24:14.870000+00:00","lon":-165.678,"lat":53.272}
+{"id":"aka2026zouywo","source":"USGS","place":"38 km SE of Adak, Alaska","reading":"2.6","utc":"2026-12-26T22:32:40.793000+00:00","lon":-176.275,"lat":51.608}
+{"id":"aka2026zovldg","source":"USGS","place":"74 km W of Salamatof, Alaska","reading":"2.7","utc":"2026-12-26T22:46:48.028000+00:00","lon":-152.68,"lat":60.545}
 {"id":"ci41380703","source":"USGS","place":"88 km SSW of Alberto Oviedo Mota, B.C., MX","reading":"2.79","utc":"2026-12-26T11:10:57.620000+00:00","lon":-115.50167,"lat":31.488}
 {"id":"nc75484381","source":"USGS","place":"16 km NW of Pinnacles, CA","reading":"2.79","utc":"2026-12-26T14:39:12.260000+00:00","lon":-121.272331237793,"lat":36.6326675415039}
 {"id":"nm60629736","source":"USGS","place":"2 km SSE of Ridgely, Tennessee","reading":"3.67","utc":"2026-12-26T10:10:51.190000+00:00","lon":-89.4813333333333,"lat":36.2435}
@@ -29,3 +35,5 @@
 {"id":"us7000u8pv","source":"USGS","place":"South Sandwich Islands region","reading":"5.3","utc":"2026-12-26T21:29:20.884000+00:00","lon":-25.5328,"lat":-58.7072}
 {"id":"us7000u8px","source":"USGS","place":"70 km W of San Juan, Peru","reading":"4.2","utc":"2026-12-26T21:43:56.117000+00:00","lon":-75.8208,"lat":-15.332}
 {"id":"us7000u8qf","source":"USGS","place":"250 km E of Kuril’sk, Russia","reading":"4.6","utc":"2026-12-26T22:31:30.477000+00:00","lon":151.0622,"lat":45.1512}
+{"id":"us7000u8tz","source":"USGS","place":"296 km ESE of Attu Station, Alaska","reading":"3.2","utc":"2026-12-26T16:47:55.847000+00:00","lon":177.2553,"lat":51.8901}
+{"id":"us7000u8u1","source":"USGS","place":"103 km SSW of Atka, Alaska","reading":"3.2","utc":"2026-12-26T16:57:40.222000+00:00","lon":-174.9895,"lat":51.4041}

@@ -1,6 +1,12 @@
+{"id":"aka2026zozmxk","source":"USGS","place":"67 km ESE of King Cove, Alaska","reading":"2.6","utc":"2026-12-27T00:48:49.360000+00:00","lon":-161.355,"lat":54.826}
+{"id":"aka2026zpkqau","source":"USGS","place":"105 km ESE of Akutan, Alaska","reading":"2.7","utc":"2026-12-27T06:22:16.665000+00:00","lon":-164.345,"lat":53.701}
+{"id":"aka2026zpmoqs","source":"USGS","place":"68 km ESE of Sand Point, Alaska","reading":"3.5","utc":"2026-12-27T07:20:42.622000+00:00","lon":-159.472,"lat":55.156}
+{"id":"hv75089987","source":"USGS","place":"7 km WSW of Volcano, Hawaii","reading":"2.65","utc":"2026-12-27T09:22:25.600000+00:00","lon":-155.301666259766,"lat":19.4101657867432}
 {"id":"nc75484541","source":"USGS","place":"3 km ENE of San Ramon, CA","reading":"2.48","utc":"2026-12-27T04:07:42.610000+00:00","lon":-121.951332092285,"lat":37.7916679382324}
+{"id":"nc75484716","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.62","utc":"2026-12-27T13:40:57.420000+00:00","lon":-121.954002380371,"lat":37.7934989929199}
 {"id":"pr71542278","source":"USGS","place":"16 km NNE of Hatillo, Puerto Rico","reading":"2.53","utc":"2026-12-27T00:24:51.400000+00:00","lon":-66.7948333333333,"lat":18.629}
 {"id":"pr71542283","source":"USGS","place":"79 km S of La Parguera, Puerto Rico","reading":"3.03","utc":"2026-12-27T05:37:37.550000+00:00","lon":-67.0538333333333,"lat":17.253}
+{"id":"pr71542288","source":"USGS","place":"86 km S of La Parguera, Puerto Rico","reading":"3.3","utc":"2026-12-27T08:32:28+00:00","lon":-67.0826666666667,"lat":17.1963333333333}
 {"id":"us7000u8qy","source":"USGS","place":"40 km NNW of Dededo Village, Guam","reading":"4.4","utc":"2026-12-27T00:29:00.212000+00:00","lon":144.7242,"lat":13.8629}
 {"id":"us7000u8r0","source":"USGS","place":"8 km W of Colbún, Chile","reading":"4.4","utc":"2026-12-27T00:48:10.903000+00:00","lon":-71.495,"lat":-35.686}
 {"id":"us7000u8r8","source":"USGS","place":"147 km NNE of Lospalos, Timor Leste","reading":"4.5","utc":"2026-12-27T01:59:25.597000+00:00","lon":127.6472,"lat":-7.3514}
@@ -9,3 +15,11 @@
 {"id":"us7000u8rj","source":"USGS","place":"30 km SE of Camiña, Chile","reading":"4.7","utc":"2026-12-27T03:28:22.772000+00:00","lon":-69.1896,"lat":-19.471}
 {"id":"us7000u8rs","source":"USGS","place":"124 km WNW of Ambon, Indonesia","reading":"5.4","utc":"2026-12-27T04:03:08.377000+00:00","lon":127.2231,"lat":-3.1129}
 {"id":"us7000u8ry","source":"USGS","place":"235 km WSW of Tual, Indonesia","reading":"4.5","utc":"2026-12-27T04:49:56.998000+00:00","lon":130.6849,"lat":-6.1334}
+{"id":"us7000u8s0","source":"USGS","place":"8 km NE of Murghob, Tajikistan","reading":"4","utc":"2026-12-27T05:33:36.856000+00:00","lon":74.042,"lat":38.2153}
+{"id":"us7000u8s7","source":"USGS","place":"175 km WSW of Sagres, Portugal","reading":"4.4","utc":"2026-12-27T06:27:55.469000+00:00","lon":-10.6515,"lat":36.2266}
+{"id":"us7000u8sg","source":"USGS","place":"South Sandwich Islands region","reading":"5","utc":"2026-12-27T08:41:30.972000+00:00","lon":-27.9694,"lat":-60.0381}
+{"id":"us7000u8sn","source":"USGS","place":"116 km WSW of Captain Cook, Hawaii","reading":"3.4","utc":"2026-12-27T09:21:59.758000+00:00","lon":-156.9103,"lat":19.0305}
+{"id":"us7000u8t8","source":"USGS","place":"41 km ENE of Palca, Peru","reading":"4.4","utc":"2026-12-27T10:23:53.874000+00:00","lon":-69.5829,"lat":-17.6701}
+{"id":"us7000u8tg","source":"USGS","place":"Reykjanes Ridge","reading":"4.7","utc":"2026-12-27T11:27:48.593000+00:00","lon":-32.8488,"lat":57.8537}
+{"id":"us7000u8tj","source":"USGS","place":"Reykjanes Ridge","reading":"5","utc":"2026-12-27T11:47:22.498000+00:00","lon":-32.7721,"lat":57.7208}
+{"id":"us7000u8tp","source":"USGS","place":"47 km NNE of Chamba, India","reading":"4.9","utc":"2026-12-27T12:29:03.508000+00:00","lon":76.3612,"lat":32.9329}
