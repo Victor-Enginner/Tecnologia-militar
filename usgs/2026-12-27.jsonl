@@ -5,10 +5,12 @@
 {"id":"hv75089987","source":"USGS","place":"7 km WSW of Volcano, Hawaii","reading":"2.65","utc":"2026-12-27T09:22:25.600000+00:00","lon":-155.301666259766,"lat":19.4101657867432}
 {"id":"nc75484541","source":"USGS","place":"3 km ENE of San Ramon, CA","reading":"2.48","utc":"2026-12-27T04:07:42.610000+00:00","lon":-121.951332092285,"lat":37.7916679382324}
 {"id":"nc75484716","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.62","utc":"2026-12-27T13:40:57.420000+00:00","lon":-121.954002380371,"lat":37.7934989929199}
+{"id":"nc75484811","source":"USGS","place":"12 km WSW of Rio Dell, CA","reading":"3.4","utc":"2026-12-27T20:47:09.530000+00:00","lon":-124.228164672852,"lat":40.4496650695801}
 {"id":"pr2026361000","source":"USGS","place":"3 km W of Aguas Buenas, Puerto Rico","reading":"3.76","utc":"2026-12-27T18:14:28.550000+00:00","lon":-66.1336,"lat":18.255}
 {"id":"pr71542278","source":"USGS","place":"16 km NNE of Hatillo, Puerto Rico","reading":"2.53","utc":"2026-12-27T00:24:51.400000+00:00","lon":-66.7948333333333,"lat":18.629}
 {"id":"pr71542283","source":"USGS","place":"79 km S of La Parguera, Puerto Rico","reading":"3.03","utc":"2026-12-27T05:37:37.550000+00:00","lon":-67.0538333333333,"lat":17.253}
 {"id":"pr71542288","source":"USGS","place":"86 km S of La Parguera, Puerto Rico","reading":"3.3","utc":"2026-12-27T08:32:28+00:00","lon":-67.0826666666667,"lat":17.1963333333333}
+{"id":"pr71542333","source":"USGS","place":"6 km SE of Adjuntas, Puerto Rico","reading":"2.51","utc":"2026-12-27T18:36:55.770000+00:00","lon":-66.6758333333333,"lat":18.1203333333333}
 {"id":"us7000u8qy","source":"USGS","place":"40 km NNW of Dededo Village, Guam","reading":"4.4","utc":"2026-12-27T00:29:00.212000+00:00","lon":144.7242,"lat":13.8629}
 {"id":"us7000u8r0","source":"USGS","place":"8 km W of Colbún, Chile","reading":"4.4","utc":"2026-12-27T00:48:10.903000+00:00","lon":-71.495,"lat":-35.686}
 {"id":"us7000u8r8","source":"USGS","place":"147 km NNE of Lospalos, Timor Leste","reading":"4.5","utc":"2026-12-27T01:59:25.597000+00:00","lon":127.6472,"lat":-7.3514}
@@ -26,4 +28,12 @@
 {"id":"us7000u8tj","source":"USGS","place":"Reykjanes Ridge","reading":"5","utc":"2026-12-27T11:47:22.498000+00:00","lon":-32.7721,"lat":57.7208}
 {"id":"us7000u8tp","source":"USGS","place":"47 km NNE of Chamba, India","reading":"4.9","utc":"2026-12-27T12:29:03.508000+00:00","lon":76.3612,"lat":32.9329}
 {"id":"us7000u8uh","source":"USGS","place":"68 km ESE of Maleyevsk, Kazakhstan","reading":"4.5","utc":"2026-12-27T13:59:07.547000+00:00","lon":85.1826,"lat":49.5963}
+{"id":"us7000u8wa","source":"USGS","place":"Banda Sea","reading":"4.7","utc":"2026-12-27T20:32:58.193000+00:00","lon":129.8352,"lat":-6.5956}
+{"id":"us7000u8wc","source":"USGS","place":"Kermadec Islands region","reading":"4.3","utc":"2026-12-27T20:50:27.216000+00:00","lon":179.699,"lat":-31.371}
+{"id":"us7000u8wi","source":"USGS","place":"36 km WNW of Fry, Greece","reading":"4.9","utc":"2026-12-27T21:06:45.110000+00:00","lon":26.5743,"lat":35.5881}
+{"id":"us7000u8wj","source":"USGS","place":"211 km SE of Lorengau, Papua New Guinea","reading":"5.8","utc":"2026-12-27T21:29:19.544000+00:00","lon":148.6842,"lat":-3.3174}
+{"id":"us7000u8wk","source":"USGS","place":"133 km SW of Merizo Village, Guam","reading":"5.1","utc":"2026-12-27T21:40:07.858000+00:00","lon":143.6892,"lat":12.5296}
+{"id":"us7000u8wl","source":"USGS","place":"225 km WSW of Kavieng, Papua New Guinea","reading":"5.8","utc":"2026-12-27T21:43:33.777000+00:00","lon":148.9893,"lat":-3.5029}
+{"id":"us7000u8wr","source":"USGS","place":"39 km NW of Fry, Greece","reading":"5.3","utc":"2026-12-27T22:04:06.753000+00:00","lon":26.5764,"lat":35.6289}
+{"id":"us7000u8wt","source":"USGS","place":"30 km SW of Ashkāsham, Afghanistan","reading":"5","utc":"2026-12-27T22:11:39.725000+00:00","lon":71.2692,"lat":36.5121}
 {"id":"uu80168836","source":"USGS","place":"15 km E of Brian Head, Utah","reading":"2.57","utc":"2026-12-27T18:38:55.900000+00:00","lon":-112.677666666667,"lat":37.7051666666667}
