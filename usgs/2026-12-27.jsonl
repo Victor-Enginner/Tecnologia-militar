@@ -33,9 +33,9 @@
 {"id":"us7000u8wa","source":"USGS","place":"Banda Sea","reading":"4.7","utc":"2026-12-27T20:32:58.193000+00:00","lon":129.8352,"lat":-6.5956}
 {"id":"us7000u8wc","source":"USGS","place":"Kermadec Islands region","reading":"4.3","utc":"2026-12-27T20:50:27.216000+00:00","lon":179.699,"lat":-31.371}
 {"id":"us7000u8wi","source":"USGS","place":"36 km WNW of Fry, Greece","reading":"4.9","utc":"2026-12-27T21:06:45.110000+00:00","lon":26.5743,"lat":35.5881}
-{"id":"us7000u8wj","source":"USGS","place":"211 km SE of Lorengau, Papua New Guinea","reading":"5.8","utc":"2026-12-27T21:29:19.544000+00:00","lon":148.6842,"lat":-3.3174}
+{"id":"us7000u8wj","source":"USGS","place":"216 km SE of Lorengau, Papua New Guinea","reading":"5.8","utc":"2026-12-27T21:29:19.461000+00:00","lon":148.7332,"lat":-3.3242}
 {"id":"us7000u8wk","source":"USGS","place":"133 km SW of Merizo Village, Guam","reading":"5.1","utc":"2026-12-27T21:40:07.858000+00:00","lon":143.6892,"lat":12.5296}
-{"id":"us7000u8wl","source":"USGS","place":"234 km WSW of Kavieng, Papua New Guinea","reading":"5.8","utc":"2026-12-27T21:43:33.640000+00:00","lon":148.8987,"lat":-3.5039}
+{"id":"us7000u8wl","source":"USGS","place":"234 km WSW of Kavieng, Papua New Guinea","reading":"5.7","utc":"2026-12-27T21:43:33.640000+00:00","lon":148.8987,"lat":-3.5039}
 {"id":"us7000u8wm","source":"USGS","place":"2 km SW of Walker, California","reading":"2.7","utc":"2026-12-27T21:52:31.402000+00:00","lon":-119.5005,"lat":38.4978}
 {"id":"us7000u8wr","source":"USGS","place":"43 km NW of Fry, Greece","reading":"5.3","utc":"2026-12-27T22:04:06.382000+00:00","lon":26.53,"lat":35.644}
 {"id":"us7000u8wt","source":"USGS","place":"31 km SW of Ashkāsham, Afghanistan","reading":"5","utc":"2026-12-27T22:11:38.834000+00:00","lon":71.2612,"lat":36.5095}

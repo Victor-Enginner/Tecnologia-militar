@@ -5,8 +5,15 @@
 {"id":"aka2026zqzsdq","source":"USGS","place":"99 km SSE of Chignik, Alaska","reading":"2.6","utc":"2026-12-28T02:54:12.628000+00:00","lon":-157.763,"lat":55.478}
 {"id":"aka2026zriqla","source":"USGS","place":"23 km S of Nanwalek, Alaska","reading":"2.8","utc":"2026-12-28T07:22:11.914000+00:00","lon":-151.962,"lat":59.149}
 {"id":"aka2026zrizcp","source":"USGS","place":"106 km SE of Ugashik, Alaska","reading":"2.5","utc":"2026-12-28T07:32:02.425000+00:00","lon":-156.08,"lat":56.879}
+{"id":"aka2026zrqwyn","source":"USGS","place":"80 km S of Kokhanok, Alaska","reading":"3.1","utc":"2026-12-28T11:29:48.149000+00:00","lon":-154.78,"lat":58.715}
+{"id":"aka2026zrrzsq","source":"USGS","place":"61 km W of Anchor Point, Alaska","reading":"2.7","utc":"2026-12-28T12:02:47.874000+00:00","lon":-152.926,"lat":59.732}
+{"id":"aka2026zrurzv","source":"USGS","place":"51 km S of Kokhanok, Alaska","reading":"2.6","utc":"2026-12-28T13:23:41.017000+00:00","lon":-154.79,"lat":58.975}
+{"id":"ci41381455","source":"USGS","place":"6 km NNW of Delta, B.C., MX","reading":"3.18","utc":"2026-12-28T13:33:26.970000+00:00","lon":-115.22134,"lat":32.4045}
 {"id":"nc75484881","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.93","utc":"2026-12-28T00:10:02.730000+00:00","lon":-121.954002380371,"lat":37.7936668395996}
 {"id":"nc75484906","source":"USGS","place":"2 km NE of San Ramon, CA","reading":"2.54","utc":"2026-12-28T00:25:09.140000+00:00","lon":-121.956169128418,"lat":37.7923316955566}
+{"id":"pr71542383","source":"USGS","place":"72 km S of Guánica, Puerto Rico","reading":"2.96","utc":"2026-12-28T14:10:06.200000+00:00","lon":-66.9613333333333,"lat":17.3143333333333}
+{"id":"pr71542388","source":"USGS","place":"99 km NNW of Charlotte Amalie, U.S. Virgin Islands","reading":"3.43","utc":"2026-12-28T17:55:04.220000+00:00","lon":-65.1505,"lat":19.2163333333333}
+{"id":"tx2026zntsph","source":"USGS","place":"10 km SSE of Midland, Texas","reading":"3.1","utc":"2026-12-28T14:22:26.726000+00:00","lon":-102.054,"lat":31.902}
 {"id":"us7000u8xk","source":"USGS","place":"27 km W of Fry, Greece","reading":"4.3","utc":"2026-12-28T00:29:07.949000+00:00","lon":26.6232,"lat":35.4133}
 {"id":"us7000u8y2","source":"USGS","place":"Chagos Archipelago region","reading":"4.6","utc":"2026-12-28T01:37:14.901000+00:00","lon":68.7262,"lat":-5.3502}
 {"id":"us7000u8y8","source":"USGS","place":"24 km WSW of Apongo, Peru","reading":"4.6","utc":"2026-12-28T02:10:39.402000+00:00","lon":-74.1448,"lat":-14.0998}
@@ -16,3 +23,13 @@
 {"id":"us7000u8z1","source":"USGS","place":"295 km E of Levuka, Fiji","reading":"5.6","utc":"2026-12-28T07:08:44.591000+00:00","lon":-177.8961,"lat":-17.9939}
 {"id":"us7000u8z2","source":"USGS","place":"27 km NNW of Coquimbo, Chile","reading":"4.5","utc":"2026-12-28T07:21:05.135000+00:00","lon":-71.4942,"lat":-29.7404}
 {"id":"us7000u8zh","source":"USGS","place":"122 km E of Kokopo, Papua New Guinea","reading":"4.4","utc":"2026-12-28T08:44:07.909000+00:00","lon":153.3747,"lat":-4.3142}
+{"id":"us7000u8zv","source":"USGS","place":"37 km WNW of Fry, Greece","reading":"5","utc":"2026-12-28T10:27:14.919000+00:00","lon":26.5551,"lat":35.572}
+{"id":"us7000u8zy","source":"USGS","place":"289 km ESE of Attu Station, Alaska","reading":"4.5","utc":"2026-12-28T11:03:54.130000+00:00","lon":176.8934,"lat":51.5955}
+{"id":"us7000u8zz","source":"USGS","place":"29 km W of Fry, Greece","reading":"5","utc":"2026-12-28T11:26:32.865000+00:00","lon":26.6019,"lat":35.4687}
+{"id":"us7000u900","source":"USGS","place":"87 km SE of Unalaska, Alaska","reading":"4.1","utc":"2026-12-28T11:27:59.379000+00:00","lon":-165.5665,"lat":53.3349}
+{"id":"us7000u90m","source":"USGS","place":"Fiji region","reading":"4.9","utc":"2026-12-28T14:25:23.613000+00:00","lon":-178.5066,"lat":-21.0791}
+{"id":"us7000u91j","source":"USGS","place":"18 km ESE of Jurm, Afghanistan","reading":"4.5","utc":"2026-12-28T17:47:07.498000+00:00","lon":71.0275,"lat":36.8105}
+{"id":"us7000u91t","source":"USGS","place":"61 km WSW of Ternate, Indonesia","reading":"5.1","utc":"2026-12-28T18:45:33.494000+00:00","lon":126.9013,"lat":0.5208}
+{"id":"us7000u921","source":"USGS","place":"153 km NNW of Caluula, Somalia","reading":"4.7","utc":"2026-12-28T19:28:21.711000+00:00","lon":50.3283,"lat":13.291}
+{"id":"us7000u928","source":"USGS","place":"86 km SSW of Acajutla, El Salvador","reading":"5.3","utc":"2026-12-28T19:48:14.766000+00:00","lon":-90.1782,"lat":12.8949}
+{"id":"uu80168866","source":"USGS","place":"17 km NE of Milford, Utah","reading":"2.97","utc":"2026-12-28T15:39:49.100000+00:00","lon":-112.881,"lat":38.5215}
