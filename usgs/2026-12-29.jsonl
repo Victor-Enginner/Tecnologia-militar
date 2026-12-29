@@ -1,3 +1,14 @@
+{"id":"aka2026zssmyl","source":"USGS","place":"60 km SSE of Atka, Alaska","reading":"3.1","utc":"2026-12-29T01:17:31.732000+00:00","lon":-173.71,"lat":51.742}
+{"id":"aka2026ztinxp","source":"USGS","place":"79 km N of Eagle, Alaska","reading":"3.1","utc":"2026-12-29T09:17:57.332000+00:00","lon":-141.228,"lat":65.501}
+{"id":"aka2026ztlwcj","source":"USGS","place":"59 km NNW of Karluk, Alaska","reading":"2.7","utc":"2026-12-29T10:57:47.616000+00:00","lon":-154.733,"lat":58.082}
+{"id":"ci41381831","source":"USGS","place":"9 km WSW of Hermosa Beach, CA","reading":"3.1","utc":"2026-12-29T09:31:03.230000+00:00","lon":-118.48666,"lat":33.8375}
+{"id":"ci41381847","source":"USGS","place":"44 km ENE of Ensenada, B.C., MX","reading":"3.43","utc":"2026-12-29T09:36:52.340000+00:00","lon":-116.16683,"lat":31.978}
 {"id":"hv75091072","source":"USGS","place":"7 km SW of Volcano, Hawaii","reading":"2.54","utc":"2026-12-29T02:41:27.140000+00:00","lon":-155.294494628906,"lat":19.3999996185303}
+{"id":"hv75091157","source":"USGS","place":"11 km E of Pāhala, Hawaii","reading":"2.64","utc":"2026-12-29T05:09:20.400000+00:00","lon":-155.373840332031,"lat":19.199499130249}
+{"id":"pr71542428","source":"USGS","place":"41 km NNW of San Antonio, Puerto Rico","reading":"2.93","utc":"2026-12-29T07:35:52.470000+00:00","lon":-67.296,"lat":18.8143333333333}
 {"id":"us7000u933","source":"USGS","place":"25 km SE of Khorugh, Tajikistan","reading":"4.2","utc":"2026-12-29T00:05:24.449000+00:00","lon":71.7786,"lat":37.3475}
 {"id":"us7000u93a","source":"USGS","place":"Southwest Indian Ridge","reading":"4.7","utc":"2026-12-29T01:08:14.392000+00:00","lon":58.3322,"lat":-31.2929}
+{"id":"us7000u94w","source":"USGS","place":"southern Mid-Atlantic Ridge","reading":"5","utc":"2026-12-29T04:46:17.367000+00:00","lon":-13.7961,"lat":-14.2084}
+{"id":"us7000u95x","source":"USGS","place":"12 km ESE of Puente Alto, Chile","reading":"4.4","utc":"2026-12-29T07:33:25.127000+00:00","lon":-70.4546,"lat":-33.6588}
+{"id":"us7000u96g","source":"USGS","place":"6 km NNW of Cepitá, Colombia","reading":"4.6","utc":"2026-12-29T08:50:21.234000+00:00","lon":-72.9947,"lat":6.8046}
+{"id":"us7000u96k","source":"USGS","place":"167 km SSW of Severo-Kuril’sk, Russia","reading":"4.6","utc":"2026-12-29T08:59:11.106000+00:00","lon":155.5883,"lat":49.2113}

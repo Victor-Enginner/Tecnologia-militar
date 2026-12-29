@@ -7,7 +7,10 @@
 {"id":"aka2026zrizcp","source":"USGS","place":"106 km SE of Ugashik, Alaska","reading":"2.5","utc":"2026-12-28T07:32:02.425000+00:00","lon":-156.08,"lat":56.879}
 {"id":"aka2026zrqwyn","source":"USGS","place":"80 km S of Kokhanok, Alaska","reading":"3.1","utc":"2026-12-28T11:29:48.149000+00:00","lon":-154.78,"lat":58.715}
 {"id":"aka2026zrrzsq","source":"USGS","place":"61 km W of Anchor Point, Alaska","reading":"2.7","utc":"2026-12-28T12:02:47.874000+00:00","lon":-152.926,"lat":59.732}
+{"id":"aka2026zrssrz","source":"USGS","place":"113 km ESE of Akutan, Alaska","reading":"3.1","utc":"2026-12-28T12:24:32.983000+00:00","lon":-164.158,"lat":53.785}
+{"id":"aka2026zrtafa","source":"USGS","place":"116 km ESE of Akutan, Alaska","reading":"2.9","utc":"2026-12-28T12:33:09.221000+00:00","lon":-164.126,"lat":53.76}
 {"id":"aka2026zrurzv","source":"USGS","place":"51 km S of Kokhanok, Alaska","reading":"2.6","utc":"2026-12-28T13:23:41.017000+00:00","lon":-154.79,"lat":58.975}
+{"id":"aka2026zsoifg","source":"USGS","place":"110 km SSE of Sand Point, Alaska","reading":"3.1","utc":"2026-12-28T23:11:55.788000+00:00","lon":-159.834,"lat":54.417}
 {"id":"ci41381455","source":"USGS","place":"6 km NNW of Delta, B.C., MX","reading":"3.18","utc":"2026-12-28T13:33:26.970000+00:00","lon":-115.22134,"lat":32.4045}
 {"id":"nc75484881","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.93","utc":"2026-12-28T00:10:02.730000+00:00","lon":-121.954002380371,"lat":37.7936668395996}
 {"id":"nc75484906","source":"USGS","place":"2 km NE of San Ramon, CA","reading":"2.54","utc":"2026-12-28T00:25:09.140000+00:00","lon":-121.956169128418,"lat":37.7923316955566}
