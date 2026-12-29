@@ -13,6 +13,7 @@
 {"id":"nc75484906","source":"USGS","place":"2 km NE of San Ramon, CA","reading":"2.54","utc":"2026-12-28T00:25:09.140000+00:00","lon":-121.956169128418,"lat":37.7923316955566}
 {"id":"pr71542383","source":"USGS","place":"72 km S of Guánica, Puerto Rico","reading":"2.96","utc":"2026-12-28T14:10:06.200000+00:00","lon":-66.9613333333333,"lat":17.3143333333333}
 {"id":"pr71542388","source":"USGS","place":"99 km NNW of Charlotte Amalie, U.S. Virgin Islands","reading":"3.43","utc":"2026-12-28T17:55:04.220000+00:00","lon":-65.1505,"lat":19.2163333333333}
+{"id":"pr71542413","source":"USGS","place":"2 km WSW of Aguas Buenas, Puerto Rico","reading":"2.61","utc":"2026-12-28T23:55:54.600000+00:00","lon":-66.1261666666667,"lat":18.2515}
 {"id":"tx2026zntsph","source":"USGS","place":"10 km SSE of Midland, Texas","reading":"3.1","utc":"2026-12-28T14:22:26.726000+00:00","lon":-102.054,"lat":31.902}
 {"id":"us7000u8xk","source":"USGS","place":"27 km W of Fry, Greece","reading":"4.3","utc":"2026-12-28T00:29:07.949000+00:00","lon":26.6232,"lat":35.4133}
 {"id":"us7000u8y2","source":"USGS","place":"Chagos Archipelago region","reading":"4.6","utc":"2026-12-28T01:37:14.901000+00:00","lon":68.7262,"lat":-5.3502}
@@ -32,4 +33,5 @@
 {"id":"us7000u91t","source":"USGS","place":"61 km WSW of Ternate, Indonesia","reading":"5.1","utc":"2026-12-28T18:45:33.494000+00:00","lon":126.9013,"lat":0.5208}
 {"id":"us7000u921","source":"USGS","place":"153 km NNW of Caluula, Somalia","reading":"4.7","utc":"2026-12-28T19:28:21.711000+00:00","lon":50.3283,"lat":13.291}
 {"id":"us7000u928","source":"USGS","place":"86 km SSW of Acajutla, El Salvador","reading":"5.3","utc":"2026-12-28T19:48:14.766000+00:00","lon":-90.1782,"lat":12.8949}
+{"id":"us7000u92r","source":"USGS","place":"29 km SE of Jurm, Afghanistan","reading":"4.2","utc":"2026-12-28T21:42:14.206000+00:00","lon":71.0243,"lat":36.6422}
 {"id":"uu80168866","source":"USGS","place":"17 km NE of Milford, Utah","reading":"2.97","utc":"2026-12-28T15:39:49.100000+00:00","lon":-112.881,"lat":38.5215}
