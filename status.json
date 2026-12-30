@@ -1,30 +1,30 @@
 {
   "INPE": {
-    "attempt": "2026-12-29T19:06:16.773446+00:00",
-    "success": "2026-12-29T19:06:16.773446+00:00",
-    "day": "2026-12-29",
-    "count": 3485,
+    "attempt": "2026-12-30T00:29:07.803163+00:00",
+    "success": "2026-12-30T00:29:07.803163+00:00",
+    "day": "2026-12-30",
+    "count": 0,
     "error": null,
-    "latest": "2026-12-29T18:40:00+00:00",
-    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261229.csv"
+    "latest": null,
+    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261230.csv"
   },
   "USGS": {
-    "attempt": "2026-12-29T19:06:16.773446+00:00",
-    "success": "2026-12-29T19:06:16.773446+00:00",
-    "day": "2026-12-29",
-    "count": 31,
+    "attempt": "2026-12-30T00:29:07.803163+00:00",
+    "success": "2026-12-30T00:29:07.803163+00:00",
+    "day": "2026-12-30",
+    "count": 34,
     "error": null,
-    "latest": "2026-12-29T17:01:53.715000+00:00",
+    "latest": "2026-12-29T23:55:54.670000+00:00",
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
   },
   "INPE_PREV": {
-    "attempt": "2026-12-29T03:36:23.959212+00:00",
-    "success": "2026-12-29T03:36:23.959212+00:00",
-    "day": "2026-12-28",
-    "count": 8483,
+    "attempt": "2026-12-30T00:29:07.803163+00:00",
+    "success": "2026-12-30T00:29:07.803163+00:00",
+    "day": "2026-12-29",
+    "count": 9265,
     "error": null,
-    "latest": "2026-12-28T23:50:00+00:00",
-    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261228.csv"
+    "latest": "2026-12-29T22:40:00+00:00",
+    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261229.csv"
   },
   "files": {
     "INPE": {
@@ -37,7 +37,8 @@
       "2026-12-26": 7972,
       "2026-12-27": 5653,
       "2026-12-28": 8483,
-      "2026-12-29": 3485
+      "2026-12-29": 9265,
+      "2026-12-30": 0
     },
     "USGS": {
       "2026-12-20": 19,
@@ -49,7 +50,8 @@
       "2026-12-26": 39,
       "2026-12-27": 43,
       "2026-12-28": 40,
-      "2026-12-29": 27
+      "2026-12-29": 37,
+      "2026-12-30": 0
     }
   }
 }

@@ -1,5 +1,8 @@
 {"id":"aka2026zssmyl","source":"USGS","place":"60 km SSE of Atka, Alaska","reading":"3.1","utc":"2026-12-29T01:17:31.732000+00:00","lon":-173.71,"lat":51.742}
+{"id":"aka2026ztathf","source":"USGS","place":"129 km WSW of Adak, Alaska","reading":"3.3","utc":"2026-12-29T05:24:41.796000+00:00","lon":-178.391,"lat":51.471}
+{"id":"aka2026ztfqul","source":"USGS","place":"296 km ESE of Attu Station, Alaska","reading":"3.8","utc":"2026-12-29T07:51:47.323000+00:00","lon":177.081,"lat":51.665}
 {"id":"aka2026ztinxp","source":"USGS","place":"79 km N of Eagle, Alaska","reading":"3.1","utc":"2026-12-29T09:17:57.332000+00:00","lon":-141.228,"lat":65.501}
+{"id":"aka2026ztjdid","source":"USGS","place":"95 km SE of King Cove, Alaska","reading":"3.7","utc":"2026-12-29T09:36:11.684000+00:00","lon":-161.453,"lat":54.364}
 {"id":"aka2026ztlwcj","source":"USGS","place":"59 km NNW of Karluk, Alaska","reading":"2.7","utc":"2026-12-29T10:57:47.616000+00:00","lon":-154.733,"lat":58.082}
 {"id":"aka2026ztntze","source":"USGS","place":"119 km WSW of Covenant Life, Alaska","reading":"2.6","utc":"2026-12-29T11:55:13.469000+00:00","lon":-137.888,"lat":58.922}
 {"id":"aka2026ztqxhc","source":"USGS","place":"36 km W of Kalifornsky, Alaska","reading":"2.9","utc":"2026-12-29T13:29:06.346000+00:00","lon":-151.959,"lat":60.446}
@@ -11,17 +14,24 @@
 {"id":"ci41381847","source":"USGS","place":"44 km ENE of Ensenada, B.C., MX","reading":"3.43","utc":"2026-12-29T09:36:52.340000+00:00","lon":-116.16683,"lat":31.978}
 {"id":"hv75091072","source":"USGS","place":"7 km SW of Volcano, Hawaii","reading":"2.54","utc":"2026-12-29T02:41:27.140000+00:00","lon":-155.294494628906,"lat":19.3999996185303}
 {"id":"hv75091157","source":"USGS","place":"11 km E of Pāhala, Hawaii","reading":"2.64","utc":"2026-12-29T05:09:20.400000+00:00","lon":-155.373840332031,"lat":19.199499130249}
+{"id":"nc75485551","source":"USGS","place":"11 km NNW of Hollister, CA","reading":"2.45","utc":"2026-12-29T19:47:27.160000+00:00","lon":-121.436996459961,"lat":36.9446678161621}
 {"id":"pr2026363000","source":"USGS","place":"148 km NNW of The Valley, Anguilla","reading":"3.75","utc":"2026-12-29T15:02:52+00:00","lon":-63.5113,"lat":19.4838}
 {"id":"pr71542428","source":"USGS","place":"41 km NNW of San Antonio, Puerto Rico","reading":"2.93","utc":"2026-12-29T07:35:52.470000+00:00","lon":-67.296,"lat":18.8143333333333}
+{"id":"pr71542453","source":"USGS","place":"0 km NNW of Guánica, Puerto Rico","reading":"2.86","utc":"2026-12-29T23:39:51.820000+00:00","lon":-66.9101666666667,"lat":17.9778333333333}
+{"id":"pr71542488","source":"USGS","place":"4 km SSE of Indios, Puerto Rico","reading":"2.5","utc":"2026-12-29T23:55:54.670000+00:00","lon":-66.797,"lat":17.9563333333333}
 {"id":"us7000u933","source":"USGS","place":"25 km SE of Khorugh, Tajikistan","reading":"4.2","utc":"2026-12-29T00:05:24.449000+00:00","lon":71.7786,"lat":37.3475}
 {"id":"us7000u93a","source":"USGS","place":"Southwest Indian Ridge","reading":"4.7","utc":"2026-12-29T01:08:14.392000+00:00","lon":58.3322,"lat":-31.2929}
 {"id":"us7000u94w","source":"USGS","place":"southern Mid-Atlantic Ridge","reading":"5","utc":"2026-12-29T04:46:17.367000+00:00","lon":-13.7961,"lat":-14.2084}
-{"id":"us7000u95t","source":"USGS","place":"37 km ESE of Panguipulli, Chile","reading":"3.9","utc":"2026-12-29T07:21:02.068000+00:00","lon":-71.9652,"lat":-39.826}
+{"id":"us7000u95t","source":"USGS","place":"36 km SE of Panguipulli, Chile","reading":"3.9","utc":"2026-12-29T07:21:02.237000+00:00","lon":-71.9867,"lat":-39.8344}
 {"id":"us7000u95x","source":"USGS","place":"12 km ESE of Puente Alto, Chile","reading":"4.4","utc":"2026-12-29T07:33:25.127000+00:00","lon":-70.4546,"lat":-33.6588}
 {"id":"us7000u96g","source":"USGS","place":"6 km NNW of Cepitá, Colombia","reading":"4.6","utc":"2026-12-29T08:50:21.234000+00:00","lon":-72.9947,"lat":6.8046}
 {"id":"us7000u96k","source":"USGS","place":"167 km SSW of Severo-Kuril’sk, Russia","reading":"4.6","utc":"2026-12-29T08:59:11.106000+00:00","lon":155.5883,"lat":49.2113}
 {"id":"us7000u96w","source":"USGS","place":"72 km N of Eagle, Alaska","reading":"2.5","utc":"2026-12-29T10:21:19.977000+00:00","lon":-141.254,"lat":65.4353}
 {"id":"us7000u97g","source":"USGS","place":"48 km E of ‘Ohonua, Tonga","reading":"5.3","utc":"2026-12-29T13:17:41.976000+00:00","lon":-174.4942,"lat":-21.3759}
+{"id":"us7000u97k","source":"USGS","place":"76 km S of Amahai, Indonesia","reading":"4.1","utc":"2026-12-29T13:55:01.796000+00:00","lon":128.9282,"lat":-4.0357}
 {"id":"us7000u97r","source":"USGS","place":"42 km SSE of Shikotan, Russia","reading":"4.3","utc":"2026-12-29T15:00:03.655000+00:00","lon":146.8711,"lat":43.428}
 {"id":"us7000u97x","source":"USGS","place":"Bonin Islands, Japan region","reading":"4.5","utc":"2026-12-29T16:03:36.896000+00:00","lon":142.87,"lat":27.4162}
 {"id":"us7000u983","source":"USGS","place":"103 km W of Lata, Solomon Islands","reading":"5","utc":"2026-12-29T17:01:53.715000+00:00","lon":164.8563,"lat":-10.6589}
+{"id":"us7000u98q","source":"USGS","place":"south of the Fiji Islands","reading":"4.3","utc":"2026-12-29T19:21:33.938000+00:00","lon":-179.0639,"lat":-24.9924}
+{"id":"us7000u99p","source":"USGS","place":"248 km NW of Tobelo, Indonesia","reading":"4.4","utc":"2026-12-29T22:40:50.903000+00:00","lon":126.4474,"lat":3.3405}
+{"id":"us7000u99t","source":"USGS","place":"South Sandwich Islands region","reading":"4.9","utc":"2026-12-29T23:12:44.433000+00:00","lon":-25.9346,"lat":-60.7182}
