@@ -14,6 +14,7 @@
 {"id":"aka2026zvlcdh","source":"USGS","place":"182 km WSW of Adak, Alaska","reading":"3","utc":"2026-12-30T12:34:10.760000+00:00","lon":-178.964,"lat":51.107}
 {"id":"aka2026zvlevm","source":"USGS","place":"52 km SSE of Nikolski, Alaska","reading":"2.9","utc":"2026-12-30T12:37:11.275000+00:00","lon":-168.493,"lat":52.525}
 {"id":"aka2026zvmqrr","source":"USGS","place":"63 km W of Karluk, Alaska","reading":"3.2","utc":"2026-12-30T13:20:49.701000+00:00","lon":-155.502,"lat":57.635}
+{"id":"aka2026zvnimi","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3","utc":"2026-12-30T13:41:22.296000+00:00","lon":177.428,"lat":51.903}
 {"id":"aka2026zvqqkh","source":"USGS","place":"98 km SE of Akutan, Alaska","reading":"2.8","utc":"2026-12-30T15:20:33.761000+00:00","lon":-164.784,"lat":53.477}
 {"id":"aka2026zvqqyr","source":"USGS","place":"23 km SSW of Egegik, Alaska","reading":"2.8","utc":"2026-12-30T15:21:06.825000+00:00","lon":-157.565,"lat":58.027}
 {"id":"aka2026zvrmux","source":"USGS","place":"67 km SE of Kokhanok, Alaska","reading":"2.5","utc":"2026-12-30T15:46:17.350000+00:00","lon":-153.91,"lat":59.025}
@@ -21,9 +22,14 @@
 {"id":"aka2026zvsqle","source":"USGS","place":"151 km SW of Adak, Alaska","reading":"2.7","utc":"2026-12-30T16:20:26.784000+00:00","lon":-178.421,"lat":51.086}
 {"id":"aka2026zvtdys","source":"USGS","place":"43 km SSW of Karluk, Alaska","reading":"2.5","utc":"2026-12-30T16:36:03.670000+00:00","lon":-154.821,"lat":57.236}
 {"id":"aka2026zvybij","source":"USGS","place":"46 km SSW of Glacier View, Alaska","reading":"2.5","utc":"2026-12-30T19:02:58.888000+00:00","lon":-147.939,"lat":61.417}
+{"id":"aka2026zvzqno","source":"USGS","place":"71 km SSE of Adak, Alaska","reading":"2.6","utc":"2026-12-30T19:50:29.306000+00:00","lon":-176.131,"lat":51.316}
 {"id":"aka2026zwardo","source":"USGS","place":"37 km W of Anchor Point, Alaska","reading":"2.7","utc":"2026-12-30T20:21:05.641000+00:00","lon":-152.49,"lat":59.767}
 {"id":"aka2026zwdtug","source":"USGS","place":"91 km SSE of Akutan, Alaska","reading":"2.7","utc":"2026-12-30T21:54:11.256000+00:00","lon":-165.16,"lat":53.397}
+{"id":"aka2026zwdwzu","source":"USGS","place":"107 km SE of Akutan, Alaska","reading":"3.3","utc":"2026-12-30T21:58:14.183000+00:00","lon":-164.539,"lat":53.504}
 {"id":"aka2026zweahn","source":"USGS","place":"75 km SSE of Unalaska, Alaska","reading":"2.6","utc":"2026-12-30T22:01:38.279000+00:00","lon":-166.036,"lat":53.261}
+{"id":"aka2026zwfeel","source":"USGS","place":"79 km S of False Pass, Alaska","reading":"2.8","utc":"2026-12-30T22:36:10.529000+00:00","lon":-163.496,"lat":54.144}
+{"id":"aka2026zwfpph","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.9","utc":"2026-12-30T22:49:25.566000+00:00","lon":178.736,"lat":51.395}
+{"id":"aka2026zwgvzb","source":"USGS","place":"210 km WSW of Adak, Alaska","reading":"2.9","utc":"2026-12-30T23:26:40.225000+00:00","lon":-179.533,"lat":51.305}
 {"id":"nc75485636","source":"USGS","place":"3 km ENE of San Ramon, CA","reading":"2.87","utc":"2026-12-30T03:42:14.970000+00:00","lon":-121.949165344238,"lat":37.7946662902832}
 {"id":"nc75485641","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.78","utc":"2026-12-30T03:42:20.630000+00:00","lon":-121.950164794922,"lat":37.7971649169922}
 {"id":"nc75485781","source":"USGS","place":"11 km NNW of Laytonville, CA","reading":"2.54","utc":"2026-12-30T12:59:04.710000+00:00","lon":-123.532333374023,"lat":39.783332824707}

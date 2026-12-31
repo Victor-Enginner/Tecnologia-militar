@@ -1,2 +1,22 @@
-{"id":"aka2026zwjsxw","source":"USGS","place":"55 km ESE of King Salmon, Alaska","reading":"3.5","utc":"2026-12-31T00:53:09.521000+00:00","lon":-155.832,"lat":58.437}
+{"id":"aka2026zwitar","source":"USGS","place":"93 km SSE of Akutan, Alaska","reading":"2.7","utc":"2026-12-31T00:23:15.864000+00:00","lon":-165.187,"lat":53.372}
+{"id":"aka2026zwjsxw","source":"USGS","place":"55 km ESE of King Salmon, Alaska","reading":"3.5","utc":"2026-12-31T00:53:09.615000+00:00","lon":-155.84,"lat":58.444}
+{"id":"aka2026zwjvsg","source":"USGS","place":"236 km WSW of Adak, Alaska","reading":"3.3","utc":"2026-12-31T00:56:20.336000+00:00","lon":-179.998,"lat":51.486}
+{"id":"aka2026zwnzhu","source":"USGS","place":"38 km SSE of Funny River, Alaska","reading":"2.6","utc":"2026-12-31T03:00:25.413000+00:00","lon":-150.443,"lat":60.197}
+{"id":"aka2026zwqgfh","source":"USGS","place":"26 km SSW of Nanwalek, Alaska","reading":"2.6","utc":"2026-12-31T04:08:22.806000+00:00","lon":-152.025,"lat":59.126}
+{"id":"aka2026zwrhra","source":"USGS","place":"55 km ENE of Pedro Bay, Alaska","reading":"2.6","utc":"2026-12-31T04:39:56.735000+00:00","lon":-153.227,"lat":60.01}
+{"id":"aka2026zwsxek","source":"USGS","place":"73 km ENE of Port Alsworth, Alaska","reading":"2.6","utc":"2026-12-31T05:27:52.978000+00:00","lon":-153.013,"lat":60.341}
+{"id":"aka2026zwtjxe","source":"USGS","place":"37 km NNW of Paxson, Alaska","reading":"2.5","utc":"2026-12-31T05:42:33.887000+00:00","lon":-145.848,"lat":63.406}
+{"id":"aka2026zwvbpq","source":"USGS","place":"37 km NNW of Valdez, Alaska","reading":"3.9","utc":"2026-12-31T06:32:58.593000+00:00","lon":-146.57,"lat":61.453}
+{"id":"ci41382367","source":"USGS","place":"10 km WSW of Manhattan Beach, CA","reading":"3.16","utc":"2026-12-31T04:30:37.050000+00:00","lon":-118.50517,"lat":33.84033}
 {"id":"hv75091952","source":"USGS","place":"2 km SW of Pāhala, Hawaii","reading":"2.53","utc":"2026-12-31T00:17:48.630000+00:00","lon":-155.4945,"lat":19.1808333333333}
+{"id":"nc75486026","source":"USGS","place":"3 km ESE of The Geysers, CA","reading":"2.67","utc":"2026-12-31T02:27:49.260000+00:00","lon":-122.729835510254,"lat":38.7641677856445}
+{"id":"pr71542618","source":"USGS","place":"3 km E of Maria Antonia, Puerto Rico","reading":"3.34","utc":"2026-12-31T03:16:04.520000+00:00","lon":-66.8573333333333,"lat":17.977}
+{"id":"us7000u9hi","source":"USGS","place":"28 km WNW of La Ligua, Chile","reading":"4.1","utc":"2026-12-31T00:15:36.703000+00:00","lon":-71.5172,"lat":-32.3645}
+{"id":"us7000u9hn","source":"USGS","place":"273 km E of Levuka, Fiji","reading":"4.6","utc":"2026-12-31T00:36:12.002000+00:00","lon":-178.1052,"lat":-17.9585}
+{"id":"us7000u9hu","source":"USGS","place":"Southwest Indian Ridge","reading":"4.5","utc":"2026-12-31T02:06:04.773000+00:00","lon":58.3831,"lat":-31.2906}
+{"id":"us7000u9hv","source":"USGS","place":"144 km S of Boyolangu, Indonesia","reading":"6","utc":"2026-12-31T02:17:00.127000+00:00","lon":111.8264,"lat":-9.4194}
+{"id":"us7000u9jb","source":"USGS","place":"15 km SSW of Methóni, Greece","reading":"4.6","utc":"2026-12-31T04:49:38.826000+00:00","lon":21.6329,"lat":36.693}
+{"id":"us7000u9jm","source":"USGS","place":"7 km ENE of Palaiá Epídavros, Greece","reading":"4.3","utc":"2026-12-31T06:05:34.897000+00:00","lon":23.2284,"lat":37.6731}
+{"id":"us7000u9k0","source":"USGS","place":"23 km ESE of Flor de Cacao, Mexico","reading":"4.7","utc":"2026-12-31T06:44:19.787000+00:00","lon":-90.2528,"lat":16.0463}
+{"id":"us7000u9k8","source":"USGS","place":"68 km SSW of Adak, Alaska","reading":"2.8","utc":"2026-12-31T05:46:47.370000+00:00","lon":-176.974,"lat":51.2923}
+{"id":"us7000u9ke","source":"USGS","place":"127 km NNE of Savannah Bight, Honduras","reading":"4.3","utc":"2026-12-31T07:47:42.677000+00:00","lon":-85.2235,"lat":17.4359}
