@@ -73,3 +73,5 @@
 {"id":"us7000u9g2","source":"USGS","place":"283 km ESE of Attu Station, Alaska","reading":"3.2","utc":"2026-12-30T17:23:40.011000+00:00","lon":177.1747,"lat":52.098}
 {"id":"us7000u9gl","source":"USGS","place":"81 km SSE of Akutan, Alaska","reading":"3.3","utc":"2026-12-30T21:19:52.347000+00:00","lon":-165.2342,"lat":53.4712}
 {"id":"us7000u9gt","source":"USGS","place":"239 km WSW of Adak, Alaska","reading":"2.8","utc":"2026-12-30T21:59:35.421000+00:00","lon":179.9676,"lat":51.4621}
+{"id":"us7000u9jp","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.7","utc":"2026-12-30T22:49:25.469000+00:00","lon":178.7404,"lat":51.4113}
+{"id":"us7000u9jt","source":"USGS","place":"71 km S of False Pass, Alaska","reading":"2.6","utc":"2026-12-30T22:36:11.760000+00:00","lon":-163.5887,"lat":54.2201}

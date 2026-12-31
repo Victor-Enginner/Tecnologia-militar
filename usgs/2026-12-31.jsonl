@@ -7,9 +7,36 @@
 {"id":"aka2026zwsxek","source":"USGS","place":"73 km ENE of Port Alsworth, Alaska","reading":"2.6","utc":"2026-12-31T05:27:52.978000+00:00","lon":-153.013,"lat":60.341}
 {"id":"aka2026zwtjxe","source":"USGS","place":"37 km NNW of Paxson, Alaska","reading":"2.5","utc":"2026-12-31T05:42:33.887000+00:00","lon":-145.848,"lat":63.406}
 {"id":"aka2026zwvbpq","source":"USGS","place":"37 km NNW of Valdez, Alaska","reading":"3.9","utc":"2026-12-31T06:32:58.593000+00:00","lon":-146.57,"lat":61.453}
-{"id":"aka2026zxltmq","source":"USGS","place":"67 km ESE of Denali National Park, Alaska","reading":"2.7","utc":"2026-12-31T14:53:32.831000+00:00","lon":-150.495,"lat":63.286}
-{"id":"aka2026zxpgkk","source":"USGS","place":"36 km NW of Petersville, Alaska","reading":"2.6","utc":"2026-12-31T16:38:12.267000+00:00","lon":-151.203,"lat":62.755}
+{"id":"aka2026zwygpy","source":"USGS","place":"85 km NNW of Aleneva, Alaska","reading":"2.5","utc":"2026-12-31T08:08:44.109000+00:00","lon":-153.621,"lat":58.729}
+{"id":"aka2026zwyyrw","source":"USGS","place":"40 km SW of Nanwalek, Alaska","reading":"2.6","utc":"2026-12-31T08:29:34.604000+00:00","lon":-152.484,"lat":59.136}
+{"id":"aka2026zwzeqi","source":"USGS","place":"102 km N of Yakutat, Alaska","reading":"2.6","utc":"2026-12-31T08:36:25.079000+00:00","lon":-139.553,"lat":60.462}
+{"id":"aka2026zwzske","source":"USGS","place":"92 km SSE of Akutan, Alaska","reading":"2.5","utc":"2026-12-31T08:52:23.869000+00:00","lon":-165.198,"lat":53.379}
+{"id":"aka2026zwztmk","source":"USGS","place":"240 km ESE of Chiniak, Alaska","reading":"3.9","utc":"2026-12-31T08:53:40.257000+00:00","lon":-148.672,"lat":56.712}
+{"id":"aka2026zxboit","source":"USGS","place":"36 km NNE of Chenega, Alaska","reading":"2.6","utc":"2026-12-31T09:47:35.137000+00:00","lon":-147.812,"lat":60.377}
+{"id":"aka2026zxbssn","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.8","utc":"2026-12-31T09:52:38.369000+00:00","lon":178.741,"lat":51.382}
+{"id":"aka2026zxcjcu","source":"USGS","place":"104 km SE of Akutan, Alaska","reading":"3","utc":"2026-12-31T10:11:36.464000+00:00","lon":-164.558,"lat":53.537}
+{"id":"aka2026zxejej","source":"USGS","place":"95 km SSE of Sand Point, Alaska","reading":"2.9","utc":"2026-12-31T11:11:14.202000+00:00","lon":-159.907,"lat":54.546}
+{"id":"aka2026zxewep","source":"USGS","place":"60 km SSE of Atka, Alaska","reading":"3","utc":"2026-12-31T11:26:42.347000+00:00","lon":-173.834,"lat":51.699}
+{"id":"aka2026zxfdrx","source":"USGS","place":"41 km S of False Pass, Alaska","reading":"2.5","utc":"2026-12-31T11:35:13.978000+00:00","lon":-163.294,"lat":54.486}
+{"id":"aka2026zxjlqu","source":"USGS","place":"5 km NNE of Nikolaevsk, Alaska","reading":"2.6","utc":"2026-12-31T13:44:23.172000+00:00","lon":-151.59,"lat":59.858}
+{"id":"aka2026zxkyiw","source":"USGS","place":"39 km SW of Karluk, Alaska","reading":"2.5","utc":"2026-12-31T14:29:10.188000+00:00","lon":-154.84,"lat":57.278}
+{"id":"aka2026zxltmq","source":"USGS","place":"66 km ESE of Denali National Park, Alaska","reading":"2.8","utc":"2026-12-31T14:53:32.724000+00:00","lon":-150.506,"lat":63.293}
+{"id":"aka2026zxmhvv","source":"USGS","place":"52 km ESE of Cordova, Alaska","reading":"2.5","utc":"2026-12-31T15:09:57.361000+00:00","lon":-144.92,"lat":60.31}
+{"id":"aka2026zxodar","source":"USGS","place":"98 km SSE of Sand Point, Alaska","reading":"2.6","utc":"2026-12-31T16:04:23.624000+00:00","lon":-160.169,"lat":54.469}
+{"id":"aka2026zxounr","source":"USGS","place":"47 km E of Yakutat, Alaska","reading":"2.9","utc":"2026-12-31T16:24:33.392000+00:00","lon":-138.907,"lat":59.622}
+{"id":"aka2026zxpgkk","source":"USGS","place":"36 km NW of Petersville, Alaska","reading":"2.7","utc":"2026-12-31T16:38:12.184000+00:00","lon":-151.207,"lat":62.758}
+{"id":"aka2026zxqghw","source":"USGS","place":"21 km NNW of Willow, Alaska","reading":"2.6","utc":"2026-12-31T17:08:08.197000+00:00","lon":-150.149,"lat":61.933}
+{"id":"aka2026zxqisp","source":"USGS","place":"38 km WSW of Healy, Alaska","reading":"2.5","utc":"2026-12-31T17:10:58.239000+00:00","lon":-149.713,"lat":63.745}
+{"id":"aka2026zxrouj","source":"USGS","place":"55 km E of Chase, Alaska","reading":"2.6","utc":"2026-12-31T17:47:53.216000+00:00","lon":-149.043,"lat":62.54}
+{"id":"aka2026zxsdwj","source":"USGS","place":"16 km SSE of Valdez, Alaska","reading":"2.7","utc":"2026-12-31T18:05:16.727000+00:00","lon":-146.222,"lat":60.997}
+{"id":"aka2026zxspps","source":"USGS","place":"110 km ESE of Akutan, Alaska","reading":"2.8","utc":"2026-12-31T18:18:50.981000+00:00","lon":-164.257,"lat":53.713}
+{"id":"aka2026zxtabi","source":"USGS","place":"56 km S of Ivanof Bay, Alaska","reading":"2.5","utc":"2026-12-31T18:34:44.009000+00:00","lon":-159.318,"lat":55.404}
+{"id":"aka2026zxtdyz","source":"USGS","place":"84 km SSW of Cordova, Alaska","reading":"2.8","utc":"2026-12-31T18:35:22.967000+00:00","lon":-146.253,"lat":59.827}
+{"id":"aka2026zxvnfz","source":"USGS","place":"36 km E of Pedro Bay, Alaska","reading":"2.6","utc":"2026-12-31T19:46:04.151000+00:00","lon":-153.45,"lat":59.791}
+{"id":"aka2026zxxirh","source":"USGS","place":"52 km SSE of Denali National Park, Alaska","reading":"2.5","utc":"2026-12-31T20:40:36.470000+00:00","lon":-151.453,"lat":63.087}
+{"id":"aka2026zxxxvf","source":"USGS","place":"78 km SE of Perryville, Alaska","reading":"3.3","utc":"2026-12-31T20:58:10.883000+00:00","lon":-158.331,"lat":55.374}
 {"id":"ci41382367","source":"USGS","place":"10 km WSW of Manhattan Beach, CA","reading":"3.16","utc":"2026-12-31T04:30:37.050000+00:00","lon":-118.50517,"lat":33.84033}
+{"id":"ci41382551","source":"USGS","place":"11 km WSW of Manhattan Beach, CA","reading":"2.98","utc":"2026-12-31T18:26:20.270000+00:00","lon":-118.51667,"lat":33.83917}
 {"id":"hv75091952","source":"USGS","place":"2 km SW of Pāhala, Hawaii","reading":"2.53","utc":"2026-12-31T00:17:48.630000+00:00","lon":-155.4945,"lat":19.1808333333333}
 {"id":"hv75092147","source":"USGS","place":"2 km WSW of Pāhala, Hawaii","reading":"2.74","utc":"2026-12-31T08:48:12.640000+00:00","lon":-155.498001098633,"lat":19.1933326721191}
 {"id":"hv75092202","source":"USGS","place":"16 km ESE of Pāhala, Hawaii","reading":"2.65","utc":"2026-12-31T13:10:34.390000+00:00","lon":-155.323333740234,"lat":19.1603336334229}
