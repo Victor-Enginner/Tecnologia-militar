@@ -14,20 +14,32 @@
 {"id":"aka2026zvlcdh","source":"USGS","place":"182 km WSW of Adak, Alaska","reading":"3","utc":"2026-12-30T12:34:10.760000+00:00","lon":-178.964,"lat":51.107}
 {"id":"aka2026zvlevm","source":"USGS","place":"52 km SSE of Nikolski, Alaska","reading":"2.9","utc":"2026-12-30T12:37:11.275000+00:00","lon":-168.493,"lat":52.525}
 {"id":"aka2026zvmqrr","source":"USGS","place":"63 km W of Karluk, Alaska","reading":"3.2","utc":"2026-12-30T13:20:49.701000+00:00","lon":-155.502,"lat":57.635}
+{"id":"aka2026zvqqkh","source":"USGS","place":"98 km SE of Akutan, Alaska","reading":"2.8","utc":"2026-12-30T15:20:33.761000+00:00","lon":-164.784,"lat":53.477}
 {"id":"aka2026zvqqyr","source":"USGS","place":"23 km SSW of Egegik, Alaska","reading":"2.8","utc":"2026-12-30T15:21:06.825000+00:00","lon":-157.565,"lat":58.027}
+{"id":"aka2026zvrmux","source":"USGS","place":"67 km SE of Kokhanok, Alaska","reading":"2.5","utc":"2026-12-30T15:46:17.350000+00:00","lon":-153.91,"lat":59.025}
+{"id":"aka2026zvscvo","source":"USGS","place":"89 km SSE of Akutan, Alaska","reading":"2.7","utc":"2026-12-30T16:08:32.606000+00:00","lon":-165.169,"lat":53.415}
+{"id":"aka2026zvsqle","source":"USGS","place":"151 km SW of Adak, Alaska","reading":"2.7","utc":"2026-12-30T16:20:26.784000+00:00","lon":-178.421,"lat":51.086}
+{"id":"aka2026zvtdys","source":"USGS","place":"43 km SSW of Karluk, Alaska","reading":"2.5","utc":"2026-12-30T16:36:03.670000+00:00","lon":-154.821,"lat":57.236}
+{"id":"aka2026zvybij","source":"USGS","place":"46 km SSW of Glacier View, Alaska","reading":"2.5","utc":"2026-12-30T19:02:58.888000+00:00","lon":-147.939,"lat":61.417}
 {"id":"aka2026zwardo","source":"USGS","place":"37 km W of Anchor Point, Alaska","reading":"2.7","utc":"2026-12-30T20:21:05.641000+00:00","lon":-152.49,"lat":59.767}
+{"id":"aka2026zwdtug","source":"USGS","place":"91 km SSE of Akutan, Alaska","reading":"2.7","utc":"2026-12-30T21:54:11.256000+00:00","lon":-165.16,"lat":53.397}
+{"id":"aka2026zweahn","source":"USGS","place":"75 km SSE of Unalaska, Alaska","reading":"2.6","utc":"2026-12-30T22:01:38.279000+00:00","lon":-166.036,"lat":53.261}
 {"id":"nc75485636","source":"USGS","place":"3 km ENE of San Ramon, CA","reading":"2.87","utc":"2026-12-30T03:42:14.970000+00:00","lon":-121.949165344238,"lat":37.7946662902832}
 {"id":"nc75485641","source":"USGS","place":"3 km NE of San Ramon, CA","reading":"2.78","utc":"2026-12-30T03:42:20.630000+00:00","lon":-121.950164794922,"lat":37.7971649169922}
 {"id":"nc75485781","source":"USGS","place":"11 km NNW of Laytonville, CA","reading":"2.54","utc":"2026-12-30T12:59:04.710000+00:00","lon":-123.532333374023,"lat":39.783332824707}
 {"id":"nc75485896","source":"USGS","place":"16 km SW of Round Valley, CA","reading":"2.57","utc":"2026-12-30T18:40:20.740000+00:00","lon":-118.7431640625,"lat":37.3325004577637}
+{"id":"nc75485946","source":"USGS","place":"21 km NE of Willits, CA","reading":"2.45","utc":"2026-12-30T22:17:47.200000+00:00","lon":-123.171997070312,"lat":39.5288314819336}
 {"id":"nm60629806","source":"USGS","place":"4 km N of Ridgely, Tennessee","reading":"3.14","utc":"2026-12-30T18:00:56.710000+00:00","lon":-89.4788333333333,"lat":36.3071666666667}
 {"id":"nn00928712","source":"USGS","place":"38 km S of Mina, Nevada","reading":"2.7","utc":"2026-12-30T19:40:23.227000+00:00","lon":-118.05,"lat":38.0467}
 {"id":"pr71542503","source":"USGS","place":"1 km S of Guánica, Puerto Rico","reading":"3.03","utc":"2026-12-30T01:26:41.440000+00:00","lon":-66.9081666666667,"lat":17.9606666666667}
 {"id":"pr71542528","source":"USGS","place":"0 km NNE of Guánica, Puerto Rico","reading":"3.19","utc":"2026-12-30T08:43:08.420000+00:00","lon":-66.9055,"lat":17.9775}
 {"id":"pr71542573","source":"USGS","place":"5 km NNW of Quebradillas, Puerto Rico","reading":"2.67","utc":"2026-12-30T18:26:40.180000+00:00","lon":-66.9638333333333,"lat":18.5145}
 {"id":"pr71542578","source":"USGS","place":"4 km NW of Orocovis, Puerto Rico","reading":"2.82","utc":"2026-12-30T19:23:04.410000+00:00","lon":-66.4213333333333,"lat":18.2538333333333}
+{"id":"pr71542593","source":"USGS","place":"11 km NW of Rincón, Puerto Rico","reading":"3.04","utc":"2026-12-30T21:55:08.490000+00:00","lon":-67.3275,"lat":18.4185}
+{"id":"se60629871","source":"USGS","place":"8 km NNE of Middlesboro, Kentucky","reading":"2.58","utc":"2026-12-30T21:29:21.840000+00:00","lon":-83.6911666666667,"lat":36.683}
 {"id":"us7000u9ah","source":"USGS","place":"13 km SSE of Aomori, Japan","reading":"5.1","utc":"2026-12-30T02:14:09.215000+00:00","lon":140.8193,"lat":40.7188}
 {"id":"us7000u9an","source":"USGS","place":"West Chile Rise","reading":"5","utc":"2026-12-30T03:48:10.847000+00:00","lon":-86.1878,"lat":-40.9735}
+{"id":"us7000u9ap","source":"USGS","place":"289 km ESE of Attu Station, Alaska","reading":"3","utc":"2026-12-30T03:22:10.665000+00:00","lon":177.1026,"lat":51.8296}
 {"id":"us7000u9aq","source":"USGS","place":"63 km NE of Cold Bay, Alaska","reading":"3.1","utc":"2026-12-30T02:55:39.477000+00:00","lon":-162.1171,"lat":55.6434}
 {"id":"us7000u9ay","source":"USGS","place":"88 km S of Lata, Solomon Islands","reading":"5.1","utc":"2026-12-30T04:22:47.732000+00:00","lon":165.6935,"lat":-11.523}
 {"id":"us7000u9b0","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3","utc":"2026-12-30T02:47:32.553000+00:00","lon":177.2761,"lat":51.8032}
@@ -38,6 +50,7 @@
 {"id":"us7000u9d9","source":"USGS","place":"11 km N of Cortes, Philippines","reading":"4.6","utc":"2026-12-30T14:11:07.320000+00:00","lon":126.1867,"lat":9.3879}
 {"id":"us7000u9da","source":"USGS","place":"37 km ESE of Khorugh, Tajikistan","reading":"4.3","utc":"2026-12-30T14:17:10.809000+00:00","lon":71.94,"lat":37.3451}
 {"id":"us7000u9df","source":"USGS","place":"28 km S of Palaióchora, Greece","reading":"4.6","utc":"2026-12-30T15:26:58.186000+00:00","lon":23.6644,"lat":34.9781}
+{"id":"us7000u9dj","source":"USGS","place":"147 km SW of Nikolski, Alaska","reading":"3.4","utc":"2026-12-30T04:53:27.696000+00:00","lon":-170.6176,"lat":52.1607}
 {"id":"us7000u9dr","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.2","utc":"2026-12-30T13:51:41.092000+00:00","lon":177.3524,"lat":51.7825}
 {"id":"us7000u9ds","source":"USGS","place":"93 km SW of Atka, Alaska","reading":"2.9","utc":"2026-12-30T14:59:34.631000+00:00","lon":-175.0631,"lat":51.5417}
 {"id":"us7000u9dt","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.5","utc":"2026-12-30T15:41:52.496000+00:00","lon":177.2486,"lat":51.3787}
@@ -48,3 +61,9 @@
 {"id":"us7000u9ec","source":"USGS","place":"232 km ENE of Neiafu, Tonga","reading":"4.8","utc":"2026-12-30T18:23:02.959000+00:00","lon":-172.0961,"lat":-17.577}
 {"id":"us7000u9ey","source":"USGS","place":"South Indian Ocean","reading":"5.1","utc":"2026-12-30T19:56:50.098000+00:00","lon":88.2862,"lat":-12.6749}
 {"id":"us7000u9f6","source":"USGS","place":"62 km NNE of Hihifo, Tonga","reading":"5.4","utc":"2026-12-30T20:25:18.091000+00:00","lon":-173.6792,"lat":-15.3972}
+{"id":"us7000u9fb","source":"USGS","place":"5 km N of Ahuehuepan, Mexico","reading":"4.5","utc":"2026-12-30T20:41:46.170000+00:00","lon":-99.496,"lat":18.0594}
+{"id":"us7000u9fs","source":"USGS","place":"110 km NE of Bāfq, Iran","reading":"4","utc":"2026-12-30T21:28:06.345000+00:00","lon":56.0779,"lat":32.418}
+{"id":"us7000u9fv","source":"USGS","place":"central Mid-Atlantic Ridge","reading":"4.6","utc":"2026-12-30T21:24:59.949000+00:00","lon":-18.1903,"lat":-0.1716}
+{"id":"us7000u9g2","source":"USGS","place":"283 km ESE of Attu Station, Alaska","reading":"3.2","utc":"2026-12-30T17:23:40.011000+00:00","lon":177.1747,"lat":52.098}
+{"id":"us7000u9gl","source":"USGS","place":"81 km SSE of Akutan, Alaska","reading":"3.3","utc":"2026-12-30T21:19:52.347000+00:00","lon":-165.2342,"lat":53.4712}
+{"id":"us7000u9gt","source":"USGS","place":"239 km WSW of Adak, Alaska","reading":"2.8","utc":"2026-12-30T21:59:35.421000+00:00","lon":179.9676,"lat":51.4621}
