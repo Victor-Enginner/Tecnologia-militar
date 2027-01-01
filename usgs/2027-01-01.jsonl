@@ -1,1 +1,17 @@
+{"id":"aka2027aaddqc","source":"USGS","place":"243 km SSE of False Pass, Alaska","reading":"3.7","utc":"2027-01-01T01:34:46.371000+00:00","lon":-161.94,"lat":52.85}
+{"id":"aka2027aadiko","source":"USGS","place":"90 km SSE of Akutan, Alaska","reading":"3.4","utc":"2027-01-01T01:39:35.561000+00:00","lon":-165.15,"lat":53.414}
+{"id":"aka2027aahrse","source":"USGS","place":"4 km N of Denali Park, Alaska","reading":"3","utc":"2027-01-01T03:50:19.193000+00:00","lon":-148.902,"lat":63.773}
+{"id":"aka2027aajmlp","source":"USGS","place":"44 km E of Yakutat, Alaska","reading":"2.9","utc":"2027-01-01T04:44:07.691000+00:00","lon":-138.941,"lat":59.594}
+{"id":"aka2027aallmp","source":"USGS","place":"57 km W of Karluk, Alaska","reading":"2.8","utc":"2027-01-01T05:43:06.630000+00:00","lon":-155.413,"lat":57.569}
+{"id":"aka2027aaoywe","source":"USGS","place":"78 km ENE of Kodiak, Alaska","reading":"2.9","utc":"2027-01-01T07:28:17.876000+00:00","lon":-151.204,"lat":58.088}
+{"id":"nc75486511","source":"USGS","place":"4 km NW of The Geysers, CA","reading":"2.7","utc":"2027-01-01T08:05:40.690000+00:00","lon":-122.793663024902,"lat":38.7968330383301}
+{"id":"pr71542698","source":"USGS","place":"8 km SSE of Maria Antonia, Puerto Rico","reading":"2.48","utc":"2027-01-01T03:39:47.900000+00:00","lon":-66.8548333333333,"lat":17.906}
+{"id":"pr71542713","source":"USGS","place":"9 km N of Villalba, Puerto Rico","reading":"2.46","utc":"2027-01-01T05:52:54.410000+00:00","lon":-66.4836666666667,"lat":18.2125}
+{"id":"pr71542723","source":"USGS","place":"86 km NNE of Cruz Bay, U.S. Virgin Islands","reading":"3.29","utc":"2027-01-01T07:10:18.030000+00:00","lon":-64.6278333333333,"lat":19.0995}
 {"id":"us7000u9ps","source":"USGS","place":"87 km WNW of Coquimbo, Chile","reading":"3.9","utc":"2027-01-01T02:20:14.656000+00:00","lon":-72.1652,"lat":-29.6331}
+{"id":"us7000u9qg","source":"USGS","place":"Macquarie Island region","reading":"5.1","utc":"2027-01-01T06:44:49.406000+00:00","lon":157.412,"lat":-57.3748}
+{"id":"us7000u9qi","source":"USGS","place":"southeast of the Loyalty Islands","reading":"5","utc":"2027-01-01T06:54:15.215000+00:00","lon":172.7618,"lat":-22.9587}
+{"id":"us7000u9qk","source":"USGS","place":"29 km W of Lima, Montana","reading":"2.5","utc":"2027-01-01T07:23:47.902000+00:00","lon":-112.9645,"lat":44.5917}
+{"id":"us7000u9qv","source":"USGS","place":"297 km ESE of Katobu, Indonesia","reading":"4.5","utc":"2027-01-01T07:57:01.222000+00:00","lon":125.3039,"lat":-5.5896}
+{"id":"us7000u9qy","source":"USGS","place":"257 km WNW of Houma, Tonga","reading":"4.6","utc":"2027-01-01T08:21:52.777000+00:00","lon":-177.6007,"lat":-20.3165}
+{"id":"us7000u9r0","source":"USGS","place":"31 km SW of Methóni, Greece","reading":"4.4","utc":"2027-01-01T08:11:51.017000+00:00","lon":21.4193,"lat":36.6488}
