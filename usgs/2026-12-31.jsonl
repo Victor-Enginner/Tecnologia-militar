@@ -38,12 +38,14 @@
 {"id":"ci41382367","source":"USGS","place":"10 km WSW of Manhattan Beach, CA","reading":"3.16","utc":"2026-12-31T04:30:37.050000+00:00","lon":-118.50517,"lat":33.84033}
 {"id":"ci41382551","source":"USGS","place":"11 km WSW of Manhattan Beach, CA","reading":"2.98","utc":"2026-12-31T18:26:20.270000+00:00","lon":-118.51667,"lat":33.83917}
 {"id":"hv75091952","source":"USGS","place":"2 km SW of Pāhala, Hawaii","reading":"2.53","utc":"2026-12-31T00:17:48.630000+00:00","lon":-155.4945,"lat":19.1808333333333}
-{"id":"hv75092147","source":"USGS","place":"2 km WSW of Pāhala, Hawaii","reading":"2.74","utc":"2026-12-31T08:48:12.640000+00:00","lon":-155.498001098633,"lat":19.1933326721191}
+{"id":"hv75092147","source":"USGS","place":"2 km WSW of Pāhala, Hawaii","reading":"2.84","utc":"2026-12-31T08:48:12.580000+00:00","lon":-155.497333333333,"lat":19.1988333333333}
 {"id":"hv75092202","source":"USGS","place":"16 km ESE of Pāhala, Hawaii","reading":"2.65","utc":"2026-12-31T13:10:34.390000+00:00","lon":-155.323333740234,"lat":19.1603336334229}
 {"id":"nc75486026","source":"USGS","place":"3 km ESE of The Geysers, CA","reading":"2.67","utc":"2026-12-31T02:27:49.260000+00:00","lon":-122.729835510254,"lat":38.7641677856445}
 {"id":"nc75486196","source":"USGS","place":"32 km NE of Pinnacles, CA","reading":"3.3","utc":"2026-12-31T12:09:00.300000+00:00","lon":-120.918167114258,"lat":36.7531661987305}
 {"id":"nc75486206","source":"USGS","place":"31 km SW of Petrolia, CA","reading":"2.48","utc":"2026-12-31T13:52:26.650000+00:00","lon":-124.562164306641,"lat":40.1474990844727}
 {"id":"pr71542618","source":"USGS","place":"3 km E of Maria Antonia, Puerto Rico","reading":"3.34","utc":"2026-12-31T03:16:04.520000+00:00","lon":-66.8573333333333,"lat":17.977}
+{"id":"pr71542688","source":"USGS","place":"73 km NW of San Antonio, Puerto Rico","reading":"3.08","utc":"2026-12-31T22:12:07.690000+00:00","lon":-67.6215,"lat":18.9263333333333}
+{"id":"pr71542693","source":"USGS","place":"0 km SW of Guayanilla, Puerto Rico","reading":"2.45","utc":"2026-12-31T22:45:40.870000+00:00","lon":-66.7943333333333,"lat":18.0158333333333}
 {"id":"us7000u9hi","source":"USGS","place":"28 km WNW of La Ligua, Chile","reading":"4.1","utc":"2026-12-31T00:15:36.703000+00:00","lon":-71.5172,"lat":-32.3645}
 {"id":"us7000u9hn","source":"USGS","place":"273 km E of Levuka, Fiji","reading":"4.6","utc":"2026-12-31T00:36:12.002000+00:00","lon":-178.1052,"lat":-17.9585}
 {"id":"us7000u9hu","source":"USGS","place":"Southwest Indian Ridge","reading":"4.5","utc":"2026-12-31T02:06:04.773000+00:00","lon":58.3831,"lat":-31.2906}
@@ -55,3 +57,5 @@
 {"id":"us7000u9ke","source":"USGS","place":"127 km NNE of Savannah Bight, Honduras","reading":"4.3","utc":"2026-12-31T07:47:42.677000+00:00","lon":-85.2235,"lat":17.4359}
 {"id":"us7000u9kz","source":"USGS","place":"248 km ESE of Biak, Indonesia","reading":"5.1","utc":"2026-12-31T11:37:04.620000+00:00","lon":138.0829,"lat":-2.1748}
 {"id":"us7000u9l8","source":"USGS","place":"73 km SW of Lixoúri, Greece","reading":"4.7","utc":"2026-12-31T13:02:45.928000+00:00","lon":19.781,"lat":37.7929}
+{"id":"us7000u9p8","source":"USGS","place":"92 km SSE of Lakatoro, Vanuatu","reading":"4.8","utc":"2026-12-31T22:47:42.370000+00:00","lon":167.8677,"lat":-16.8127}
+{"id":"us7000u9pg","source":"USGS","place":"48 km SE of Kastrí, Greece","reading":"4.3","utc":"2026-12-31T23:48:33.061000+00:00","lon":24.5221,"lat":34.5871}

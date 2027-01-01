@@ -129,6 +129,7 @@
 {"id":"05b01cab-fad5-32e2-9b8a-27b8ae86bec2","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.57502,"lat":-2.35193}
 {"id":"05b6a863-467b-3ec8-8907-cb31962c3857","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-55.81682,"lat":-2.68555}
 {"id":"05b729ce-627d-327f-9ae9-d19064ec58f1","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-51.66679,"lat":-0.67499}
+{"id":"05be099d-ea68-3138-8893-dd05d672fb1a","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-44.2749,"lat":-3.6541}
 {"id":"05cc59af-82ad-3eaf-b04d-741764d72f30","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.48646,"lat":-0.00216}
 {"id":"05decbf0-e6ba-32e7-b086-5d941d8bb51d","source":"INPE","place":"VITÓRIA DO JARI · AMAPÁ","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-52.29501,"lat":-1.10377}
 {"id":"05e1f6fa-9578-3c5c-83b8-c620315213f5","source":"INPE","place":"CACHOEIRA DO ARARI · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-48.83441,"lat":-1.01126}
@@ -144,6 +145,7 @@
 {"id":"0656b0e4-0a2a-3cec-955b-00d6ea5d6ff0","source":"INPE","place":"LAGO DA PEDRA · MARANHÃO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-45.22577,"lat":-4.65345}
 {"id":"06776f7a-9688-3a16-b51a-aacea5d6b34c","source":"INPE","place":"CUTIAS · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-50.75158,"lat":0.9399}
 {"id":"067b98cb-d1b7-377e-aaf0-35e297ea7904","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-51.6964,"lat":-0.65641}
+{"id":"06955749-ca4d-3664-b109-0c4744467b22","source":"INPE","place":"BOM JESUS DA LAPA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-43.3773,"lat":-13.746}
 {"id":"06b77026-acec-314a-a99a-07ab2c851549","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.48802,"lat":-0.14235}
 {"id":"06c6bc53-2034-31bd-8193-45655875f10a","source":"INPE","place":"AFUÁ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-50.87618,"lat":-0.1189}
 {"id":"06c9c6bb-680b-3083-88eb-bf07d9b56191","source":"INPE","place":"ALTO ALEGRE · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-61.37819,"lat":3.33121}
@@ -281,6 +283,8 @@
 {"id":"0ce211ca-3e85-3cd9-8612-05e124a28657","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.50812,"lat":-0.23293}
 {"id":"0ce9903a-68d6-3872-90b7-c6add182b178","source":"INPE","place":"PORTEL · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-50.7456,"lat":-1.94174}
 {"id":"0d00039c-ef83-3c80-a4cb-027daaa3f2ee","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-60.63072,"lat":1.59026}
+{"id":"0d0abb13-31d6-3387-a8a8-567970ad6b06","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-49.5969,"lat":-0.8389}
+{"id":"0d2c2ce1-e405-3156-8368-df41ca0a221b","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-49.5972,"lat":-0.802}
 {"id":"0d32245a-59de-3787-b903-45fbc176bf0a","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.00424,"lat":-2.52018}
 {"id":"0d4af700-9e5f-38ca-8d9f-d9e4de3a7532","source":"INPE","place":"PORTO DOS GAÚCHOS · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-56.85344,"lat":-11.5228}
 {"id":"0d4fcce8-b225-304c-a88e-1879473146ac","source":"INPE","place":"NOVA CANAÃ DO NORTE · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:12:00+00:00","lon":-56.00826,"lat":-10.74974}
@@ -292,6 +296,7 @@
 {"id":"0d94b2a0-d50d-3ade-be5e-1928776364d4","source":"INPE","place":"MOJUÍ DOS CAMPOS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.49203,"lat":-3.13977}
 {"id":"0d970b26-fab6-3168-ad24-8cc194e55a23","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.82388,"lat":-1.31579}
 {"id":"0da287f1-a105-3e44-b5cd-6951f94af319","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-60.64515,"lat":1.54309}
+{"id":"0da5d305-53b2-3c42-8f49-7fc30955e4af","source":"INPE","place":"GOVERNADOR EUGÊNIO BARROS · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:00:00+00:00","lon":-44.179,"lat":-5.3159}
 {"id":"0db01b81-0a49-3372-a942-f7cf14ad2682","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.77465,"lat":-1.79209}
 {"id":"0db1db7f-5c4d-3d1d-977e-f48633d69e38","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.40387,"lat":-1.61382}
 {"id":"0db88fa6-1659-377a-9e5d-ac34e9383995","source":"INPE","place":"AFUÁ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-50.19372,"lat":-0.23401}
@@ -332,6 +337,7 @@
 {"id":"0ede5632-52a7-395b-9dee-a581155191d7","source":"INPE","place":"ARARUAMA · RIO DE JANEIRO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:02:00+00:00","lon":-42.3974,"lat":-22.81447}
 {"id":"0edee2c6-3bf5-338e-b3ec-a8c7f78e3b29","source":"INPE","place":"IGUARACY · PERNAMBUCO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-37.18772,"lat":-7.78136}
 {"id":"0eefdb52-70b8-3b51-a8c0-d02299c2325e","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.99105,"lat":-1.19665}
+{"id":"0f0b244d-bdd4-3bb5-98b4-26cf9bdcde27","source":"INPE","place":"GOVERNADOR EUGÊNIO BARROS · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:00:00+00:00","lon":-44.156,"lat":-5.3161}
 {"id":"0f15e47e-553b-3059-b7aa-d482aad2ad4a","source":"INPE","place":"SANTA LUZIA DO PARUÁ · MARANHÃO","reading":"Foco de calor · AQUA_M-M","utc":"2026-12-31T07:01:00+00:00","lon":-45.92702,"lat":-2.56403}
 {"id":"0f1c3937-ddd7-3614-891c-631bf9428f03","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.59765,"lat":-2.80066}
 {"id":"0f1db33d-91ad-3fdd-abc6-210778cdf94c","source":"INPE","place":"VITÓRIA DO JARI · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.30346,"lat":-0.97668}
@@ -641,6 +647,7 @@
 {"id":"1b7028e9-6ec9-3c6f-b0b6-03f16d01670f","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-54.68318,"lat":-3.64565}
 {"id":"1b781b79-9088-33ff-9205-2828330e7581","source":"INPE","place":"FELIXLÂNDIA · MINAS GERAIS","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:29:00+00:00","lon":-45.15788,"lat":-18.74891}
 {"id":"1b79ee80-d18d-38e0-ba5f-6dbe740fc42a","source":"INPE","place":"PETROLINA · PERNAMBUCO","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-40.5681,"lat":-8.7231}
+{"id":"1b8659c4-0610-3349-8a05-4183f72baac4","source":"INPE","place":"BOM JESUS DA LAPA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-43.3809,"lat":-13.7265}
 {"id":"1b94fe4e-da4e-3feb-a96f-00a2295410c7","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.49247,"lat":-0.26202}
 {"id":"1b9c292f-d95e-3bdf-90e1-24e6143f18a4","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-60.71653,"lat":1.49928}
 {"id":"1b9ec8bb-4271-380d-8d93-6b6068883935","source":"INPE","place":"NOVA SANTA HELENA · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:12:00+00:00","lon":-54.69229,"lat":-11.22488}
@@ -820,6 +827,7 @@
 {"id":"2333c66f-e717-3691-9525-046dcbf89eaa","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T05:10:00+00:00","lon":-60.7085,"lat":1.5767}
 {"id":"23368143-248e-32a8-b54d-737a3c8ec8a3","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T06:05:00+00:00","lon":-60.64074,"lat":1.54967}
 {"id":"233f6e97-eee3-3975-9641-bf9b20f8efd3","source":"INPE","place":"PARINTINS · AMAZONAS","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:20:00+00:00","lon":-56.4836,"lat":-2.2965}
+{"id":"233ff16a-17c8-3c3f-9b79-477d93039787","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-49.5757,"lat":-0.8389}
 {"id":"23449aad-ff6c-3b5b-ace0-8a22d0e6e208","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-53.76236,"lat":-2.35089}
 {"id":"23564553-c1b0-3088-b644-f0ab698d899d","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-53.28011,"lat":-2.00038}
 {"id":"23733ba8-9da2-3d02-aadc-86c342e78456","source":"INPE","place":"SABOEIRO · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-39.748699,"lat":-6.2429}
@@ -843,6 +851,7 @@
 {"id":"24658aa4-5110-32ce-a83a-ac18ec217619","source":"INPE","place":"SANTA HELENA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-45.0858,"lat":-2.2283}
 {"id":"2472cfe3-74a8-3fb5-947e-2103211ab304","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-51.68253,"lat":-0.66591}
 {"id":"24892ccf-4eed-3587-8817-76ad199ab9e3","source":"INPE","place":"PORTO CALVO · ALAGOAS","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-35.400501,"lat":-9.0701}
+{"id":"248e7942-1092-3b95-9de0-9aad78758b3f","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-53.6366,"lat":-1.2018}
 {"id":"2491dcac-2ac6-3448-a433-7a310257745c","source":"INPE","place":"CURVELO · MINAS GERAIS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-44.45573,"lat":-19.14284}
 {"id":"249349cc-312a-317d-8175-ee76f2be6fe4","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-52.08557,"lat":-1.28996}
 {"id":"24a35ff4-2336-34ee-9030-26cc5faf5e59","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-52.22869,"lat":-1.41192}
@@ -930,6 +939,7 @@
 {"id":"281dea1d-c0e6-319f-9213-d2abe07d238a","source":"INPE","place":"MAGALHÃES DE ALMEIDA · MARANHÃO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-42.08506,"lat":-3.22177}
 {"id":"281ebf38-7427-324f-93ae-ba1da0372c2a","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:40:00+00:00","lon":-54.672,"lat":-3.6596}
 {"id":"2847c7f6-0847-306c-aacc-51c343b02339","source":"INPE","place":"BONFIM · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T07:30:00+00:00","lon":-60.2971,"lat":2.6904}
+{"id":"284c99ce-3a00-3126-8442-9655be9eac30","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-52.0904,"lat":-1.2959}
 {"id":"28628f66-ce13-3855-8a26-04a027803958","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.45368,"lat":-0.34024}
 {"id":"2862d1e3-bf90-3439-a914-a021acd15ae1","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.67739,"lat":-3.71404}
 {"id":"286b1a86-dc3c-3f54-ab49-4229dba2beeb","source":"INPE","place":"MONTE CARMELO · MINAS GERAIS","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:14:00+00:00","lon":-47.44149,"lat":-18.77256}
@@ -1021,6 +1031,7 @@
 {"id":"2bd24125-1a82-359a-bf56-fa17e941b0f9","source":"INPE","place":"CHAPADINHA · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-43.544498,"lat":-3.7626}
 {"id":"2bd5aef1-771a-3d5f-bab0-82f15cfb9231","source":"INPE","place":"BURITI BRAVO · MARANHÃO","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:17:00+00:00","lon":-43.65012,"lat":-5.75219}
 {"id":"2bd5d106-d4a6-3a29-91bf-ad780da57e87","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.61491,"lat":-1.05915}
+{"id":"2beb9051-a6c1-3f0a-b807-d3fc2b522e24","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-44.2749,"lat":-3.6541}
 {"id":"2beb98af-49e0-3a02-90c1-7e3d18326186","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-53.42446,"lat":-2.74748}
 {"id":"2bee6295-997d-33c3-a88c-9a248f9af2ed","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-53.96423,"lat":-2.43926}
 {"id":"2bf35a82-055c-3422-a63c-389948350e97","source":"INPE","place":"PACARAIMA · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-61.06387,"lat":4.2}
@@ -1081,6 +1092,7 @@
 {"id":"2e047d1a-b74f-37d7-9ba0-a4d592c4f266","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.48507,"lat":-0.26089}
 {"id":"2e18c391-3ff4-3083-bc3f-5fb074dc203f","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.37261,"lat":-2.67736}
 {"id":"2e191db3-ecd8-313c-aefc-ea0337913d89","source":"INPE","place":"ORIXIMINÁ · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-55.74529,"lat":-1.73839}
+{"id":"2e1a33ca-40f0-33d2-a465-6be70c824a94","source":"INPE","place":"BOM JESUS DA LAPA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-43.3736,"lat":-13.7655}
 {"id":"2e1a4dd2-7c1a-33a0-8f88-42c8793638b0","source":"INPE","place":"NOVA UBIRATÃ · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-54.49117,"lat":-12.49058}
 {"id":"2e2f6b90-9184-3efd-a9e7-1513f4c76202","source":"INPE","place":"GURUPÁ · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-51.82481,"lat":-1.2766}
 {"id":"2e316603-80e4-3fd6-b304-88268275510f","source":"INPE","place":"SAPEZAL · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:12:00+00:00","lon":-58.49084,"lat":-12.85704}
@@ -1168,6 +1180,7 @@
 {"id":"32403105-244f-3231-adbc-570d9bdc8784","source":"INPE","place":"NOVA CANAÃ DO NORTE · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:12:00+00:00","lon":-56.00853,"lat":-10.75498}
 {"id":"32439d3b-f9d1-356b-a64a-46782b33d1c5","source":"INPE","place":"NORMANDIA · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T06:05:00+00:00","lon":-59.72287,"lat":3.7918}
 {"id":"324af553-597a-3b2a-9d14-13cd7481c1be","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-53.75339,"lat":-2.34503}
+{"id":"3251de38-e618-3552-a5c6-2c3dc226f6a7","source":"INPE","place":"SANTA HELENA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:00:00+00:00","lon":-45.2543,"lat":-2.366}
 {"id":"3253d542-2dcd-3c7a-8fcc-0c79216eaecb","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.53844,"lat":-3.58527}
 {"id":"32566513-a3c2-3631-a829-a485d599eba5","source":"INPE","place":"SANTO ANTÔNIO DOS LOPES · MARANHÃO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-44.39554,"lat":-4.88703}
 {"id":"3264fb3e-2d2e-3ecf-bcce-7b5eb8ab8a82","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T07:00:00+00:00","lon":-60.728,"lat":1.5037}
@@ -1273,6 +1286,7 @@
 {"id":"36ef72db-65bd-3bc3-828e-762572ce4846","source":"INPE","place":"BRASILEIRA · PIAUÍ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-41.92259,"lat":-4.1781}
 {"id":"36f359c6-0ee6-329a-bc7b-d686f481c92e","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-53.378,"lat":-2.72131}
 {"id":"36f4272e-2442-3244-a8f1-4e3a9bb0f525","source":"INPE","place":"PORTO ESPERIDIÃO · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:14:00+00:00","lon":-58.80188,"lat":-16.22714}
+{"id":"3703c8de-c89e-317a-8bd0-d3fe2d2c51a5","source":"INPE","place":"BOM JESUS DA LAPA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-43.3773,"lat":-13.746}
 {"id":"37062e6e-fcfe-3070-bc52-cbb2828f67eb","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.44067,"lat":-1.41484}
 {"id":"371076b4-1808-37cd-9283-a0a6f5e1eeed","source":"INPE","place":"ROMARIA · MINAS GERAIS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-47.56353,"lat":-18.94848}
 {"id":"37112569-6a8e-3f68-a033-c7d7a9611163","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.6089,"lat":-3.61946}
@@ -1410,6 +1424,7 @@
 {"id":"3c04a167-f09f-35bd-ac30-6c9348b2bcdc","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.33112,"lat":-1.67549}
 {"id":"3c10cc42-dab3-3512-9508-950a13d6b296","source":"INPE","place":"ALENQUER · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-55.39677,"lat":-1.03015}
 {"id":"3c2e8b6f-5a57-397a-a627-966b154f1c72","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.57153,"lat":-2.35247}
+{"id":"3c3ea54a-2193-3e1f-82ff-3a9795f7bcf4","source":"INPE","place":"BARRA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-43.1289,"lat":-10.461}
 {"id":"3c411ccd-0d2c-385e-97d7-be22bebb22d6","source":"INPE","place":"ÓBIDOS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:49:00+00:00","lon":-55.33843,"lat":-1.53544}
 {"id":"3c54be5a-356c-3b6f-9e09-deb82c9d129f","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-52.49518,"lat":-1.61151}
 {"id":"3c5ed171-d833-364e-a144-692707a4c6bd","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-53.17314,"lat":-1.06804}
@@ -1435,6 +1450,7 @@
 {"id":"3d3be0b2-74fa-3e44-90f9-dc566ffb2344","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T04:20:00+00:00","lon":-60.7083,"lat":1.5949}
 {"id":"3d46aade-f4bd-353b-bcf8-8b3c34f09763","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T05:20:00+00:00","lon":-60.7086,"lat":1.5584}
 {"id":"3d5eb8b6-cb90-3316-b7d4-ba92a65fdcec","source":"INPE","place":"MIGUELÓPOLIS · SÃO PAULO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-47.98322,"lat":-20.24629}
+{"id":"3d5f5dd5-6bd0-37e4-9cf3-2647223413c3","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-49.5757,"lat":-0.8389}
 {"id":"3d6b60fe-eecb-34f4-8fd7-aedca3c090d8","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.79967,"lat":-2.69448}
 {"id":"3d716aba-4bd7-3765-a575-9106ba219413","source":"INPE","place":"ORIXIMINÁ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-56.2761,"lat":-0.66758}
 {"id":"3d730687-504b-323b-98d5-ebfd9f9fb7bf","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-53.12043,"lat":-1.82779}
@@ -1453,6 +1469,7 @@
 {"id":"3de22f1f-1011-3036-8661-2ab69163db77","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-52.52996,"lat":-1.71247}
 {"id":"3df576a9-ea02-38e6-b94e-189736d6371b","source":"INPE","place":"UNIÃO DO SUL · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:27:00+00:00","lon":-54.6242,"lat":-11.4784}
 {"id":"3dfaa37a-b1d1-36e2-a89c-3ddd860e819d","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-55.79303,"lat":-2.67832}
+{"id":"3e01b8b3-057c-3cc4-b1ea-dc637c0c4040","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-52.1107,"lat":-1.3142}
 {"id":"3e0651d1-6820-333a-ae0b-55ee22fe2a24","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.38777,"lat":-1.41699}
 {"id":"3e0833c4-9789-34dd-8f8d-4d4af524b447","source":"INPE","place":"BARRAS · PIAUÍ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-42.26525,"lat":-4.32385}
 {"id":"3e115032-eec1-3bc8-86ef-f1ab5c4bf2ef","source":"INPE","place":"CURIÚVA · PARANÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:00:00+00:00","lon":-50.53159,"lat":-23.96117}
@@ -1815,6 +1832,7 @@
 {"id":"4ceb9aaa-c4ac-3af7-914b-e9a6ed25db80","source":"INPE","place":"CHAPADA DA NATIVIDADE · TOCANTINS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-47.96627,"lat":-11.60033}
 {"id":"4cf01214-7238-302c-b7a2-35f774564512","source":"INPE","place":"CASA BRANCA · SÃO PAULO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:31:00+00:00","lon":-47.04034,"lat":-21.95766}
 {"id":"4d2bc1a4-3aad-3be9-b6f1-8644581ce79e","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.41899,"lat":-1.72769}
+{"id":"4d2db165-961b-3fec-b598-e326f20a416e","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-53.6368,"lat":-1.1834}
 {"id":"4d3891ea-1a13-30e9-8586-855a3df64285","source":"INPE","place":"MOJUÍ DOS CAMPOS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T04:40:00+00:00","lon":-54.761,"lat":-3.3285}
 {"id":"4d4775f0-b367-3275-be69-3229d0f869aa","source":"INPE","place":"CANARANA · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:02:00+00:00","lon":-51.56804,"lat":-13.3816}
 {"id":"4d5543d1-6760-31c9-9c1b-863b1356f931","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-52.53376,"lat":-0.70468}
@@ -1845,6 +1863,7 @@
 {"id":"4e6110fd-2e60-319a-95ee-e08f99b902d9","source":"INPE","place":"NERÓPOLIS · GOIÁS","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:29:00+00:00","lon":-49.24153,"lat":-16.35207}
 {"id":"4e90b2ca-a215-32eb-88e1-3824d7024f7a","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:49:00+00:00","lon":-61.37769,"lat":1.87427}
 {"id":"4e962fdd-3af2-3846-aab0-98636814f219","source":"INPE","place":"CHAPADA DA NATIVIDADE · TOCANTINS","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-47.77287,"lat":-11.45704}
+{"id":"4e9aef55-b71f-399f-a4e9-7f79370b0ffe","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-44.252,"lat":-3.6542}
 {"id":"4e9d5c75-1ed1-3e9d-9d70-9994e4a10007","source":"INPE","place":"CANITAR · SÃO PAULO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:41:00+00:00","lon":-49.82863,"lat":-23.03665}
 {"id":"4ea11cff-2e81-3523-bbdb-3dec2a270273","source":"INPE","place":"MILHÃ · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-39.10254,"lat":-5.64405}
 {"id":"4eb0eb11-33ea-371b-8694-98acee5d10cf","source":"INPE","place":"IRACEMA · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-61.66965,"lat":2.42999}
@@ -1882,6 +1901,7 @@
 {"id":"4fdaad77-0f3a-3ea9-9495-5476dc1a33fc","source":"INPE","place":"DAVINÓPOLIS · GOIÁS","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:02:00+00:00","lon":-47.6045,"lat":-18.07019}
 {"id":"4fe05233-5583-3550-bd48-26663e180b93","source":"INPE","place":"NOVA CANAÃ DO NORTE · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:27:00+00:00","lon":-56.00141,"lat":-10.75108}
 {"id":"4fe3fc8b-557d-351d-a130-65fd3904d8a4","source":"INPE","place":"OLINDA NOVA DO MARANHÃO · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-45.1063,"lat":-2.9227}
+{"id":"4ff4d128-21d3-32b9-b081-8e03676199c0","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-53.6568,"lat":-1.2018}
 {"id":"50039ab3-fc1f-39ec-b4c6-87703307bd45","source":"INPE","place":"PORTEL · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-50.75014,"lat":-1.94536}
 {"id":"5006822c-fa34-3d1a-8d95-e67486578b4c","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-52.09259,"lat":-1.29412}
 {"id":"500c4bd5-5aa1-3c67-a120-c00da250a9da","source":"INPE","place":"VITÓRIA DO JARI · AMAPÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.36292,"lat":-0.99147}
@@ -1899,6 +1919,7 @@
 {"id":"509d45db-b9ec-362f-b420-a41a3ebb9fa3","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-53.35999,"lat":-1.02936}
 {"id":"50b20aff-5a6d-3a0f-a53a-dd911002faec","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:49:00+00:00","lon":-60.36952,"lat":1.6209}
 {"id":"50c1dc0d-2253-341e-9e6c-b388cf15d585","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:00:00+00:00","lon":-55.5768,"lat":-2.3535}
+{"id":"50d37dfa-faf5-39a6-b9d1-bde53736afbb","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-53.6366,"lat":-1.2018}
 {"id":"50d98140-2cc1-353c-8316-0da62b86c813","source":"INPE","place":"PIQUET CARNEIRO · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-39.465698,"lat":-5.9191}
 {"id":"50dbc3d3-434c-31d7-a370-a278a9ff7f82","source":"INPE","place":"PARAGOMINAS · PARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-46.7519,"lat":-2.6375}
 {"id":"50dfa0a2-3780-3f89-b34e-b8a7568556ac","source":"INPE","place":"VIANA · MARANHÃO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:27:00+00:00","lon":-45.1913,"lat":-3.00168}
@@ -2166,6 +2187,7 @@
 {"id":"5b0610db-1512-38ed-90cb-977b189eef40","source":"INPE","place":"QUIXABA · PERNAMBUCO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T15:24:00+00:00","lon":-37.90564,"lat":-7.74155}
 {"id":"5b23ff58-807d-3335-acf2-c73bcc2fcafe","source":"INPE","place":"CUSTÓDIA · PERNAMBUCO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-37.61705,"lat":-8.02016}
 {"id":"5b256a3e-d31d-36d7-88a3-2b5777bc3da0","source":"INPE","place":"MONTE ALEGRE · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-53.87881,"lat":-1.60417}
+{"id":"5b3645af-33ee-3576-aa5e-fb72325ece14","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-52.5349,"lat":-1.7179}
 {"id":"5b3cc31a-51bd-35a2-9cf4-c5662921075a","source":"INPE","place":"SÃO JOSÉ DO RIO CLARO · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:02:00+00:00","lon":-56.69166,"lat":-13.42002}
 {"id":"5b42e883-0a11-3ad5-a8d0-5e72105eda7d","source":"INPE","place":"RIBEIRA DO PIAUÍ · PIAUÍ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-42.56696,"lat":-8.24167}
 {"id":"5b5c1e2a-8d26-3c26-839e-22ba8e8fb2d3","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.41236,"lat":-1.62453}
@@ -2182,6 +2204,7 @@
 {"id":"5bcd6101-a4bb-318b-b53c-8693bb0ca00b","source":"INPE","place":"ELÓI MENDES · MINAS GERAIS","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:00:00+00:00","lon":-45.64025,"lat":-21.63823}
 {"id":"5bcf5ebc-59eb-39a1-9f74-3d2f48a2c5c4","source":"INPE","place":"CURUÁ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:49:00+00:00","lon":-55.09196,"lat":-1.84791}
 {"id":"5bd31ea3-ef5a-31c5-9b44-8da6a9fbcf78","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-52.52397,"lat":-0.70324}
+{"id":"5bd8bc4f-2af6-3791-8c6b-7c9f5dc668f5","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-52.5351,"lat":-1.6995}
 {"id":"5be057c2-dd01-3edb-bd26-c318aefa219c","source":"INPE","place":"MIGUEL ALVES · PIAUÍ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-42.77025,"lat":-4.34423}
 {"id":"5be6d0af-a069-3a8c-a6e7-d3dbff154317","source":"INPE","place":"LAGOA DO MATO · MARANHÃO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-43.588,"lat":-5.96862}
 {"id":"5c0d537d-aa4c-3f10-b492-cee6cca3811a","source":"INPE","place":"EMBU DAS ARTES · SÃO PAULO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:31:00+00:00","lon":-46.79704,"lat":-23.66729}
@@ -2423,6 +2446,7 @@
 {"id":"66d1ed6c-c710-390a-a1a8-a660508fb89a","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-54.68129,"lat":-3.71278}
 {"id":"66e63b74-dd46-3a84-ad85-c01d6806f4cf","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.66328,"lat":-1.42155}
 {"id":"66e982db-529f-3402-a7d9-5adf1c171086","source":"INPE","place":"SENADOR JOSÉ PORFÍRIO · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-51.80487,"lat":-2.83434}
+{"id":"67051a18-18dd-3f34-a441-d3bd237b6642","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-44.2749,"lat":-3.6541}
 {"id":"670aa915-618e-3f3d-bc1e-93b1a83ff1d4","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.79927,"lat":-2.62321}
 {"id":"671ca5fe-996d-3edb-9f4f-f9499ba124f9","source":"INPE","place":"ITAPEVA · SÃO PAULO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:41:00+00:00","lon":-48.76684,"lat":-23.81107}
 {"id":"671f9578-9938-3fab-a879-0f86b71b54fc","source":"INPE","place":"BONFIM · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T06:05:00+00:00","lon":-60.28872,"lat":2.68983}
@@ -2459,6 +2483,7 @@
 {"id":"6808e3b6-3a80-3682-84d5-95ad89ee1cfa","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.49165,"lat":-1.61162}
 {"id":"681ded0e-cbc1-3e9b-b261-c8c0f7544ba1","source":"INPE","place":"MOGI GUAÇU · SÃO PAULO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:31:00+00:00","lon":-47.18114,"lat":-22.24459}
 {"id":"683954ac-66de-3144-99aa-5820205d7b53","source":"INPE","place":"VILA BELA DA SANTÍSSIMA TRINDADE · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:45:00+00:00","lon":-60.12642,"lat":-15.38698}
+{"id":"683dae0c-ac43-32b3-b081-b3c96883af65","source":"INPE","place":"BARRA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-43.1526,"lat":-10.4606}
 {"id":"684373cf-c8eb-3442-955c-d378d02c4b2f","source":"INPE","place":"PACARAIMA · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T06:05:00+00:00","lon":-61.05538,"lat":4.21055}
 {"id":"68517e26-c27d-38cc-94ac-f75cb96ab89c","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.91744,"lat":-2.62856}
 {"id":"68794a04-df00-3688-b708-4181452165dd","source":"INPE","place":"MARAGOGI · ALAGOAS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-35.25227,"lat":-9.01495}
@@ -2467,9 +2492,11 @@
 {"id":"689cfb17-4862-3bd5-a63c-6db17e6f829a","source":"INPE","place":"PARINTINS · AMAZONAS","reading":"Foco de calor · GOES-19","utc":"2026-12-31T01:20:00+00:00","lon":-56.4836,"lat":-2.2965}
 {"id":"68b77c40-321c-3dd1-b242-6b1df9712c9f","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.98349,"lat":-1.22293}
 {"id":"68bfd364-3f0c-3148-aff2-b5bf00fd490c","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T07:30:00+00:00","lon":-60.7086,"lat":1.5584}
+{"id":"68d2f8e6-20ae-3b31-983b-192afea1acd5","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-44.2511,"lat":-3.6729}
 {"id":"68d68ca5-1923-34fa-9001-4ec6a15a2790","source":"INPE","place":"MEDICILÂNDIA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T01:10:00+00:00","lon":-53.2766,"lat":-3.1868}
 {"id":"68d7c9ff-4010-3aa7-9e52-a1e6ec784ec7","source":"INPE","place":"PORTEL · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:00:00+00:00","lon":-50.7782,"lat":-1.9426}
 {"id":"68dcaa61-348b-304f-8832-e8bc8dd15ef8","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:49:00+00:00","lon":-60.45714,"lat":1.68445}
+{"id":"68ea870b-0507-3b9b-8214-c16d7fed7ba3","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-44.252,"lat":-3.6542}
 {"id":"68ee7fdb-5edf-381a-a778-fa97dcbc7a53","source":"INPE","place":"GOVERNADOR NUNES FREIRE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T02:00:00+00:00","lon":-45.6848,"lat":-2.216}
 {"id":"68fffd30-3a2b-32a4-b5d4-62d0c2671df5","source":"INPE","place":"SANTA LUZIA DO PARUÁ · MARANHÃO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-45.91001,"lat":-2.55959}
 {"id":"690ace30-4860-35b2-9719-92d90af6d422","source":"INPE","place":"CAMOCIM · CEARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-40.97772,"lat":-2.98055}
@@ -2525,6 +2552,7 @@
 {"id":"6b3a5763-b3d4-35c8-9921-de0298f68bc8","source":"INPE","place":"GUAÍRA · SÃO PAULO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-48.47705,"lat":-20.33195}
 {"id":"6b3b963b-5e87-3abe-b686-73181ace668e","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.01421,"lat":-2.53299}
 {"id":"6b3fa518-5f76-3b4e-8b5a-46351beb6409","source":"INPE","place":"GUARACIABA DO NORTE · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:27:00+00:00","lon":-40.86107,"lat":-4.26462}
+{"id":"6b41b797-1cc6-3ec8-85dd-88a7ff07d166","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-53.6164,"lat":-1.2018}
 {"id":"6b446597-426f-3bf7-857a-b4490b063e95","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.36564,"lat":-2.63243}
 {"id":"6b5054e6-a957-354e-8658-f9c344fbf891","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-52.36822,"lat":-1.31447}
 {"id":"6b693252-da6f-36b7-979b-9ba284f24756","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.44119,"lat":-1.72036}
@@ -2690,6 +2718,7 @@
 {"id":"72b31419-3052-35ff-9b39-dd65dcd3760a","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.48877,"lat":-0.26146}
 {"id":"72b45f54-f385-3e7a-8360-801f2f2ee381","source":"INPE","place":"PARANÃ · TOCANTINS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:12:00+00:00","lon":-47.9164,"lat":-12.58029}
 {"id":"72b9fc73-2ee8-3785-9c96-f889a558836d","source":"INPE","place":"PEDRA AZUL · MINAS GERAIS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:32:00+00:00","lon":-41.25865,"lat":-16.10022}
+{"id":"72ba6c1d-3d0b-3548-859a-bdc854e58601","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-44.274,"lat":-3.6727}
 {"id":"72c69b36-3d85-3356-bcca-31c6e6c31555","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:30:00+00:00","lon":-54.0189,"lat":-2.5227}
 {"id":"72c8cc16-66ef-3435-a903-ae8e91554dc1","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:09:00+00:00","lon":-60.91257,"lat":1.18142}
 {"id":"72d73ddf-3324-3204-b8de-e3d06c37fcc9","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:10:00+00:00","lon":-53.2264,"lat":-1.6981}
@@ -2804,6 +2833,7 @@
 {"id":"7759ee7c-8048-3682-a497-92f9598f2b4f","source":"INPE","place":"MACEDÔNIA · SÃO PAULO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:43:00+00:00","lon":-50.27837,"lat":-20.04199}
 {"id":"7767637e-615d-3bb3-bdce-ff78dcdf65a4","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:00:00+00:00","lon":-51.9888,"lat":-1.2041}
 {"id":"7770f33f-fff3-3d9a-a93e-6a05117cf852","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-53.41607,"lat":-2.74877}
+{"id":"778c9937-de19-3faf-a204-52b106f19059","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-44.2749,"lat":-3.6541}
 {"id":"77acd2ae-c988-3657-8b01-48f7fd519cb8","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T06:05:00+00:00","lon":-60.68628,"lat":1.53248}
 {"id":"77ad3a24-d655-38ef-933a-1690eb0af171","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.45738,"lat":-0.34081}
 {"id":"77b955cb-bb13-327d-9170-ff4a8577a52c","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.51271,"lat":-1.61244}
@@ -2854,6 +2884,7 @@
 {"id":"7a1a0d5e-9488-33c2-af65-8602f9e224e8","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-52.37241,"lat":-1.31341}
 {"id":"7a20c4a9-89ad-3a22-bb32-185638dd5327","source":"INPE","place":"RORAINÓPOLIS · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:09:00+00:00","lon":-60.35489,"lat":0.91588}
 {"id":"7a24229d-dcf9-344c-aac6-9dd9b28ed158","source":"INPE","place":"CAPITÃO DE CAMPOS · PIAUÍ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:27:00+00:00","lon":-41.91701,"lat":-4.52159}
+{"id":"7a2695bd-a258-3a46-939c-7524d22bfb73","source":"INPE","place":"BARRA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-43.1289,"lat":-10.461}
 {"id":"7a295b33-392d-3b51-bf5b-9d9de6353199","source":"INPE","place":"VIANA · MARANHÃO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:27:00+00:00","lon":-45.19859,"lat":-3.00365}
 {"id":"7a3378a6-95c6-332d-8a0e-b55f2ea0bb74","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:49:00+00:00","lon":-61.39306,"lat":1.87615}
 {"id":"7a3745be-6803-3632-9fd9-17b772df3517","source":"INPE","place":"JURUTI · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.98435,"lat":-2.58068}
@@ -2996,6 +3027,7 @@
 {"id":"7faeab34-7e85-3ac3-83ab-73e7c5f97658","source":"INPE","place":"PARINTINS · AMAZONAS","reading":"Foco de calor · GOES-19","utc":"2026-12-31T01:20:00+00:00","lon":-56.4637,"lat":-2.3148}
 {"id":"7fb94be8-4808-37c5-b0e3-6256d6826101","source":"INPE","place":"CHAVES · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-49.74778,"lat":0.21497}
 {"id":"7fbb2cd5-6cd5-3eb2-81c7-d149f313ebb0","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-51.8845,"lat":-0.48969}
+{"id":"7fcf1b28-853b-3d81-be83-3ade5d778221","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-53.6364,"lat":-1.2201}
 {"id":"7fd063c6-e575-3fa2-ba04-b7f668957258","source":"INPE","place":"CANTÁ · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:09:00+00:00","lon":-60.41735,"lat":1.82774}
 {"id":"7fd167ec-fc96-395f-8465-8eded0d1d75b","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T06:50:00+00:00","lon":-60.7092,"lat":1.4855}
 {"id":"7fdfd1ae-c8d6-3e3b-bc22-37a448de73f8","source":"INPE","place":"JAGUARIBE · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-38.85719,"lat":-6.13372}
@@ -3012,6 +3044,7 @@
 {"id":"804005f1-2604-3d59-9120-876f5e09fca2","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T01:50:00+00:00","lon":-53.2264,"lat":-1.6981}
 {"id":"804b612d-fbd5-31dc-9f8a-dbeb1e51596e","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T02:50:00+00:00","lon":-60.6896,"lat":1.5767}
 {"id":"805a24f4-76df-3fad-8837-c568f9b04333","source":"INPE","place":"MORADA NOVA · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-38.38404,"lat":-4.64593}
+{"id":"806132cf-6578-34d3-88b5-54c277c90cc1","source":"INPE","place":"BARRA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-43.1289,"lat":-10.461}
 {"id":"80867bd1-624a-3c79-be26-92e8cdc5102d","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.95891,"lat":-1.40177}
 {"id":"8089a642-504b-3039-b159-9c237869fa47","source":"INPE","place":"LARANJAL DO JARI · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.46088,"lat":-0.65089}
 {"id":"80bb4538-b5c6-3628-862a-2d2777f8da45","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.44492,"lat":-1.39397}
@@ -3211,6 +3244,7 @@
 {"id":"88db0727-732f-34e8-a3f1-895fee5929ee","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:40:00+00:00","lon":-60.6327,"lat":1.5767}
 {"id":"88f44f16-15ce-39f6-a472-a93bc302b090","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.36741,"lat":-2.56597}
 {"id":"890c803b-5273-3dd8-ab54-65c723491bce","source":"INPE","place":"CRATO · CEARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-39.46751,"lat":-7.18892}
+{"id":"890d0081-9697-3804-a671-0b4d6ca40f1b","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-52.1109,"lat":-1.2958}
 {"id":"891133cd-1e6d-34bc-b981-da2af6a47331","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-52.6805,"lat":-1.34449}
 {"id":"8934925f-eb46-3909-aa7f-9a5b6d5f8e4f","source":"INPE","place":"UNIÃO DO SUL · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:45:00+00:00","lon":-54.37837,"lat":-11.33222}
 {"id":"893659d3-8228-3c36-985d-bacb19a02626","source":"INPE","place":"CAROEBE · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-59.40371,"lat":0.87614}
@@ -3247,6 +3281,7 @@
 {"id":"8a7b2f16-6ad3-30fd-8438-0ef7bbe21410","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:47:00+00:00","lon":-55.57495,"lat":-2.34998}
 {"id":"8a8a136d-7dd3-37aa-be50-eb19d722349a","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-51.58673,"lat":-0.32632}
 {"id":"8a8a497b-80fd-375f-a08a-dd5cae0a6298","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T13:50:00+00:00","lon":-51.4595,"lat":-0.3403}
+{"id":"8a8e29ef-1755-344d-9896-5aaa10c30d10","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-49.597,"lat":-0.8204}
 {"id":"8a927033-009e-3dfd-a50c-d6d99841c2e9","source":"INPE","place":"SANTO ANTÔNIO DO DESCOBERTO · GOIÁS","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:29:00+00:00","lon":-48.20068,"lat":-16.06111}
 {"id":"8aa68288-e1b5-31bf-9cc1-fdd46e9fd016","source":"INPE","place":"NOVA OLÍMPIA · PARANÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:31:00+00:00","lon":-53.08717,"lat":-23.44931}
 {"id":"8abd6688-938d-349f-a775-4e622fa8f5cd","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-55.79251,"lat":-2.68189}
@@ -3407,6 +3442,7 @@
 {"id":"913615cf-35cc-3fee-ae6e-662cdd0e12e2","source":"INPE","place":"BURITI DOS MONTES · PIAUÍ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-41.24738,"lat":-4.93284}
 {"id":"9138a36b-7ade-3f0e-8764-6e79cf3fa1dc","source":"INPE","place":"BARRETOS · SÃO PAULO","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:14:00+00:00","lon":-48.40295,"lat":-20.55243}
 {"id":"913b3968-9746-313a-8b70-711fb9629632","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T12:40:00+00:00","lon":-51.9888,"lat":-1.2041}
+{"id":"913c8b64-5c96-3cb1-8911-eb958b46a98e","source":"INPE","place":"SANTA HELENA · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-45.2543,"lat":-2.366}
 {"id":"914f1e9c-9c84-3fab-b397-0a5acff16f54","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T08:10:00+00:00","lon":-60.7086,"lat":1.5584}
 {"id":"914fd36d-6fbc-3a00-bfe2-c4067b4fee1e","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.5429,"lat":-0.69735}
 {"id":"9150dfe2-5a94-3e73-aace-9ee86ca2235a","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-51.52374,"lat":-0.25575}
@@ -3994,6 +4030,7 @@
 {"id":"a9ea8f72-6b0a-3a8b-8307-a73cd065bcdc","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.66392,"lat":-3.75141}
 {"id":"aa0281ff-b6bb-30b4-861c-39b47637ae82","source":"INPE","place":"MIRACATU · SÃO PAULO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:00:00+00:00","lon":-47.5621,"lat":-24.32035}
 {"id":"aa048108-fc6e-3575-a916-1aebcda7532c","source":"INPE","place":"TERRA SANTA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:49:00+00:00","lon":-56.43917,"lat":-1.96139}
+{"id":"aa12f042-ba97-3027-a4b0-1680321df4fd","source":"INPE","place":"BOM JESUS DA LAPA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-43.3569,"lat":-13.7271}
 {"id":"aa2270d7-4083-3fb7-864b-7b32dc64e4be","source":"INPE","place":"RORAINÓPOLIS · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T06:05:00+00:00","lon":-60.27948,"lat":0.86074}
 {"id":"aa310ae4-37a7-3b14-a54b-e36f421b726c","source":"INPE","place":"ESTRELA DO SUL · MINAS GERAIS","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:02:00+00:00","lon":-47.79298,"lat":-18.72468}
 {"id":"aa4097fd-1b74-3256-89d4-710b70dd85f7","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-51.61258,"lat":-0.24771}
@@ -4002,6 +4039,7 @@
 {"id":"aa707fc9-43e2-3faa-95aa-f9d923987784","source":"INPE","place":"TRÊS PONTAS · MINAS GERAIS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:34:00+00:00","lon":-45.54747,"lat":-21.36565}
 {"id":"aa7679f9-faec-31ff-9327-47eb007c9288","source":"INPE","place":"SANTA CARMEM · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:45:00+00:00","lon":-54.83467,"lat":-11.79256}
 {"id":"aa7c7450-4819-3333-b616-32fa309968dd","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:50:00+00:00","lon":-53.2464,"lat":-1.7165}
+{"id":"aa8f0590-916e-3721-92d5-63bf87d57f05","source":"INPE","place":"BARRA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-43.1526,"lat":-10.4606}
 {"id":"aa9742e6-cce2-37e9-9e98-1489801e5144","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:30:00+00:00","lon":-52.7781,"lat":-1.8093}
 {"id":"aa99638c-922f-3992-9bbe-1b3f8fa140d6","source":"INPE","place":"PARINTINS · AMAZONAS","reading":"Foco de calor · GOES-19","utc":"2026-12-31T01:10:00+00:00","lon":-56.4833,"lat":-2.3148}
 {"id":"aaa0bd4a-f67a-3625-92e8-5e509cdb5edb","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.77718,"lat":-0.73112}
@@ -4485,6 +4523,7 @@
 {"id":"bf5e80b7-0c90-3401-a5ca-8b0d41c0270d","source":"INPE","place":"EXU · PERNAMBUCO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-39.71722,"lat":-7.48166}
 {"id":"bf5eb84f-6535-3891-86f0-989624b2d443","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.10122,"lat":-1.30168}
 {"id":"bf614dae-78a0-3065-8d6a-bcd0f9974836","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-53.2141,"lat":-1.70452}
+{"id":"bf664d9c-ba9b-31b6-9943-a2c1966eef45","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-52.5349,"lat":-1.7179}
 {"id":"bf7fc290-61ab-33a1-89ef-d273d9a7cb54","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-51.62377,"lat":-0.245}
 {"id":"bf925f3a-3bae-3023-b324-208ab3353ee8","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.31532,"lat":-3.56282}
 {"id":"bf9c40f2-be58-3545-83f2-764b34997444","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-49.61535,"lat":-0.83661}
@@ -4530,6 +4569,7 @@
 {"id":"c13c52d0-23bb-33d5-9e6b-b6283ae451b8","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:09:00+00:00","lon":-60.90768,"lat":1.18219}
 {"id":"c1418e7b-e66b-3ae4-bc2e-3ec0e798ba28","source":"INPE","place":"PORTO GRANDE · AMAPÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:09:00+00:00","lon":-51.47316,"lat":0.72972}
 {"id":"c14575ed-6a91-3bd1-844b-7db65e2c0b2a","source":"INPE","place":"SÃO JOSÉ DE PIRANHAS · PARAÍBA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-38.511,"lat":-7.14164}
+{"id":"c148b7c3-8a72-380b-9fbe-53afeb36ace9","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-49.597,"lat":-0.8204}
 {"id":"c14c1751-cce0-372a-8483-21f5bc04b257","source":"INPE","place":"SAPEZAL · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:12:00+00:00","lon":-58.48571,"lat":-12.84765}
 {"id":"c14c199c-96c8-3d16-b105-5325c1bc9bad","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T07:50:00+00:00","lon":-60.7085,"lat":1.5767}
 {"id":"c1550f75-22e6-39ff-b679-4e86b4459b55","source":"INPE","place":"PARNAMIRIM · PERNAMBUCO","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-39.711601,"lat":-8.1541}
@@ -4759,10 +4799,12 @@
 {"id":"cab44e09-02f0-300f-9033-fd2f92923543","source":"INPE","place":"SANTA LUZIA DO PARUÁ · MARANHÃO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-45.93291,"lat":-2.56194}
 {"id":"cab4c36a-0170-3855-991a-d8ef53730995","source":"INPE","place":"TABAPORÃ · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:12:00+00:00","lon":-56.96924,"lat":-11.19022}
 {"id":"cab78d12-67af-3fa1-b17a-a735ccbbc210","source":"INPE","place":"MOJUÍ DOS CAMPOS · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-54.75817,"lat":-3.32972}
+{"id":"cac0b9c0-1b06-3850-b54f-8b1da6b3de04","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-44.274,"lat":-3.6727}
 {"id":"cad43659-219b-3e2b-adc6-efce6905b704","source":"INPE","place":"VIANA · MARANHÃO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:27:00+00:00","lon":-45.19366,"lat":-3.016}
 {"id":"cae43160-e691-372e-990d-438014cbeae5","source":"INPE","place":"SANTA LUZIA DO PARUÁ · MARANHÃO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-45.92052,"lat":-2.55685}
 {"id":"caefc51b-d1cb-3b56-9f61-1b6aa021e262","source":"INPE","place":"JUSCIMEIRA · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:02:00+00:00","lon":-54.9809,"lat":-16.42331}
 {"id":"cafd71d9-4a43-3a8a-9c91-c1e56ebf666d","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-60.65295,"lat":1.51546}
+{"id":"cafd8060-46f7-3c48-ab68-88fcfba760a5","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-44.2511,"lat":-3.6729}
 {"id":"cb02e5ce-08b8-3f5d-abed-37964b8e4e34","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.51358,"lat":-0.70311}
 {"id":"cb16bdbf-26e8-3505-a063-405553f659a2","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.43781,"lat":-1.7286}
 {"id":"cb19f159-320e-3548-9b51-30e14dd2dd28","source":"INPE","place":"CAMPO LARGO DO PIAUÍ · PIAUÍ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-42.52667,"lat":-3.9735}
@@ -4864,6 +4906,7 @@
 {"id":"cf93be6a-b8a1-3b05-9f18-b84f22b11035","source":"INPE","place":"PARINTINS · AMAZONAS","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:50:00+00:00","lon":-56.4836,"lat":-2.2965}
 {"id":"cfa8447e-1c66-34de-ba5c-1d66fb112421","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-51.66384,"lat":-0.15279}
 {"id":"cfad7652-44ee-3738-b3fb-67993b734c73","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-60.87375,"lat":1.71992}
+{"id":"cfb6862c-6002-3a13-b93e-b46218c3f021","source":"INPE","place":"ALVORADA D'OESTE · RONDÔNIA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T18:45:00+00:00","lon":-62.39701,"lat":-11.51337}
 {"id":"cfdd156f-8640-3abe-9963-bec830f7b1b5","source":"INPE","place":"ALENQUER · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-55.1016,"lat":-1.47687}
 {"id":"cfdd2c8d-19c0-3541-bdf3-369f350deea1","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.65648,"lat":-3.75256}
 {"id":"cfe1a53a-1c38-340f-8267-50d83eb824e8","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.7597,"lat":-2.66666}
@@ -5110,6 +5153,7 @@
 {"id":"db0a5893-f942-3c89-9a7a-4522c8079b6d","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T01:20:00+00:00","lon":-54.0185,"lat":-2.5411}
 {"id":"db1f1dde-8922-3ff8-b0e0-2b376aa13826","source":"INPE","place":"BREJO SANTO · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-39.06811,"lat":-7.48209}
 {"id":"db2db2bf-0823-3e26-a11e-af6ac8d31bf4","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.81603,"lat":-2.68513}
+{"id":"db3526a2-1761-36e6-94e4-e00a1a9d5646","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-44.274,"lat":-3.6727}
 {"id":"db3aa16d-8a4d-3943-b5f5-c4243134447a","source":"INPE","place":"ALDEIAS ALTAS · MARANHÃO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-43.51803,"lat":-4.4834}
 {"id":"db3f3fc5-eb4b-31e3-b528-531d5dfdc81b","source":"INPE","place":"NOVA CANAÃ DO NORTE · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:45:00+00:00","lon":-56.00527,"lat":-10.74469}
 {"id":"db4938c9-4189-3b60-a7eb-9759c87a911b","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T01:40:00+00:00","lon":-53.6164,"lat":-1.2018}
@@ -5174,6 +5218,7 @@
 {"id":"dd7a219e-c8e0-30c0-80ea-3c9b03c74b98","source":"INPE","place":"FELIXLÂNDIA · MINAS GERAIS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:32:00+00:00","lon":-45.15665,"lat":-18.75243}
 {"id":"dd7b895f-a92e-387b-a58f-570a15906c31","source":"INPE","place":"TAPURAH · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:04:00+00:00","lon":-56.38875,"lat":-12.58826}
 {"id":"dd7f61c8-2e87-393c-b4a8-991af6b71f43","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.3461,"lat":-1.75465}
+{"id":"dd863377-0167-325f-8a56-e9fcfdaef22f","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:00:00+00:00","lon":-44.2749,"lat":-3.6541}
 {"id":"dd96f64b-2549-3732-8002-d86ca1f5b240","source":"INPE","place":"MACAPÁ · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-50.02016,"lat":1.16794}
 {"id":"dda2b531-2777-3b28-8eb2-3e43fcf0d8b7","source":"INPE","place":"BRASIL NOVO · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-52.94694,"lat":-2.72768}
 {"id":"ddb18a91-f795-38af-b630-152e7bb54a57","source":"INPE","place":"NOVO SANTO ANTÔNIO · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-51.09836,"lat":-12.24692}
@@ -5297,7 +5342,9 @@
 {"id":"e295bb26-b366-313f-a7fa-63e11d2fb51d","source":"INPE","place":"ALENQUER · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-55.08175,"lat":-1.16043}
 {"id":"e296222f-e484-385c-9b63-4c3645bea912","source":"INPE","place":"JUREMA · PERNAMBUCO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T15:22:00+00:00","lon":-36.15415,"lat":-8.79776}
 {"id":"e29cb54f-a583-3623-bdf0-103c9eb64d27","source":"INPE","place":"TRACUATEUA · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-46.84455,"lat":-0.9134}
+{"id":"e2ba14ed-e6cf-3ad0-af68-4c9cb89cc537","source":"INPE","place":"BOM JESUS DA LAPA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-43.3532,"lat":-13.7466}
 {"id":"e2c1a09e-d81a-3931-911a-8632a04f5b6a","source":"INPE","place":"PORTEL · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-51.10258,"lat":-3.12546}
+{"id":"e2c741e8-99c5-3561-adb5-9a7742907917","source":"INPE","place":"CANTANHEDE · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:10:00+00:00","lon":-44.252,"lat":-3.6542}
 {"id":"e2c807b6-7ca0-3134-b72d-67ab8e6ce243","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-53.81023,"lat":-1.83855}
 {"id":"e2cea0ab-0fff-3f8a-aceb-c92e29570126","source":"INPE","place":"BONFIM · RORAIMA","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-60.30949,"lat":2.67583}
 {"id":"e2d28b57-7e88-32e6-abb8-79c7b1a22c72","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-51.58839,"lat":-0.32551}
@@ -5392,6 +5439,7 @@
 {"id":"e6546172-f3d6-32df-8101-2f8368540837","source":"INPE","place":"ASSUNÇÃO DO PIAUÍ · PIAUÍ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:25:00+00:00","lon":-41.17261,"lat":-6.05263}
 {"id":"e65f8754-297b-3503-87f5-0e6263584ebd","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.52259,"lat":-1.61734}
 {"id":"e68ca806-76ae-365c-ba97-05ef9e5f1f3d","source":"INPE","place":"NORMANDIA · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T17:49:00+00:00","lon":-60.29419,"lat":3.93188}
+{"id":"e6f75570-67c8-35e6-925f-b842fc1ff350","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:40:00+00:00","lon":-52.0902,"lat":-1.3142}
 {"id":"e712ddb7-fd8a-393f-a4b8-2a94a8fcbbb2","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T01:40:00+00:00","lon":-54.0185,"lat":-2.5411}
 {"id":"e71f207e-cfee-320a-9a35-b1a3ab648fca","source":"INPE","place":"PEREIRO · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-38.46292,"lat":-6.11353}
 {"id":"e7200fde-a585-3523-9fe7-53350e84a11d","source":"INPE","place":"MACAPÁ · AMAPÁ","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-51.13566,"lat":0.25868}
@@ -5418,6 +5466,7 @@
 {"id":"e80c17a1-3787-3739-bc64-af3621c2d6cf","source":"INPE","place":"ALTO ARAGUAIA · MATO GROSSO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:14:00+00:00","lon":-53.43957,"lat":-17.93998}
 {"id":"e819ab20-1e73-3f61-8142-32b1bae11d94","source":"INPE","place":"IRACEMA · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-61.69259,"lat":2.41923}
 {"id":"e81a02cf-c6a9-38f8-a04e-d644b184c5d3","source":"INPE","place":"TARRAFAS · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-39.76798,"lat":-6.70472}
+{"id":"e828fa04-f706-32ae-8f13-ca47ad8ca10a","source":"INPE","place":"BARRA · BAHIA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:20:00+00:00","lon":-43.1526,"lat":-10.4606}
 {"id":"e83c29fe-438b-3896-89c1-7cdbaf9cbd03","source":"INPE","place":"SÃO JOSÉ DE ESPINHARAS · PARAÍBA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T03:29:00+00:00","lon":-37.47446,"lat":-6.87924}
 {"id":"e848d1ab-2801-325b-a7f7-cfec35bf28b5","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.51569,"lat":-1.39229}
 {"id":"e865bd77-5d64-32d4-9bde-930895eab67f","source":"INPE","place":"FELIXLÂNDIA · MINAS GERAIS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-45.15683,"lat":-18.74372}
@@ -5450,6 +5499,7 @@
 {"id":"e9f11308-7327-3b07-8740-fe550efcd957","source":"INPE","place":"SINOP · MATO GROSSO","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T04:27:00+00:00","lon":-55.53058,"lat":-12.0765}
 {"id":"e9f3ab36-7bbc-33eb-8396-eae6a38633b1","source":"INPE","place":"PEDRA BRANCA · CEARÁ","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-39.645802,"lat":-5.4759}
 {"id":"e9fc6124-8f94-3bc2-8319-c9d704221979","source":"INPE","place":"LARANJAL DO JARI · AMAPÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.53338,"lat":-0.53248}
+{"id":"ea04bcbc-fc09-398c-b176-058f6f95c8a6","source":"INPE","place":"ALVORADA D'OESTE · RONDÔNIA","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T18:45:00+00:00","lon":-62.40044,"lat":-11.51237}
 {"id":"ea083bc2-f088-3d74-bcae-dee3bc4de4f4","source":"INPE","place":"SANTANA · AMAPÁ","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-51.49807,"lat":0.07628}
 {"id":"ea0aefcb-fa26-3459-a8d9-904b29cc653d","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.95156,"lat":-2.61987}
 {"id":"ea0c2a07-eaad-3fbc-a1a7-4d5ea259f041","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-49.60322,"lat":-0.82805}
@@ -5463,6 +5513,7 @@
 {"id":"ea4acd81-5cd8-3fde-a269-b96bd9ea04f7","source":"INPE","place":"SANTA RITA DO TRIVELATO · MATO GROSSO","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:14:00+00:00","lon":-55.35302,"lat":-13.53848}
 {"id":"ea4fb110-f7d8-3dfc-a4bf-a1d5cb6a4a3e","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-52.35592,"lat":-1.75705}
 {"id":"ea52551c-c961-3a72-9a68-18db29b3815a","source":"INPE","place":"MAZAGÃO · AMAPÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T14:20:00+00:00","lon":-51.4595,"lat":-0.3403}
+{"id":"ea7b2484-c238-3c09-a43b-3fb0598eab22","source":"INPE","place":"ANAJÁS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-49.5757,"lat":-0.8389}
 {"id":"ea7c5794-641e-348e-bbde-912043ce8d20","source":"INPE","place":"MEDICILÂNDIA · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-53.73524,"lat":-2.92767}
 {"id":"ea8329cf-7a39-3ba3-b2aa-9d0c09c1f6dc","source":"INPE","place":"SANTARÉM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-55.73096,"lat":-2.43651}
 {"id":"ea8f66ca-0932-32d9-8e56-d013e08d3a88","source":"INPE","place":"MIGUELÓPOLIS · SÃO PAULO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-47.97789,"lat":-20.25198}
@@ -5493,6 +5544,7 @@
 {"id":"eb7ccfc7-1849-34a4-9d9d-a9eab174c8a4","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T03:30:00+00:00","lon":-51.9685,"lat":-1.1857}
 {"id":"eb937407-7418-3ee0-8e52-80708254f7d2","source":"INPE","place":"BOA VISTA · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T04:50:00+00:00","lon":-60.7883,"lat":2.8354}
 {"id":"eb95fd6b-946c-3f8d-b1fe-f1ddd6fdc48f","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-60.69968,"lat":1.56385}
+{"id":"eb99c91c-de89-3768-82df-5e8a28986d0b","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-52.5145,"lat":-1.7179}
 {"id":"eb9d4349-8801-3197-9f49-d1a360404014","source":"INPE","place":"FARIAS BRITO · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-39.60754,"lat":-7.00335}
 {"id":"eba22621-182d-30f6-9187-2598259852b2","source":"INPE","place":"ALMEIRIM · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:08:00+00:00","lon":-53.16811,"lat":-1.44264}
 {"id":"ebb5f4e4-a770-3409-9819-873af928ec90","source":"INPE","place":"CARATINGA · MINAS GERAIS","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:02:00+00:00","lon":-41.97501,"lat":-19.78828}
@@ -5582,6 +5634,7 @@
 {"id":"ef4b3e6c-c9b4-3de8-8e97-74cd5084a32e","source":"INPE","place":"ITAPAJÉ · CEARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-39.68814,"lat":-3.66248}
 {"id":"ef5190d9-285a-3ff5-a5b5-a5ba288d5fb3","source":"INPE","place":"MOJUÍ DOS CAMPOS · PARÁ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T05:10:00+00:00","lon":-54.54063,"lat":-3.15982}
 {"id":"ef53b6bf-5049-32f0-b7b8-28aa94239bb8","source":"INPE","place":"PLACAS · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:00:00+00:00","lon":-54.652,"lat":-3.6597}
+{"id":"ef53f372-98d0-3530-a5a2-9f6cc9dd526c","source":"INPE","place":"PRAINHA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:30:00+00:00","lon":-53.4684,"lat":-1.7528}
 {"id":"ef5baa44-a27d-3a2e-ad2e-7351379c4f19","source":"INPE","place":"MEDICILÂNDIA · PARÁ","reading":"Foco de calor · GOES-19","utc":"2026-12-31T00:00:00+00:00","lon":-53.2761,"lat":-3.2052}
 {"id":"ef650a4b-e6fc-379b-ad93-91a79c624430","source":"INPE","place":"PINHEIRO · MARANHÃO","reading":"Foco de calor · METOP-C","utc":"2026-12-31T00:08:00+00:00","lon":-45.225601,"lat":-2.6101}
 {"id":"ef69a9a3-57f4-3fef-89ed-b4147d2473fc","source":"INPE","place":"PORTO DE MOZ · PARÁ","reading":"Foco de calor · NOAA-20","utc":"2026-12-31T17:06:00+00:00","lon":-52.58241,"lat":-1.70786}
@@ -5590,6 +5643,7 @@
 {"id":"ef9688b4-3988-313f-8849-9af265c316cd","source":"INPE","place":"LAGOA DO OURO · PERNAMBUCO","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:07:00+00:00","lon":-36.49755,"lat":-9.17909}
 {"id":"efa64c9b-c243-30e1-9dc0-cf28fceb5cd0","source":"INPE","place":"PACARAIMA · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T08:40:00+00:00","lon":-61.0663,"lat":4.187}
 {"id":"efb87425-e174-349e-95ca-9b5bf8df9abd","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T08:20:00+00:00","lon":-60.7086,"lat":1.5584}
+{"id":"efc7c41c-70de-3095-bf23-d6ff59a66ac4","source":"INPE","place":"GOVERNADOR EUGÊNIO BARROS · MARANHÃO","reading":"Foco de calor · GOES-19","utc":"2026-12-31T22:00:00+00:00","lon":-44.1802,"lat":-5.2972}
 {"id":"efdac951-4a60-32f4-8145-1d5eec55edac","source":"INPE","place":"RIBEIRA DO PIAUÍ · PIAUÍ","reading":"Foco de calor · NOAA-21","utc":"2026-12-31T16:05:00+00:00","lon":-42.56802,"lat":-8.23434}
 {"id":"efdfab95-55a0-3753-8bdf-6752aeb0d46f","source":"INPE","place":"AFUÁ · PARÁ","reading":"Foco de calor · AQUA_M-T","utc":"2026-12-31T19:19:00+00:00","lon":-50.80763,"lat":-0.10747}
 {"id":"efe12695-5380-3b4d-9aa2-6588fcce74f3","source":"INPE","place":"CARACARAÍ · RORAIMA","reading":"Foco de calor · GOES-19","utc":"2026-12-31T02:50:00+00:00","lon":-60.7086,"lat":1.5584}
