@@ -1,30 +1,30 @@
 {
   "INPE": {
-    "attempt": "2027-01-01T18:34:36.835901+00:00",
+    "attempt": "2027-01-02T00:04:11.654114+00:00",
     "success": "2027-01-01T18:34:36.835901+00:00",
     "day": "2027-01-01",
     "count": 1347,
-    "error": null,
+    "error": "HTTPStatusError",
     "latest": "2027-01-01T16:15:00+00:00",
     "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20270101.csv"
   },
   "USGS": {
-    "attempt": "2027-01-01T18:34:36.835901+00:00",
-    "success": "2027-01-01T18:34:36.835901+00:00",
-    "day": "2027-01-01",
-    "count": 34,
+    "attempt": "2027-01-02T00:04:11.654114+00:00",
+    "success": "2027-01-02T00:04:11.654114+00:00",
+    "day": "2027-01-02",
+    "count": 43,
     "error": null,
-    "latest": "2027-01-01T17:39:09.120000+00:00",
+    "latest": "2027-01-01T23:33:59.418000+00:00",
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
   },
   "INPE_PREV": {
-    "attempt": "2027-01-01T02:56:47.003883+00:00",
-    "success": "2027-01-01T02:56:47.003883+00:00",
-    "day": "2026-12-31",
-    "count": 6014,
+    "attempt": "2027-01-02T00:04:11.654114+00:00",
+    "success": "2027-01-02T00:04:11.654114+00:00",
+    "day": "2027-01-01",
+    "count": 4303,
     "error": null,
-    "latest": "2026-12-31T22:40:00+00:00",
-    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261231.csv"
+    "latest": "2027-01-01T22:15:00+00:00",
+    "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20270101.csv"
   },
   "files": {
     "INPE": {
@@ -40,7 +40,7 @@
       "2026-12-29": 9265,
       "2026-12-30": 8781,
       "2026-12-31": 6014,
-      "2027-01-01": 1347
+      "2027-01-01": 4303
     },
     "USGS": {
       "2026-12-20": 19,
@@ -55,7 +55,8 @@
       "2026-12-29": 37,
       "2026-12-30": 77,
       "2026-12-31": 61,
-      "2027-01-01": 25
+      "2027-01-01": 43,
+      "2027-01-02": 0
     }
   }
 }
