@@ -11,7 +11,10 @@
 {"id":"aka2027abcrej","source":"USGS","place":"58 km SSE of King Salmon, Alaska","reading":"3.1","utc":"2027-01-01T14:19:26.333000+00:00","lon":-156.273,"lat":58.204}
 {"id":"aka2027abdnek","source":"USGS","place":"4 km WNW of Ridgeway, Alaska","reading":"2.6","utc":"2027-01-01T14:44:47.613000+00:00","lon":-151.164,"lat":60.549}
 {"id":"aka2027abheul","source":"USGS","place":"27 km NNE of Point Possession, Alaska","reading":"2.7","utc":"2027-01-01T16:35:07.313000+00:00","lon":-150.442,"lat":61.138}
-{"id":"aka2027abrbuj","source":"USGS","place":"54 km W of Nanwalek, Alaska","reading":"2.7","utc":"2027-01-01T21:31:38.686000+00:00","lon":-152.878,"lat":59.307}
+{"id":"aka2027abqlbf","source":"USGS","place":"98 km S of King Cove, Alaska","reading":"3.4","utc":"2027-01-01T21:12:11.879000+00:00","lon":-162.374,"lat":54.174}
+{"id":"aka2027abrbuj","source":"USGS","place":"54 km W of Nanwalek, Alaska","reading":"2.8","utc":"2027-01-01T21:31:38.708000+00:00","lon":-152.878,"lat":59.307}
+{"id":"aka2027abrhlz","source":"USGS","place":"Rat Islands, Aleutian Islands, Alaska","reading":"3.9","utc":"2027-01-01T21:38:02.239000+00:00","lon":178.378,"lat":51.602}
+{"id":"aka2027abscgk","source":"USGS","place":"193 km SE of Chignik, Alaska","reading":"3.3","utc":"2027-01-01T22:01:56.440000+00:00","lon":-156.309,"lat":55.017}
 {"id":"aka2027abvead","source":"USGS","place":"72 km SE of Denali National Park, Alaska","reading":"2.7","utc":"2027-01-01T23:33:59.418000+00:00","lon":-150.541,"lat":63.167}
 {"id":"ci41382863","source":"USGS","place":"8 km WSW of Hermosa Beach, CA","reading":"2.96","utc":"2027-01-01T22:45:01.890000+00:00","lon":-118.47967,"lat":33.84233}
 {"id":"nc75486511","source":"USGS","place":"4 km NW of The Geysers, CA","reading":"2.7","utc":"2027-01-01T08:05:40.690000+00:00","lon":-122.793663024902,"lat":38.7968330383301}
@@ -41,3 +44,4 @@
 {"id":"us7000u9t8","source":"USGS","place":"8 km SSE of Piedecuesta, Colombia","reading":"4.5","utc":"2027-01-01T21:16:51.422000+00:00","lon":-73.0178,"lat":6.9137}
 {"id":"us7000u9td","source":"USGS","place":"202 km NW of Oula Xiuma, China","reading":"4.9","utc":"2027-01-01T21:47:52.440000+00:00","lon":99.4624,"lat":35.4575}
 {"id":"us7000u9tn","source":"USGS","place":"80 km WNW of Kirakira, Solomon Islands","reading":"5.4","utc":"2027-01-01T22:43:33.385000+00:00","lon":161.2215,"lat":-10.2383}
+{"id":"us7000u9tz","source":"USGS","place":"19 km NNE of Nanxi, China","reading":"4.9","utc":"2027-01-01T23:45:11.201000+00:00","lon":105.0858,"lat":28.9925}
